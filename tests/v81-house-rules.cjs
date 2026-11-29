@@ -25,8 +25,8 @@ for(const [key, expected] of [["traits",baseline.counts.approvedTraits],["talent
   assert.ok(list.every(x=>x.rulesClassification==="Custom House Rule" && x.effect));
   assert.equal(JSON.stringify(DATA.lists[key==="traits"?"traitNames":"talentNames"]),JSON.stringify(list.map(x=>x.name)));
 }
-assert.ok(html.includes('data.js?v=v81-approved-house-rules'));
-assert.ok(html.includes('app.js?v=v81-approved-house-rules'));
+assert.ok(html.includes('data.js?v=v82-mechanical-reconciliation'));
+assert.ok(html.includes('app.js?v=v82-mechanical-reconciliation'));
 assert.ok(html.includes('id="v81HouseRuleGuide"'));
 const range = (start,end) => {
   const i=appCode.indexOf(start), j=appCode.indexOf(end,i);
