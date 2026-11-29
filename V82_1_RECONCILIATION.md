@@ -1,3 +1,36 @@
+# V82.1 — Complete Mechanical Reconciliation
+
+## Catalogue disposition — completed; release validation pending
+
+- 318 Traits, 203 Talents, 704 equipment records: 1,225 named records.
+- All 128 original V82 holds have explicit custom house-rule dispositions: 15 Traits and 113 equipment, including all 17 previously held variable items. 69 are source-informed adaptations and 59 use the previously recorded profiles/custom proposals because Ariadna and Yu Jing supplements are unavailable. These are NOT claims of official printed mechanics or verified provenance.
+- Of 481 additional legacy equipment records scanned, 162 were changed to explicit playable effects or reference/workshop dispositions, with original descriptions retained under v821LegacyReview. The remaining 319 were not rewritten.
+- 46 previously excluded eligible names restored to loadout lists, 48 configurable entries total, 57 V82 fixed-rank variants preserved. No new equipment records were added.
+- Original V82 approval fixture preserved. The V82.1 overlays are tests/fixtures/v821-resolved-holds.json (128 records) and tests/fixtures/v821-legacy-conversions.json (162 records). The former Hold proposals remain audit metadata, not active rules.
+- Static read-back: no empty active mechanic, duplicate catalogue name within group, active HOLD prefix, invalid loadout-list record, or source combat-dice symbol / unresolved Xd6/Xd20 in eligible equipment. All 523 V82 decision rows, 57 fixed variants, 128 resolved hold entries and 162 legacy conversion entries matched the stored data. This is data validation, not proof of gameplay balance or browser behaviour.
+
+## Implementation and constraints
+
+- 2–5d20; D0–D5; distinct Momentum/Heat; existing 5 Weapon / 10 Equipment slots; no main-skill Focus. Preserve approved V81/V82 permanent skill grants and ranked effects. Contextual bonuses remain GM-adjudicated.
+- Skeletal Reinforcement rank I–III now applies the highest Brawn augmentation, subject to the existing main-rating cap, to Brawn and its subskills; no duplicate accumulation with generic Brawn augmentation.
+- Explicit rank/configuration selection uses existing per-slot UI, autosave/XML and print code. Complex or reference-only configurations (e.g. vehicles, modules, hosts and facilities) are recorded manually with the GM or in an existing workshop profile. Not all new workshop profiles are implemented; garage automation remains separate.
+- Creation-only currency, track-cap modifications, contextual conditions, timing and damage remain manually adjudicated. No automatic combat engine, track refills, or new inventory capacity is introduced.
+- Reference-only records are removed from new loadout lists without removing catalogue names or legacy saves. Previously held/newly restored items remain excluded from random builds pending balance playtest.
+- Legacy source tables and prices are retained as metadata, not invented source verification. New damage, dice, action, cost and duration values are GM house-rule adaptations. Some intentionally simplify or replace source traits, e.g. complications, soak, XP and host body mechanics. Do not treat source-informed as individually source-verified for every entry.
+- Existing V82 build identifier retained for candidate branch compatibility; the V82.1 report and overlays identify the revision.
+
+## Source review and examples
+
+Supplied ALEPH, Nomads, PanOceania and Haqqislam books were consulted directly for selected mechanics; previous source-locator triage follows below. For instance: Amygdawire now affects Infowar with a mental damage drawback (Nomads PDF p72); AnyRez is prepaid resurrection coverage (Nomads PDF p72); Flashsocket, Idaho and Null are explicitly configured hacking upgrades (ALEPH PDF p76); Mother-Forge is portable fabrication equipment (ALEPH PDF p73); Haqqislam adolescent event effects (PDF p83) convert to the simplified HP/Mental Stress/Discipline conventions. Source missing entries are deliberately custom conversions, not transcriptions. The 162 legacy adaptations use existing catalogue descriptions, not an exhaustive page-by-page source audit.
+
+## Release gate
+
+Do not merge until browser regression, autosave/XML migration, print/mobile and workshop/faction checks pass; then deploy and verify live asset hashes. Static catalogue reconciliation is complete; full automated integration and playtest balance are not yet certified.
+
+---
+
+## Historical V82.1 initial triage (superseded status; retained for source audit)
+
 # V82.1 — Complete Mechanical Reconciliation (work in progress)
 
 ## Verified baseline
