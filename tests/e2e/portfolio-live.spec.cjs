@@ -16,7 +16,7 @@ async function addVehicle(page,name) {
   await expect(page.locator('#v80Roster option')).toHaveCount(1);
 }
 
-test('01 live deployment — V81 mounts with V79 provenance and unchanged loadout slots',async({page})=>{
+test('01 live deployment — V82 mounts with V79 provenance and unchanged loadout slots',async({page})=>{
   const errors=[];
   page.on('pageerror', e=>errors.push(String(e)));
   await openPortfolio(page);
