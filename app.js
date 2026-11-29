@@ -1370,7 +1370,7 @@ function updateSkillRatings() {
 
     const ruleCell = document.querySelector(`[data-skill-rule="${skill}"]`);
     if (ruleCell) {
-      const baseRule = mainSkills.includes(skill) ? "Main skill - no automatic Rating bonus" : "Sub-skill";
+      const baseRule = mainSkills.includes(skill) ? "Main skill - no Focus or automatic Trait/Talent Rating bonus" : "Sub-skill";
       const modifiers = [];
       if (parts.hostModifier !== 0) modifiers.push(`Host ${parts.hostModifier > 0 ? "+" : ""}${parts.hostModifier}`);
       if (parts.startBonus > 0) modifiers.push(`Start +${parts.startBonus}`);
@@ -1608,6 +1608,7 @@ function v82ConfiguredMechanic(item, value) {
   const cfg=item.v82Config;
   if (!cfg) return item.mechanic || item.brief || "";
   if (cfg.kind==="custom") return value.trim() ? item.mechanic+" Configuration (GM approved): "+value.trim() : "Unconfigured — "+cfg.prompt+" No configured bonus applies yet.";
+  if(cfg.kind==="attribute"&&value.endsWith("|disabled")&&item.name.includes("(Cyber)"))return "Installed "+value.split("|")[0]+" augmentation is disabled; no bonus until restored.";
   const option=cfg.options.find(o=>o.value===value);
   return option ? option.mechanic : "Unconfigured — choose a rank or configuration before applying any bonus.";
 }
@@ -1643,7 +1644,7 @@ function v82RenderGearConfiguration(type,index,item,restore) {
       // Disabled cybernetic augmentation keeps its selected attribute but grants nothing.
       const originalRefresh=refresh;
       control.addEventListener("change",()=>{originalRefresh();if(control.value.endsWith("|disabled"))setText(document.querySelector('[data-'+type+'-rules="'+index+'"]'),"Installed "+control.value.split("|")[0]+" augmentation is disabled; no bonus until restored.");scheduleAutosave();});
-    }else control.addEventListener("change",()=>{refresh();scheduleAutosave();});
+    }else control.addEventListener("change",()=>{refresh();if(item.name==="Ad-Qali Armour X")applyArmourFromEquipment();scheduleAutosave();});
     label.appendChild(control);wrap.appendChild(label);
   }
   refresh();
@@ -2237,7 +2238,7 @@ function armourValueForItem(item) {
 
 function applyArmourFromEquipment() {
   const selectedEquipment = [...document.querySelectorAll("select[data-equipment-select]")]
-    .map(element => byName(DATA.equipment, element.value))
+    .map(element => {const item=byName(DATA.equipment,element.value);if(item.name==="Ad-Qali Armour X"&&["1","2","3"].includes(v82GearConfiguration("equipment",element.dataset.equipmentSelect).value))return {...item,v82Config:null,armourAutomation:true,weight:"Light"};return item;})
     .filter(item => item && item.name);
 
   let armourItem = null;
