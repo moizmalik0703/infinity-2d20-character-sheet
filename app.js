@@ -835,7 +835,7 @@ function migrateLegacyHostState(state) {
   if (legacyHaqqHomeworldMap[copy.homeworld]) copy.homeworld = legacyHaqqHomeworldMap[copy.homeworld];
   const legacyTraits = Array.isArray(copy.traits) ? copy.traits.map(name =>
     !copy.houseRuleBuild && name === "Dogged" ? "Unshakable" : resolveLegacyTraitTalentName(name)) : [];
-  copy.houseRuleBuild = "v81-approved-house-rules";
+  copy.houseRuleBuild = "v82-mechanical-reconciliation";
   if (!copy.hostHeritage) {
     if (legacyTraits.includes("Wulver")) copy.hostHeritage = "Wulver";
     else if (legacyTraits.includes("Dogface")) copy.hostHeritage = "Dogface";
@@ -1294,10 +1294,14 @@ function skillRatingParts(skill) {
   const main = mainSkills.includes(skill) ? skill : parentOf[skill];
   const hostModifier = hostMainSkillModifier(main);
   const base = baseRating(skill);
+  const augmentationModifier=v82AugmentationBonus(main);
+  const maximum=Math.max(...(DATA.lists?.ratings||["20"]).map(Number).filter(Number.isFinite));
+  const augmentationApplied=Math.max(0,Math.min(augmentationModifier,maximum-base));
   const startBonus = mainSkills.includes(skill) ? 0 : Number(startingSkillBonuses[skill] || 0);
   const traitTalentBonus = mainSkills.includes(skill) ? 0 : (bonuses.direct[skill] || 0);
-  const bonus = startBonus + traitTalentBonus;
+  const bonus = startBonus + traitTalentBonus + augmentationApplied;
   const sources = [];
+  if(augmentationApplied)sources.push("Configured attribute augmentation +"+augmentationApplied);
   if (hostModifier !== 0) sources.push(`Host: ${selectedHostHeritage()} ${main} ${hostModifier > 0 ? "+" : ""}${hostModifier}`);
   if (startBonus > 0) sources.push(`Starting allocation +${startBonus}`);
   sources.push(...(mainSkills.includes(skill) ? [] : (bonuses.details[skill] || [])));
@@ -1306,6 +1310,7 @@ function skillRatingParts(skill) {
     hostModifier,
     startBonus,
     traitTalentBonus,
+    augmentationModifier:augmentationApplied,
     bonus,
     total: base + bonus,
     sources
@@ -1365,11 +1370,12 @@ function updateSkillRatings() {
 
     const ruleCell = document.querySelector(`[data-skill-rule="${skill}"]`);
     if (ruleCell) {
-      const baseRule = mainSkills.includes(skill) ? "Main skill - no automatic Rating bonus" : "Sub-skill";
+      const baseRule = mainSkills.includes(skill) ? "Main skill - no Focus or automatic Trait/Talent Rating bonus" : "Sub-skill";
       const modifiers = [];
       if (parts.hostModifier !== 0) modifiers.push(`Host ${parts.hostModifier > 0 ? "+" : ""}${parts.hostModifier}`);
       if (parts.startBonus > 0) modifiers.push(`Start +${parts.startBonus}`);
       if (parts.traitTalentBonus > 0) modifiers.push(`Explicit Rating +${parts.traitTalentBonus}`);
+      if (parts.augmentationModifier > 0) modifiers.push(`Augmentation +${parts.augmentationModifier}`);
       const contextual = contextualSkillEffectNotes(skill);
       if (contextual.length) modifiers.push(`${contextual.length} situational effect${contextual.length === 1 ? "" : "s"} (see cards)`);
       ruleCell.textContent = modifiers.length ? `${baseRule}; ${modifiers.join("; ")}` : baseRule;
@@ -1591,6 +1597,71 @@ function refreshRestrictionChoices() {
   }
 }
 
+// V82: gear configuration is per slot, never inferred from an unresolved X label.
+function v82GearConfiguration(type, index) {
+  const wrapper = document.querySelector('[data-v82-config="'+type+':'+index+'"]');
+  const control = wrapper?.querySelector('select, input');
+  return {name:wrapper?.dataset.itemName || "", value:control?.value || ""};
+}
+function v82ConfiguredMechanic(item, value) {
+  if (!item?.name) return "";
+  const cfg=item.v82Config;
+  if (!cfg) return item.mechanic || item.brief || "";
+  if (cfg.kind==="custom") return value.trim() ? item.mechanic+" Configuration (recorded; GM verification required): "+value.trim() : "Unconfigured — "+cfg.prompt+" No configured bonus applies yet.";
+  if(cfg.kind==="attribute"&&value.endsWith("|disabled")&&item.name.includes("(Cyber)"))return "Installed "+value.split("|")[0]+" augmentation is disabled; no bonus until restored.";
+  const option=cfg.options.find(o=>o.value===value);
+  return option ? option.mechanic : "Unconfigured — choose a rank or configuration before applying any bonus.";
+}
+function v82RenderGearConfiguration(type,index,item,restore) {
+  const wrap=document.querySelector('[data-v82-config="'+type+':'+index+'"]');
+  if(!wrap)return;
+  const previous=v82GearConfiguration(type,index);
+  const value=restore!==undefined ? String(restore||"") : previous.name===item.name ? previous.value : "";
+  wrap.replaceChildren();
+  wrap.dataset.itemName=item.name||"";
+  wrap.hidden=!item.v82Config;
+  const refresh=()=>{
+    const config=v82GearConfiguration(type,index);
+    const rule=document.querySelector('[data-'+type+'-rules="'+index+'"]');
+    if(rule)setText(rule,v82ConfiguredMechanic(item,config.value));
+    if(type==="equipment")updateSkillRatings();
+  };
+  if(item.v82Config){
+    const cfg=item.v82Config;
+    const label=document.createElement("label");
+    label.textContent="Configuration";
+    const control=document.createElement(cfg.kind==="custom"?"input":"select");
+    control.style.width="100%";
+    control.setAttribute("aria-label",item.name+" configuration");
+    if(cfg.kind==="custom"){control.placeholder=cfg.prompt;control.value=value;}
+    else {
+      control.add(new Option("Unconfigured — choose…",""));
+      cfg.options.forEach(o=>control.add(new Option(o.label,o.value)));
+      if(cfg.kind==="attribute"&&item.name.includes("(Cyber)"))cfg.options.forEach(o=>control.add(new Option(o.label+" (disabled)",o.value+"|disabled")));
+      if([...control.options].some(o=>o.value===value))control.value=value;
+    }
+    if(cfg.kind==="attribute"&&item.name.includes("(Cyber)")){
+      // Disabled cybernetic augmentation keeps its selected attribute but grants nothing.
+      const originalRefresh=refresh;
+      control.addEventListener("change",()=>{originalRefresh();if(control.value.endsWith("|disabled"))setText(document.querySelector('[data-'+type+'-rules="'+index+'"]'),"Installed "+control.value.split("|")[0]+" augmentation is disabled; no bonus until restored.");scheduleAutosave();});
+    }else control.addEventListener("change",()=>{refresh();if(item.name==="Ad-Qali Armour X")applyArmourFromEquipment();scheduleAutosave();});
+    label.appendChild(control);wrap.appendChild(label);
+  }
+  refresh();
+  const config=v82GearConfiguration(type,index);
+  if(config.value.endsWith("|disabled")&&item.name.includes("(Cyber)"))setText(document.querySelector('[data-'+type+'-rules="'+index+'"]'),"Installed "+config.value.split("|")[0]+" augmentation is disabled; no bonus until restored.");
+}
+function v82AugmentationBonus(main) {
+  let best=0;
+  for(const el of document.querySelectorAll("select[data-equipment-select]")){
+    const item=byName(DATA.equipment,el.value);
+    const config=v82GearConfiguration("equipment",el.dataset.equipmentSelect);
+    if(config.name!==item.name)continue;
+    if(item.v82Config?.kind==="attribute" && config.value===main)best=Math.max(best,1);
+    if(main==="Brawn" && item.name==="Skeletal Reinforcement X" && ["1","2","3"].includes(config.value))best=Math.max(best,Number(config.value));
+  }
+  return best;
+}
 function buildItemTable(id, rows, type) {
   const table = document.getElementById(id);
   const isWeapon = type === "weapon";
@@ -1600,7 +1671,7 @@ function buildItemTable(id, rows, type) {
     const tr = document.createElement("tr");
     tr.innerHTML = `
       <td data-label="#">${i + 1}</td>
-      <td data-label="${isWeapon ? "Weapon" : "Item"}"><select data-${type}-select="${i}"></select></td>
+      <td data-label="${isWeapon ? "Weapon" : "Item"}"><select data-${type}-select="${i}"></select><div data-v82-config="${type}:${i}" hidden></div></td>
       <td data-label="${isWeapon ? "Skill" : "Type"}" data-${type}-type="${i}"></td>
       <td data-label="Weight" data-${type}-weight="${i}"></td>
       <td data-label="Rules / Notes" data-${type}-rules="${i}"></td>
@@ -1611,7 +1682,7 @@ function buildItemTable(id, rows, type) {
   table.appendChild(body);
   table.querySelectorAll(`select[data-${type}-select]`).forEach(sel => {
     const slotNames = isWeapon
-      ? DATA.lists.weapons
+      ? DATA.lists.weapons.filter(name=>byName(DATA.equipment,name).loadoutEligible!==false)
       : DATA.lists.equipment.filter(name => {
           const item = byName(DATA.equipment, name);
           return item && item.loadoutEligible !== false;
@@ -1622,7 +1693,7 @@ function buildItemTable(id, rows, type) {
       const e = byName(DATA.equipment, sel.value);
       document.querySelector(`[data-${type}-type="${i}"]`).textContent = isWeapon ? inferWeaponSkill(e.name || "") : e.type || "";
       document.querySelector(`[data-${type}-weight="${i}"]`).textContent = e.weight || "";
-      document.querySelector(`[data-${type}-rules="${i}"]`).textContent = e.mechanic || e.brief || "";
+      v82RenderGearConfiguration(type,i,e);
       document.querySelector(`[data-${type}-rarity="${i}"]`).textContent = e.rarity || "";
       if (type === "equipment") {
         applyArmourFromEquipment();
@@ -1633,6 +1704,8 @@ function buildItemTable(id, rows, type) {
 }
 
 function inferWeaponSkill(name) {
+  const item=byName(DATA.equipment,name);
+  if(item.attackSkill)return item.attackSkill+(item.alternateAttackSkill&&item.attackSkill!=="CC/BS"?" / "+item.alternateAttackSkill:"");
   if (name.includes("CC / BS")) return "CC/BS";
   if (name.includes("(CC)")) return "CC";
   if (!name) return "";
@@ -1677,13 +1750,15 @@ function collectState() {
   state.traits = [...document.querySelectorAll("select[data-trait-select]")].map(el => el.value);
   state.traitBonusChoices = [...document.querySelectorAll("select[data-trait-bonus-choice]")].map(el => el.value);
   state.talentGrantChoices = { ...talentGrantChoices };
-  state.houseRuleBuild = "v81-approved-house-rules";
+  state.houseRuleBuild = "v82-mechanical-reconciliation";
   state.talents = [...document.querySelectorAll("select[data-talent-select]")].map(el => el.value);
   state.weapons = [...document.querySelectorAll("select[data-weapon-select]")].map(el => el.value);
   state.equipment = [...document.querySelectorAll("select[data-equipment-select]")].map(el => el.value);
   state.conditions = [...document.querySelectorAll("select[data-condition-select]")].map(el => el.value);
   state.weaponNotes = [...document.querySelectorAll("input[data-weapon-note]")].map(el => el.value);
   state.equipmentNotes = [...document.querySelectorAll("input[data-equipment-note]")].map(el => el.value);
+  state.v82GearConfigurations = {};
+  for(const kind of ["weapon","equipment"]) document.querySelectorAll(`select[data-${kind}-select]`).forEach((el,index)=>{const c=v82GearConfiguration(kind,index);if(c.name===el.value&&c.name&&c.value)state.v82GearConfigurations[kind+":"+index]=c;});
   state.conditionNotes = [...document.querySelectorAll("input[data-condition-note]")].map(el => el.value);
   // Career is the sole persisted field. Older saved records are migrated in applyState().
   state.careerEligibility = activeRestrictions().filter(value => value !== "No Restrictions");
@@ -1765,6 +1840,15 @@ function applyState(rawState) {
       el.dispatchEvent(new Event("change"));
     }
   });
+  // V82.1: sparse legacy inventory is a complete snapshot, not a patch.
+  // Clear omitted slots and notes so gear cannot leak between saved characters.
+  for (const kind of ["weapon", "equipment"]) {
+    document.querySelectorAll("select[data-"+kind+"-select]").forEach(el => {
+      el.value = "";
+      el.dispatchEvent(new Event("change"));
+    });
+    document.querySelectorAll("input[data-"+kind+"-note]").forEach(el => { el.value = ""; });
+  }
   const migratedWeaponEquipment = [];
   const legacyWeaponToEquipment = {
     "Fireflies Grenade (BS)": "Fireflies Grenade",
@@ -1782,7 +1866,7 @@ function applyState(rawState) {
       if (el) { el.value = ""; el.dispatchEvent(new Event("change")); }
       return;
     }
-    if (el) { el.value = legacyStarterWeaponAliases[v] || v; el.dispatchEvent(new Event("change")); }
+    if (el) { ensureSelectValue(el,legacyStarterWeaponAliases[v] || v); el.dispatchEvent(new Event("change")); }
   });
 
   const legacyEquipmentAliases = {
@@ -1792,7 +1876,7 @@ function applyState(rawState) {
     "Medikit": "MediKit",
     "smoke bomb (BS)": "Smoke Bomb (BS)"
   };
-  const equipmentValues = (state.equipment || []).map(v => legacyEquipmentAliases[v] || v);
+  const equipmentValues = Array.from({length:10}, (_, index) => {const v=(state.equipment || [])[index] || "";return legacyEquipmentAliases[v] || v;});
   migratedWeaponEquipment.forEach(migration => {
     if (equipmentValues.includes(migration.value)) return;
     let emptyIndex = equipmentValues.findIndex(value => !value);
@@ -1811,8 +1895,9 @@ function applyState(rawState) {
   });
   equipmentValues.forEach((v, i) => {
     const el = document.querySelector(`select[data-equipment-select="${i}"]`);
-    if (el) { el.value = v; el.dispatchEvent(new Event("change")); }
+    if (el) { ensureSelectValue(el,v); el.dispatchEvent(new Event("change")); }
   });
+  for(const kind of ["weapon","equipment"])document.querySelectorAll(`select[data-${kind}-select]`).forEach((el,index)=>{const saved=state.v82GearConfigurations?.[kind+":"+index];const item=byName(DATA.equipment,el.value);v82RenderGearConfiguration(kind,index,item,saved && saved.name===item.name ? saved.value : "");});
   (state.conditions || []).forEach((v, i) => {
     const el = document.querySelector(`select[data-condition-select="${i}"]`);
     if (el) { el.value = v; el.dispatchEvent(new Event("change")); }
@@ -2156,7 +2241,7 @@ function clearEditableNotes() {
 
 function armourValueForItem(item) {
   if (!item || !/armor|armour/i.test(`${item.type || ""} ${item.name || ""}`)) return 0;
-  if (item.armourAutomation === false) return 0;
+  if (item.armourAutomation === false || item.v82Review?.status?.startsWith("Hold") || item.v82Config) return 0;
   const weight = String(item.weight || "").toLowerCase();
   const name = String(item.name || "").toLowerCase();
   if (weight.includes("heavy") || name.includes("heavy") || name.includes("powered") || name.includes("exo")) return 15;
@@ -2166,7 +2251,7 @@ function armourValueForItem(item) {
 
 function applyArmourFromEquipment() {
   const selectedEquipment = [...document.querySelectorAll("select[data-equipment-select]")]
-    .map(element => byName(DATA.equipment, element.value))
+    .map(element => {const item=byName(DATA.equipment,element.value);if(item.name==="Ad-Qali Armour X"&&["1","2","3"].includes(v82GearConfiguration("equipment",element.dataset.equipmentSelect).value))return {...item,v82Config:null,armourAutomation:true,weight:"Light"};return item;})
     .filter(item => item && item.name);
 
   let armourItem = null;
@@ -2185,6 +2270,7 @@ function applyArmourFromEquipment() {
 }
 
 function setWeaponsAndEquipment(weapons = [], equipment = []) {
+  document.querySelectorAll("[data-v82-config]").forEach(w=>{w.replaceChildren();w.dataset.itemName="";});
   document.querySelectorAll("select[data-weapon-select]").forEach((element, index) => {
     setSelectValue(`select[data-weapon-select="${index}"]`, weapons[index] || "");
   });
@@ -2209,16 +2295,16 @@ function randomGenericGear() {
   // to the simplified 5 / 10 / 15 Armour track. Source-only location-soak
   // profiles remain available for manual, GM-approved builds.
   const armourChoices = DATA.equipment.filter(item =>
-    item.loadoutEligible !== false &&
+    item.loadoutEligible !== false && item.v82RandomEligible !== false &&
     DATA.lists.equipment.includes(item.name) &&
     armourValueForItem(item) > 0);
   const armour = randomChoice(armourChoices);
   const nonArmourNames = DATA.lists.equipment.filter(name => {
     const item = byName(DATA.equipment, name);
-    return item && item.loadoutEligible !== false && armourValueForItem(item) === 0;
+    return item && item.loadoutEligible !== false && item.v82RandomEligible !== false && armourValueForItem(item) === 0;
   });
   return {
-    weapons: randomDistinct(DATA.lists.weapons, 2),
+    weapons: randomDistinct(DATA.lists.weapons.filter(name=>byName(DATA.equipment,name).v82RandomEligible!==false), 2),
     equipment: [armour.name, ...randomDistinct(nonArmourNames, 4)]
   };
 }
@@ -2387,7 +2473,7 @@ async function vaultGet(key) {
 
 function buildCharacterSnapshot(id, state) {
   return {
-    build: "v81-approved-house-rules",
+    build: "v82-mechanical-reconciliation",
     id: id || saveIdFromName(state?.characterName || currentCharacterName()),
     name: state?.characterName || currentCharacterName(),
     savedAt: state?.savedAt || new Date().toISOString(),
@@ -3130,7 +3216,9 @@ function selectedPrintTalents() {
 function selectedPrintGear(type) {
   return [...document.querySelectorAll(`select[data-${type}-select]`)]
     .map((select, index) => {
-      const entry = byName(DATA.equipment, select.value);
+      const raw = byName(DATA.equipment, select.value);
+      const config = v82GearConfiguration(type,index).value;
+      const entry = raw.name ? {...raw,mechanic:config.endsWith("|disabled")&&raw.name.includes("(Cyber)")?"Installed "+config.split("|")[0]+" augmentation disabled; no bonus.":v82ConfiguredMechanic(raw,config)} : raw;
       const note = document.querySelector(`input[data-${type}-note="${index}"]`)?.value?.trim() || "";
       return { index: index + 1, entry, note };
     })
@@ -5083,7 +5171,7 @@ function hideGlossary(options = {}) {
 
 
 document.addEventListener("DOMContentLoaded", () => {
-  document.documentElement.dataset.infinityBuild = "v81-approved-house-rules";
+  document.documentElement.dataset.infinityBuild = "v82-mechanical-reconciliation";
   pruneLegacyProfileFields();
   initLists();
   buildMainSkills();
@@ -5159,7 +5247,7 @@ window.addEventListener("load", () => {
    complete Corebook Lifepath: unsupported dice, contacts, talents and earned gear choices
    remain explicitly manual. All generated numeric bonuses are derived from a saved ledger. */
 (function installO12LifepathV74() {
-  const NEW_BUILD = "v81-approved-house-rules";
+  const NEW_BUILD = "v82-mechanical-reconciliation";
   const careerSources = DATA.o12Reference?.careerProfiles || {};
   const o12Source = DATA.o12Reference || {};
   const defaultLedger = () => ({ version: 74, lifePoints: 5, otherSpent: 0, phases: [], adolescent: null, pillar: null, criminalRecord: false });
@@ -6160,7 +6248,7 @@ window.addEventListener("load", () => {
 /* V77 Mercenaries / NA2 source scaffold retained.
    The temporary War Market foundation panel was removed because the complete
    MUH050216 sourcebook is not present in the supplied source corpus. */
-window.INFINITY_BUILD = "v81-approved-house-rules";
+window.INFINITY_BUILD = "v82-mechanical-reconciliation";
 
 /* V79: Core Equipment provenance audit — 141 named acquisitions verified; 42 related only; 78 unresolved pending further sources. */
 
@@ -6546,7 +6634,7 @@ window.INFINITY_BUILD = "v81-approved-house-rules";
     }
     return content;
   };
-  window.INFINITY_BUILD = "v81-approved-house-rules";
+  window.INFINITY_BUILD = "v82-mechanical-reconciliation";
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
   else init();
 })();

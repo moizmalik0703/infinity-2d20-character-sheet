@@ -1,0 +1,862 @@
+{
+  "records": [
+    {
+      "name": "360° Visor",
+      "original": "Gain +1d20 on Observation tests, but those tests also have +1 Complication Range.",
+      "mechanic": "+1d20 Observation when scanning surroundings; D+1 when visual overload or glare interferes."
+    },
+    {
+      "name": "Adarsana Grenade [Environment]",
+      "original": "Grenade; no direct damage; 1H; Disposable, Indiscriminate (Medium), Nonlethal, Speculative Fire, Thrown, Unsubtle. Plant/fungal Cover Soak in the affected area drops by 1 each round to zero and the zone becomes D2 Difficult Terrain.",
+      "mechanic": "Single-use environmental device. Standard Action deploy: vegetation/fungal cover is removed over 2 rounds; affected zone becomes difficult terrain (Acrobatics D2 to cross quickly). No direct damage."
+    },
+    {
+      "name": "Aeropter",
+      "original": "Aircraft, Exposed (+2§ Cover), Fragile. Scale 2; Speed 1/2; Brawn 9(+1); Structure 9; Firewall 6; Armour 2; BTS 0; Max Passengers 4; Impact 2+3§ Knockdown; no Hard Points.",
+      "mechanic": "Vehicle/remote workshop reference: Aeropter. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus."
+    },
+    {
+      "name": "Akrep TAG",
+      "original": "Scale 2; Speed 2; Brawn 17 (+1); Structure 16; Firewall 10; Armour 8; BTS 6; Impact 3+6§ Knockdown. Tail MULTI HMG; secondary Heavy Flamethrower or 2 Heavy Pistols; Clamber, Hull Down, Qutb Rasasa.",
+      "mechanic": "Vehicle/remote workshop reference: Akrep TAG. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus."
+    },
+    {
+      "name": "Akrylat-Kanone (BS)",
+      "original": "Range L; Damage 2+5§; Burst 1; 2H; Immobilising, Knockdown, Munition, Nonlethal, Spread 1, Unsubtle, Vicious 2. Holds two Reloads; after use, reloading requires a Standard Action Tech D1 test. Restriction 3 (Ariadna 2, Nomads 2, Yu Jing 2).",
+      "mechanic": "BS long range, 5d6 Mental Stress (nonlethal), two hands. Spend 1 Momentum on hit to inflict Restrained or Prone. Two loaded shots; Standard Action Tech D1 reload."
+    },
+    {
+      "name": "Azelik Poison",
+      "original": "Ingested 3; Chronic Progressive 2 (6 Momentum); Week; 1+6§ Radiation 2 physical damage.",
+      "mechanic": "Fictional GM hazard only. Resistance D2 or suffer 6d6 HP damage and Poisoned; no permanent damage or real-world exposure mechanics."
+    },
+    {
+      "name": "Baekdusan",
+      "original": "Creates a single-zone Commercial HighSec datasphere with +2 Interference Soak and can be physically disconnected from Maya. Provides no protection against an intruder with Hacking Focus 3+. Restriction 1.",
+      "mechanic": "Secure local datasphere. D+2 hostile Hacking to access isolated network; no bonus against an authenticated user. Can physically disconnect from Maya."
+    },
+    {
+      "name": "Balisong Motorcycle",
+      "original": "Exposed, Ground, Wheeled. Scale 0; Speed 3; Brawn 10; Structure 8; Firewall 6; Armour 1; BTS 0; Passenger 1; Impact 1+3§ Knockdown; Hard Points Chassis 3, Comms 1, External 1, Internal 1, Motive 1, Weapons 1. Splitwheels: Pilot D2 at +2 Complication Range can ignore up to Hazardous/Difficult Terrain 2 or vault obstacles up to 1m.",
+      "mechanic": "Vehicle/remote workshop reference: Balisong Motorcycle. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus."
+    },
+    {
+      "name": "Banduk E/Mitter",
+      "original": "Range C/M; 1+5§; Burst 1; 1H; E/M ammunition; Nonlethal. Designed for weapons with MULTI Light Mod; adding it requires a Tech test at +1 Difficulty.",
+      "mechanic": "Integrated BS 60 ft, 5d6 Firewall only against eligible electronics. Tech D2 to install in compatible light weapon modification slot; no extra attack."
+    },
+    {
+      "name": "Bardom Rifle",
+      "original": "Range M; 1+5§; Burst 2; 2H; MULTI Light Mod [light grenade launcher]; Non-Hackable; Vicious 1. Deployable repeaters can be fired as grenades at +2 Complication Range.",
+      "mechanic": "BS 60 ft, 5d6, two hands, non-hackable. Choose rifle or integrated light grenade launcher; deploy repeater instead of damaging ammunition when loaded."
+    },
+    {
+      "name": "Blade of St. George",
+      "original": "Melee; 1+5§; 2H; Grievous, Non-Hackable, Parry 2, Piercing 2, Vicious 1.",
+      "mechanic": "CC 5 ft, 5d6, two hands, ignore 2 Armour; once per round reroll one failed defensive CC die. Non-hackable."
+    },
+    {
+      "name": "Blitzen",
+      "original": "Range L; 2+5§; Burst 1; 2H; E/M2 Munition. Contains 2 Reloads; reloading after expenditure requires Tech D2 as a Standard Action.",
+      "mechanic": "BS long range, 5d6 Firewall only against eligible electronics, two hands, two loaded shots; Standard Action Tech D2 reload."
+    },
+    {
+      "name": "Boarding-Colt",
+      "original": "Range R/C; 2+4§; Burst 1; Unbalanced; Light MULTI. Primary: Unforgiving 1, Vicious 1. Secondary: Improvised 1 plus Shell qualities. Reloading the shot tube requires Tech D1 as a Standard Action.",
+      "mechanic": "BS 30 ft, 4d6, one hand; choose standard single target or shell small template. Standard Action Tech D1 reload shell tube."
+    },
+    {
+      "name": "Bounce",
+      "original": "For three hours: +1 Morale Soak and +4 Resolve. Then heal 4 Mental Damage and fall into deep REM sleep for six hours. Addiction 1 (8 doses), Compulsion 1. Overdose doubles damage and makes it mental; withdrawal 2+2§ mental damage with the source Harm Effect.",
+      "mechanic": "Fictional consumable once per long rest: recover 4 Mental Stress; D−1 Discipline for one scene; afterward must rest and cannot act until next scene."
+    },
+    {
+      "name": "Bureau Aegis Cordon Control Vehicle",
+      "original": "Scale 1, Speed 4, Brawn 9(+1), Armour 2, two passengers, Impact 1+3§.",
+      "mechanic": "Vehicle/remote workshop reference: Bureau Aegis Cordon Control Vehicle. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus."
+    },
+    {
+      "name": "Bureau Aegis Interceptor Patrol Vehicle",
+      "original": "Scale 2, Speed 4, Brawn 16(+1), Armour 4, BTS 4, seven passengers, Impact 2+6§.",
+      "mechanic": "Vehicle/remote workshop reference: Bureau Aegis Interceptor Patrol Vehicle. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus."
+    },
+    {
+      "name": "Car",
+      "original": "Exposed (+2§ Cover), Ground, Wheeled. Scale 1; Speed 2; Brawn 12 (+1); Structure 12; Firewall 6; Armour 3; BTS 1; Max Passengers 5; Impact 2+5§ (Knockdown). Hard Points Chassis 2, Comms 2, External 1, Internal 1, Motive 2, Weapons 2.",
+      "mechanic": "Vehicle/remote workshop reference: Car. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus."
+    },
+    {
+      "name": "Caskuda Jewellery",
+      "original": "Armoured 5, Comms, NFB, Concealed 1. Provides 4 Security Soak to the wearer's personal network while kept against the skin and permanently imprints on its first wearer.",
+      "mechanic": "While worn, reduce incoming Firewall damage by 4 once per encounter. Linked to first wearer; no pooled Armour."
+    },
+    {
+      "name": "Chain-Colt (BS)",
+      "original": "Range C; Damage 1+4§; Burst 1; 1H; Improvised 1, Spread 1, Torrent. If an attack generates a Complication, the weapon fails beyond repair. Restriction 4 (Jopok 1, Yu Jing 2).",
+      "mechanic": "BS 30 ft, 4d6 small template, one hand. Natural 20 complication may render weapon unusable until repaired; no automatic cancellation."
+    },
+    {
+      "name": "Cìhuái Rifle (BS)",
+      "original": "Range C/M; Damage 1+5§; Burst 2; 2H; Breaker, Expert 1, MULTI Light Mod, Toxic 1, Vicious 1. Built-in melee charge plate functions without Improvised penalty; Tech tests to repair/modify are −1 Difficulty. Restriction 3 (Mercs 2, Yu Jing 2).",
+      "mechanic": "BS 60 ft, 5d6, two hands. Choose HP or Firewall damage against eligible target; integrated melee plate uses CC 5 ft 3d6. D−1 Tech to repair/modify."
+    },
+    {
+      "name": "CLAW-2 Monkey Trap",
+      "original": "Can be used only as a Reaction when a target moves out of reach, Withdraws, or Terminates Connection. On success, cancel that movement/action and inflict 1+3§ damage.",
+      "mechanic": "Reaction with normal Momentum cost when linked target attempts to disconnect. Win opposed Hacking to cancel disconnect and deal 3d6 Firewall."
+    },
+    {
+      "name": "Contender",
+      "original": "Range M; 1+4§; Burst 1; Unbalanced; DA ammunition; Anti-Materiel 1.",
+      "mechanic": "BS 60 ft, 4d6, one hand; ignore 2 Armour against vehicles/objects."
+    },
+    {
+      "name": "Covert Dermal Grafts",
+      "original": "Gain +1d20 on non-quantronic Stealth tests, +1 Armour Soak to all limbs, and +1 additional Difficulty to detect the grafts by scanning or other methods. Restriction 4 (Yu Jing 3).",
+      "mechanic": "+1d20 Stealth against physical surveillance; D+1 to discover grafts with scan. No separate Armour."
+    },
+    {
+      "name": "Crashsuit - S&J Zephyr Armour",
+      "original": "Provides +1 Morale Soak and retains Armour Soak 1 to all locations after its normal crash protection dissolves.",
+      "mechanic": "Light Armour 5; once per encounter reduce crash or fall HP damage by 2. No extra pool after crash protection dissolves."
+    },
+    {
+      "name": "Croc Mine",
+      "original": "Mine; 2+5§; 1H; Comms, Disposable, Fragile, Indiscriminate (Close), Unsubtle, Grievous. Its chameleonwear prevents it entering the Revealed state unless the viewer is within Medium range; underwater it self-adjusts buoyancy to hold position.",
+      "mechanic": "Fictional single-use game deployable: 5d6 HP on successful game attack within small area; D+1 Observation to spot concealed device. Use approved template."
+    },
+    {
+      "name": "Cutter TAG",
+      "original": "Enclosed, Ground, Hands, Remote Presence, Single-Seat, Submersible, Walker. Scale 2; Speed 2; Brawn 17(+2); Structure 16; Firewall 10; Armour 8; BTS 6; Passengers 0; Impact 3+7§ Knockdown. Gear ECM 1, TO Camouflage; MULTI HMG. Run Silent adds +1 Difficulty to Observation while using only Careful Piloting; Run Deep ignores pressure penalties.",
+      "mechanic": "Vehicle/remote workshop reference: Cutter TAG. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus."
+    },
+    {
+      "name": "D-Thread",
+      "original": "Charge; 1+4§; 1H; Anti-Materiel 2, Concealed 3, Comms, Disposable, Piercing 2, Unsubtle, Vicious 2. Tech D2 to set; usable from Medium range or closer; repeated wrapping/coiling adds +1§ damage.",
+      "mechanic": "Fictional single-use game charge; GM-adjudicated Tech D2, 4d6 against object, ignore 2 Armour. Use approved game template."
+    },
+    {
+      "name": "Digicloak (Environment)",
+      "original": "Counts as a kit for face-to-face Stealth tests at Medium range or farther while prone, granting 1 bonus Momentum; if not revealed, grants +2§ Cover Soak against ranged attacks.",
+      "mechanic": "While prone/motionless at medium or long range, gain 1 bonus Momentum on successful opposed Stealth. Cover grants D+1 to incoming BS attacks while hidden."
+    },
+    {
+      "name": "Djanbazan Regeneration",
+      "original": "Minor Action: heal 2§ physical damage; if an Effect is rolled, heal 1 Wound. +5 BTS vs Biotech; rejects other biograft/cybernetic augmentation. After injury, Willpower tests have +2 Complication Range until sleep.",
+      "mechanic": "Once per long rest, Minor Action recover 2d6 HP, capped at maximum. No Wound or death removal. Incompatible with other full-body augmentations; D+1 Willpower until next rest after injury."
+    },
+    {
+      "name": "Djinncloak",
+      "original": "At Medium or longer range, face-to-face Stealth tests gain 2 bonus Momentum if prone/motionless. If not Revealed, gain +3§ Cover Soak against ranged attacks.",
+      "mechanic": "When prone and motionless at medium/long range, 2 bonus Momentum on successful opposed Stealth. While Hidden, incoming BS attacks D+1; no separate Armour."
+    },
+    {
+      "name": "Dogface Claws (CC)",
+      "original": "Melee; 1+2§ damage; Subtle 1; Vicious 1. Innate Dogface weapon; does not require carried gear.",
+      "mechanic": "Innate CC 5 ft, 2d6; available only in Dogface transformed form. No carried weapon slot or duplicate attack."
+    },
+    {
+      "name": "Dream Recorder",
+      "original": "Comms, Fragile. Analysing a week's data requires Psychology D2; success grants 1+2§ bonus Momentum for social skill tests targeting the subject. Failure, or any Effects, generates one Momentum and a Complication as described by the source.",
+      "mechanic": "Analyze a week of recorded dreams with Psychology D2. Success grants 2 bonus Momentum on one relevant social test with subject this session. No automatic mind reading."
+    },
+    {
+      "name": "E/Marat",
+      "original": "Range C; 1+4§; Burst 1; 1H; Torrent. On a complication the GM may drain the battery; recharge with Tech D1.",
+      "mechanic": "BS 30 ft small template, 4d6 against eligible Firewall only. Natural 20 complication may drain battery; Tech D1 recharge."
+    },
+    {
+      "name": "Electric Pulse",
+      "original": "Melee; 1+4§; Mounted; Immobilising, Stun. Can be used for Close Combat Defence Reactions for -1 Heat (minimum 0); winning the face-to-face test also inflicts the Electric Pulse damage.",
+      "mechanic": "CC 5 ft, 4d6, mounted. Spend 1 Momentum on hit to inflict Restrained or Stunned. On winning a defensive CC Reaction, deal 4d6 instead of ordinary defense; normal Reaction cost."
+    },
+    {
+      "name": "Fasji Poison",
+      "original": "Ingested; Instant; Chronic 3; 1+2§ physical damage. Effect: Staggered for 3 rounds.",
+      "mechanic": "Fictional GM hazard: Resistance D1 or 2d6 HP and Stunned for 1 round. No real-world mechanics."
+    },
+    {
+      "name": "Fayudan Poison",
+      "original": "+3 Morale Soak against intimidation/coercion. Psychology D1 plus 2 Momentum can reduce by 2 the Difficulty of extracting information in friendly conversation for an hour. Afterward Resistance D2 or suffer 2+2§ physical damage and Dazed 2 rounds.",
+      "mechanic": "Fictional GM-adjudicated social hazard: D−1 on one Psychology test in consensual interaction; afterward Resistance D2 or 2d6 HP and Stunned one round."
+    },
+    {
+      "name": "Feuerbach (BS)",
+      "original": "Source name Feuerbach; legacy (BS) identifier preserved. Long range 2+5§, Burst 2, Unbalanced, Piercing 1, Salvo (Anti-Materiel 2).",
+      "mechanic": "BS long range, 5d6, two hands, ignore 1 Armour; against vehicles/objects ignore 2 instead."
+    },
+    {
+      "name": "Fireflies Grenade",
+      "original": "Damage 2+5§; 1H; Disposable, Indiscriminate (Close), Nonlethal, Speculative Fire, Thrown, Unsubtle. After successful deployment, Analysis D1; spend Momentum to reduce effective Cover Soak by 1§ per Momentum. At 0 Cover Soak the target is Marked until leaving the zone.",
+      "mechanic": "Single-use small area marker: BS 30 ft; on hit Analysis D1 reveals target and inflicts Targetted (Hack) until it leaves area. No HP damage."
+    },
+    {
+      "name": "Fúcánglóng Arm",
+      "original": "One arm: +1d20 to tests relying on arm strength; Armour Soak 2 and immunity to extreme temperatures for that arm; unarmed strikes gain +2§ and Extended Reach. If only one is fitted and Brawn is 9 or less, Agility tests gain +1 Complication Range. Restriction 2 (Yu Jing 1).",
+      "mechanic": "+1d20 tests relying on replaced arm strength; +2d6 unarmed damage; no pooled Armour. One-arm installation with Brawn 9 or less causes D+1 Agility. Matched pair removes imbalance; aliases do not stack."
+    },
+    {
+      "name": "Fúcánglóng Arm (one arm)",
+      "original": "Gain +1d20 on tests relying on the replaced arm’s strength; that arm gains Armour Soak 2 and immunity to extreme temperatures; unarmed strikes gain +2§ and Extended Reach. If only one arm is replaced and Brawn is 9 or less, Agility tests have +1 Complication Range.",
+      "mechanic": "+1d20 tests relying on replaced arm strength; +2d6 unarmed damage; no pooled Armour. One-arm installation with Brawn 9 or less causes D+1 Agility. Matched pair removes imbalance; aliases do not stack."
+    },
+    {
+      "name": "Fúcánglóng Arms",
+      "original": "Both arms gain the Fúcánglóng benefits: +1d20 to arm-strength tests; Armour Soak 2 and immunity to extreme temperatures; unarmed strikes gain +2§ and Extended Reach. Restriction 2 (Yu Jing 1).",
+      "mechanic": "+1d20 tests relying on replaced arm strength; +2d6 unarmed damage; no pooled Armour. One-arm installation with Brawn 9 or less causes D+1 Agility. Matched pair removes imbalance; aliases do not stack."
+    },
+    {
+      "name": "Fúcánglóng Arms (both)",
+      "original": "Gain +1d20 on tests relying on arm strength; both arms gain Armour Soak 2 and immunity to extreme temperatures; unarmed strikes gain +2§ and Extended Reach. The one-arm imbalance clause does not apply to a matched pair.",
+      "mechanic": "+1d20 tests relying on replaced arm strength; +2d6 unarmed damage; no pooled Armour. One-arm installation with Brawn 9 or less causes D+1 Agility. Matched pair removes imbalance; aliases do not stack."
+    },
+    {
+      "name": "Gecko TAG",
+      "original": "Enclosed, Ground, Hands, Single-Seat, Walker. Scale 1; Speed 2; Brawn 15 (+1); Structure 16; Firewall 10; Armour 5; BTS 6; Max Passengers 1; Impact 2+6§ (Knockdown). No Hard Points. Combi Rifles ×2, Chain-Colt, Panzerfaust; ECM 1; ignores zero-G penalties.",
+      "mechanic": "Vehicle/remote workshop reference: Gecko TAG. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus."
+    },
+    {
+      "name": "Ground Spikes",
+      "original": "Armour 3, Structure 5; 2+4§ collision damage when struck.",
+      "mechanic": "Vehicle/workshop obstacle, not personal gear. On game collision, 4d6 Structure damage; obstacle Structure 5, Armour 3."
+    },
+    {
+      "name": "GT Bracelet",
+      "original": "Comms. After at least one month of continuous wear, a user with Medicine Expertise 2+ and network access gains +1d20 on tests to diagnose the wearer's health problems or provide Long-Term Care.",
+      "mechanic": "After one month continuous wear, +1d20 Medicine to diagnose wearer or provide long-term care if connected. No general Rating."
+    },
+    {
+      "name": "Gūijiă TAG",
+      "original": "Enclosed, Ground, Hands, Single-Seat, Walker. Scale 2; Speed 2; Brawn 17 (+2); Structure 16; Firewall 10; Armour 8; BTS 6; Max Passengers 1; Impact 3+7§ (Knockdown). No Hard Points. MULTI HMG, Heavy Flamethrower, AP Sword; ECM 1.",
+      "mechanic": "Vehicle/remote workshop reference: Gūijiă TAG. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus."
+    },
+    {
+      "name": "Heavy Combat Armour - Azra'il Variant",
+      "original": "Adds Exoskeleton 1 without reducing protection; its bulk adds +1 Complication Range to Agility tests.",
+      "mechanic": "Heavy Armour 15. +1d20 Athletics to lift heavy loads with powered exoskeleton; Agility tests D+1 while worn."
+    },
+    {
+      "name": "Hofrehgiyahi Poison",
+      "original": "Inhaled; Progressive 1 (2 Momentum); Hour; 1+3§ physical and mental damage. Effects can cause Dazed or +2 Complication Range to all tests if already Dazed.",
+      "mechanic": "Fictional GM hazard: Resistance D2 or 3d6 HP and 3d6 Mental Stress; spend one turn Stunned. No permanent damage."
+    },
+    {
+      "name": "Hovercraft",
+      "original": "Exposed (+4§ Cover), Ground, Hover, Watercraft. Scale 3; Speed 2; Brawn 14 (+3); Structure 20; Firewall 8; Armour 4; BTS 1; Max Passengers 14; Impact 4+6§ (E/M, Knockdown). Hard Points Chassis 3, Comms 2, External 1, Internal 2, Motive 1, Weapons 3.",
+      "mechanic": "Vehicle/remote workshop reference: Hovercraft. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus."
+    },
+    {
+      "name": "Hsien Emissary Armour",
+      "original": "Heavy Combat Armour variant. Grants +4 Morale Soak, BTS 6, Multispectral Visor 2, and an integrated nanopulser.",
+      "mechanic": "Heavy Armour 15; once per encounter reduce incoming Mental Stress damage by 4. Integrated Multispectral Visor II and Nanopulser use existing profiles."
+    },
+    {
+      "name": "Hykaate Dome Kit",
+      "original": "Survival or Tech Expertise 2+ can assemble a roughly 2 m radius dome in one hour; multiple kits combine into larger structures. Restriction 1.",
+      "mechanic": "Survival or Tech D2 and one hour assemble shelter for one small group. D−1 Resistance against ordinary weather inside; additional kits increase space, not bonus."
+    },
+    {
+      "name": "IC-X Haboob",
+      "original": "Increase by X the Difficulty of Observation tests made to discover the protected Quantronic Zone.",
+      "mechanic": "Choose Rank I–III on acquisition; protect one quantronic zone while installed."
+    },
+    {
+      "name": "Ice Crawler Transport",
+      "original": "Enclosed, Ground, Wheeled (Tracks). Scale 2; Speed 3; Brawn 13(+2); Structure 16; Firewall 6; Armour 4; BTS 1; Passengers 7; Impact 3+5§ Knockdown; Hard Points Chassis 3, Comms 2, External 1, Internal 2, Motive 2, Weapons 2. Slowmelt Flamethrower C, 2+5§, Incendiary 4, Munition, Nonlethal, Torrent. Toasty protects passengers from extreme cold; Low Gear makes Ram Through cost 1 Momentum.",
+      "mechanic": "Vehicle/remote workshop reference: Ice Crawler Transport. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus."
+    },
+    {
+      "name": "Interrogation Cell",
+      "original": "After one hour, Vicious 2 on Psywar; later 4§ mental damage after Willpower×10 min; legal consequences.",
+      "mechanic": "GM-only facility/reference: after one hour of lawful interview, +1d20 Psychology to assess testimony. No automatic harm or coercion bonus."
+    },
+    {
+      "name": "Jamal Transport",
+      "original": "Scale 4; Speed 2; Brawn 16 (+2); Structure 27; Firewall 6; Armour 2/4 at reinforced prow; BTS 1; Impact 4+7§. Cargo Cranes, Hard-headed prow and Modular Interior.",
+      "mechanic": "Vehicle/remote workshop reference: Jamal Transport. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus."
+    },
+    {
+      "name": "Jaws of Life",
+      "original": "3+5§, Grievous, Piercing 2, Vicious 2; +2 Difficulty when used to cut in melee.",
+      "mechanic": "Tech rescue tool: D−1 Tech to cut obstructing vehicle material. Improvised CC 5 ft, 5d6, attack D+2; ignore 2 Armour against objects."
+    },
+    {
+      "name": "Kanrèn Gatecrasher Armour",
+      "original": "Light Combat Armour variant with Holomask, +2§ Security Soak, Kinematika mesh, and Hidden Armour 1.",
+      "mechanic": "Light Armour 5; integrated Holomask and concealed protection. Once per encounter reduce incoming Firewall damage by 2; D+1 to detect armour beneath disguise."
+    },
+    {
+      "name": "Khafiin Microservo Armour",
+      "original": "Source location protection: Head 2, Torso 3, Arms 3, Legs 3; BTS 1; Comms, Exoskeleton 1, Self-Repairing 4. If Agility 10+, donning from storage takes 1+1§ rounds per hit location.",
+      "mechanic": "Medium Armour 10; +1d20 Athletics when powered assistance applies. Tech D1 during rest to repair; no automatic Armour refill."
+    },
+    {
+      "name": "Ki-rin Rifle (BS)",
+      "original": "Range L; Damage 1+5§; Burst 1; 2H; Ki-rin/Standard; Vicious 1, Unforgiving 1. Reloading is a Standard Action with Ballistics D0; gain +1d20 when firing Ki-rin Ammo. Restriction 1.",
+      "mechanic": "BS long range, 5d6, two hands. Standard or Ki-rin tracking ammo; +1d20 BS with Ki-rin and use its configured nonlethal tracking effect instead of damage. Standard Action reload."
+    },
+    {
+      "name": "Kukri (CC)",
+      "original": "Damage 1+4§; 1H. Primary: Non-Hackable, Piercing 1, Thrown, Unforgiving 2, Vicious 1. E/M mode: Breaker, E/M, Thrown, Unforgiving 1. Switching modes is a Minor Action. Restriction 3 (Jopok 1).",
+      "mechanic": "CC 5 ft or thrown BS 30 ft, 4d6, one hand. Normal ignores 1 Armour or E/M mode deals Firewall only against eligible electronics. Minor Action switch mode."
+    },
+    {
+      "name": "Kum Motorcycle",
+      "original": "Scale 0; Speed 3; Brawn 10 (+1); Structure 10; Firewall 6; Armour 2; BTS 0; Impact 2+4§. Chassis cache Concealed 2; Sālik! Pilot D2 +2 Complication Range can increase Speed to 4 for 2 rounds.",
+      "mechanic": "Vehicle/remote workshop reference: Kum Motorcycle. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus."
+    },
+    {
+      "name": "Kumoropu Bicycle",
+      "original": "Scale 0, Speed 2, Strength 7, Armour 1, BTS 3, Impact 1+3§. Collapses to briefcase size; Athletics D2 can push Speed to 3; Acrobatics D2 halves fall damage. Restriction 2 (Japan 1, Yu Jing 1).",
+      "mechanic": "Vehicle/remote workshop reference: Kumoropu Bicycle. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus."
+    },
+    {
+      "name": "Kumoropu Bicycle (Reinforced)",
+      "original": "Scale 0, Speed 2, Strength 8, Armour 2, BTS 3, Impact 1+4§. Retains the collapsible-frame, Crank It, and Struts abilities. Restriction 3 (Japan 2, Yu Jing 2).",
+      "mechanic": "Vehicle/remote workshop reference: Kumoropu Bicycle (Reinforced). Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus."
+    },
+    {
+      "name": "Large Improvised Explosive Device",
+      "original": "0+7§; Disposable, Indiscriminate (Medium), Unsubtle; prohibited.",
+      "mechanic": "GM-only fictional encounter hazard; 7d6 HP within approved medium game template. Not personal loadout; no construction rules."
+    },
+    {
+      "name": "Li-Turing Kit",
+      "original": "ALEPH p.68: Against a quantronic mind, +1 bonus Momentum on Analysis, Hacking, Persuade or Psychology tests if the user has Expertise 2+ in the tested skill. Requires Comms; T1.",
+      "mechanic": "Connected kit: once per encounter gain 1 bonus Momentum on successful Analysis, Hacking, Persuade or Psychology against a quantronic mind if relevant subskill Focus 2+."
+    },
+    {
+      "name": "LinkSWORD",
+      "original": "1+4§, Unbalanced, Parry 2, Vicious 1. On successful melee add 1§ quantronic damage per Hacking Focus; SWORD program rerolls per Close Combat Focus.",
+      "mechanic": "CC 5 ft, 4d6; on hit spend 1 Momentum for additional Firewall damage equal to Hacking Focus (minimum 0). Once per round reroll one failed defensive CC die."
+    },
+    {
+      "name": "Locust Rifle",
+      "original": "Range C/M; 1+5§; Burst 2; 2H; Breaker ammunition; Expert 1, MULTI Light Mod, Vicious 1. The stock includes a charge plate equivalent to a Stun Baton usable in melee without an Improvised penalty.",
+      "mechanic": "BS 60 ft, 5d6, two hands; choose HP or Firewall damage against eligible target. Integrated charge plate CC 5 ft 3d6; no extra attack."
+    },
+    {
+      "name": "Lunar Dragon Head",
+      "original": "Scale 2, Speed 2, Strength 14(+1), Armour 5, BTS 6, Impact 2+6§. Links to Lunar Dragon Modules; skilled pilots can perform Earthshaking Dance manoeuvres. Restriction 2 (Yu Jing 1).",
+      "mechanic": "Vehicle/remote workshop reference: Lunar Dragon Head. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus."
+    },
+    {
+      "name": "Matulid Rifle",
+      "original": "Range M; 1+5§; Burst 2; 2H; MULTI Light Mod [light shotgun]; Non-Hackable; Unforgiving 1; Vicious 1; chamber supports Azelik ammunition.",
+      "mechanic": "BS 60 ft, 5d6, two hands; choose rifle or integrated light shotgun (4d6, small template). Non-hackable."
+    },
+    {
+      "name": "Memories Kit",
+      "original": "Non-Hackable. Reduce Difficulty by 1 to remember childhood, family, and close friends. After 30 minutes, self-treat Mental damage with Psychology without penalty, healing 4+4§ plus 1 per Momentum; each Effect reduces healing by 1. Usually gifted rather than bought.",
+      "mechanic": "D−1 on tests to recall family/childhood. Once per long rest Psychology D2 after 30 minutes; success recover 4d6 Mental Stress capped at maximum."
+    },
+    {
+      "name": "Motorcycle",
+      "original": "Exposed, Ground, Single-Seat, Wheeled. Scale 0; Speed 3; Brawn 9; Structure 7; Firewall 6; Armour 2; BTS 1; Max Passengers 2; Impact 1+3§ (Knockdown). Hard Points Chassis 1, Comms 1, Motive 2, Weapons 1.",
+      "mechanic": "Vehicle/remote workshop reference: Motorcycle. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus."
+    },
+    {
+      "name": "Mulebot",
+      "original": "Source trooper: AGI 11, AWA 10, BRW 9(+3), COO 11, INT 7, PER 4, WIL 4; Firewall 6, Resolve 6, Structure 12, Armour 2. Electric Pulse; Repeater. Open Architecture grants Morale/Security Soak 2 when controlled by a geist/native LAI and Tech tests to modify/repair at -1 Difficulty; Tri-Sync grants +1d20 per coordinated mulebot for cargo work.",
+      "mechanic": "Vehicle/remote workshop reference: Mulebot. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus."
+    },
+    {
+      "name": "Nanopulser Jewellery",
+      "original": "Range C; 1+5§; Burst 1; Biotech, Comms, Disposable, Torrent, Vicious 2. Acts as Heritage Weapon 1 in polite social interactions with PanOceanian Elites and Hyper-Elites.",
+      "mechanic": "BS 30 ft, 5d6 small template, single use. Once per encounter +1d20 Persuade when displayed to recognizing PanOceanian elites."
+    },
+    {
+      "name": "Neokatana (CC)",
+      "original": "Damage 1+3§; Unbalanced; Non-Hackable, Piercing 3, Vicious 3. Gain +1 bonus Momentum on successful social tests with Japanese characters, but +1 Difficulty on such tests with the rest of Yu Jing. Restriction 3 (Yu Jing 4, Japan 2).",
+      "mechanic": "CC 5 ft, 3d6, two hands, ignore 3 Armour, non-hackable. Once per encounter 1 bonus Momentum on successful social test with recognizing Japanese contact; D+1 with hostile Yu Jing authority."
+    },
+    {
+      "name": "Ngam Drops",
+      "original": "Over half an hour, heal 3 mental damage and gain +1§ Morale Soak. If an Effect is rolled, Resolve is reduced by 2 for two hours. Restriction 1 (Party or Imperial 3).",
+      "mechanic": "Fictional downtime consumable once per long rest: recover 3 Mental Stress; next scene D+1 Discipline if natural 20 on recovery-related test."
+    },
+    {
+      "name": "Noimosyn",
+      "original": "For one hour gain a free d20 reroll on Analysis tests requiring concentration, memorisation or recall; Pattern Recognition grants a second free reroll. Afterwards Brawn tests are +1 Difficulty for two hours. Addiction 2 (6 doses), Compulsion 1; withdrawal 1+1§ mental damage with the source Harm Effect.",
+      "mechanic": "Fictional consumable once per long rest: for one scene reroll one failed Analysis die requiring concentration; afterward D+1 Brawn tests until next rest. No duplicate reroll."
+    },
+    {
+      "name": "Noor AR",
+      "original": "Using it for hours each day for a month halves the XP cost to acquire one specific Education Talent; Observation tests have +1 Complication Range while using it. One Noor course at a time.",
+      "mechanic": "One active study course at a time. After a month of recorded study, next eligible Education Talent/subskill advance costs one fewer earned Momentum, minimum 1. D+1 Observation while studying."
+    },
+    {
+      "name": "Olabisi Board",
+      "original": "Scale 0; Speed 1; Brawn 7; Structure 6; Firewall 6; Armour 1; BTS 2; Impact 1+3§; Superhuman Agility 1. Smart-Sail can raise Speed by 1 after Agility + Pilot test at current Speed Difficulty until a test fails.",
+      "mechanic": "Vehicle/remote workshop reference: Olabisi Board. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus."
+    },
+    {
+      "name": "Paragon Lhost",
+      "original": "ALEPH p.69: Preserves birth host's modifiers; highest attribute modifier gains an additional +2, lowest takes an additional −1, including ties. Cannot purchase if birth host has no modifiers. Inured to Disease, +1 BTS; Morale Soak equals highest attribute modifier; additional +3 BTS versus Biotech weapons. Requires GM-selected birth host/body; no automatic free skill bonus.",
+      "mechanic": "Host-only reference; GM selects valid birth host and body. Record identity using existing Host / Heritage controls; no extra inventory modifier."
+    },
+    {
+      "name": "Phoenixware Upgrade",
+      "original": "Reset may be a Hacking D0 Minor Action; reduce the post-reset Difficulty penalty to +3, reducible by 1 per Momentum. Against duly designated representatives of ALEPH or the Emperor, the device has +4 Complication Range. Restriction 2 (Yu Jing 1).",
+      "mechanic": "Hacking D0 Minor Action reset a connected device; next connected action D+2, reduce by 1 per Momentum spent (minimum D0). No instant Firewall refill."
+    },
+    {
+      "name": "Pop-pod Poison",
+      "original": "Injected; Progressive 1 (2 Momentum); Hour; 1+4§ physical damage; ineffective against BTS 1+. Effect causes Dazed; if already Dazed the victim suffocates until Resistance D1 succeeds.",
+      "mechanic": "Fictional GM hazard: Resistance D2 or 4d6 HP and Stunned one round. If already Stunned, Resistance D1 next turn to recover."
+    },
+    {
+      "name": "Prison Transport",
+      "original": "Aircraft, Enclosed. Scale 3; Speed 2/4; Brawn 13(+1); Structure 28; Firewall 10; Armour 4; BTS 5; crew/passengers 2/12; Impact 4+5§ Knockdown; Hard Points Chassis 3, Comms 2, External 2, Internal 2, Motive 1, Weapons 3. Gear ECM 1, Electric Pulse. Holding Area escape tests +1 Difficulty and can be flooded with Oneiros gas via Tech D1 from cockpit.",
+      "mechanic": "Vehicle/remote workshop reference: Prison Transport. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus."
+    },
+    {
+      "name": "Proxy Mk.0 i-Lhost",
+      "original": "ALEPH p.69: Proxy Mk.0, all-location Armour Soak 1, BTS 2, Gecko Pads, Kinematika; all Proxy models possess Cube 2.0, Nanopulser, Immune to Disease and Pain. Proxy is a Posthuman body; Quantronic Jump requires separate ability.",
+      "mechanic": "Host-only reference. Record physical body through existing Host / Heritage rules; no inventory bonus or automatic quantronic jump."
+    },
+    {
+      "name": "Qiang (CC)",
+      "original": "Damage 1+4§; 2H; Extended Reach, Monofilament, Thrown, Vicious 1. Exploit may be a Minor Action when Close Combat Focus exceeds the target's; with Focus 2+, Complication Range is only +1. Restriction 4 (Yu Jing 2).",
+      "mechanic": "CC 10 ft or thrown BS 30 ft, 4d6, two hands. Ignore 2 Armour. Once per round take Aim as Minor Action before attack if CC Focus exceeds target's."
+    },
+    {
+      "name": "Qiang, Heavy (CC)",
+      "original": "Damage 2+6§; Massive; Extended Reach, Monofilament, Vicious 1. Exploit may be a Minor Action when Close Combat or Pilot Focus exceeds the target's; with Focus 3+, Complication Range is only +1. Restriction 4 (Yu Jing 2).",
+      "mechanic": "CC 10 ft, 6d6, two hands, ignore 2 Armour. Once per round Aim as Minor Action if CC or Pilot Focus exceeds target's; no additional attack."
+    },
+    {
+      "name": "Recreation Garb",
+      "original": "ALEPH p.69: Locational Armour Soak Head 0, Torso 2, Arms 1, Legs 2, BTS 3; Hidden Armour 3, Beacon, Stealth Repeater, Recorder. When a Recreation meets an audience's expectations, +1d20 and bonus Momentum equal to Psychology Focus on relevant social tests; +2 Morale Soak.",
+      "mechanic": "Light Armour 5; integrated beacon, repeater and recorder. Once per encounter +1d20 and bonus Momentum equal to Psychology Focus on successful social test matching audience expectations."
+    },
+    {
+      "name": "Resurrection Cake",
+      "original": "ALEPH p.69: Shared approximately one week after resurrection, heals Mental damage equal to cost and one Metanoia per effect rolled for recovery from ectogenesis or new-Lhost dysmorphia. Eaten alone, benefits fall to 1+1§ healing.",
+      "mechanic": "Downtime ritual, not ordinary combat recovery. Once after new host transfer, recover 1d6 Mental Stress when sharing with companions; no Wound removal or repeated grant."
+    },
+    {
+      "name": "Rihla Rations",
+      "original": "Provides +1 Morale Soak while supplies last and feeds one traveller for one month.",
+      "mechanic": "Feeds one traveller for a month. Once per encounter D−1 Discipline against travel-related hardship while supplies last."
+    },
+    {
+      "name": "Sanctuary Service",
+      "original": "Comms, Disposable. Heals 2+2§ Mental Damage for believers, 2+4§ quantronic damage, and one Breach per Effect rolled. Free for Church employees, Military Order members and Circular workers.",
+      "mechanic": "Facility service during downtime: recover 2d6 Mental Stress or 4d6 Firewall (choose one); remove one related condition only if permitted by existing recovery rules."
+    },
+    {
+      "name": "Second Skin",
+      "original": "ALEPH p.69: Temporary injected disguise for 24 hours; reduce Difficulty of Disguise tests by 1; +1 Complication Range on social tests with people familiar with the user's face; causes one Wound as its effects wear off. Not armour.",
+      "mechanic": "Fictional disguise service: D−1 Stealth/Persuade to maintain unfamiliar disguise for one scene; D+1 with people who know original face. No Armour."
+    },
+    {
+      "name": "Sensatranslator",
+      "original": "Comms, Fragile. Base cost covers current access to a number of sensaseries equal to Earnings; increasing Maintenance by 1 grants the same number again. With GM permission, extensive related viewing can halve the XP cost of the first Expertise rank in a relevant skill.",
+      "mechanic": "Connected media translator; +1d20 Education when using relevant accessible sensaseries once per encounter. No automatic advancement or XP."
+    },
+    {
+      "name": "Sensei Wraps (CC)",
+      "original": "Damage 1+3§; Comms, Expert 1, Nonlethal, Parry 1, Stun, Subtle 1. Nonlethal can be toggled as a Free Action. Restriction 2 (Yu Jing 1).",
+      "mechanic": "CC 5 ft, 3d6. Choose HP or nonlethal Mental Stress per attack; spend 1 Momentum on hit to inflict Stunned. Once per round reroll one failed defensive CC die."
+    },
+    {
+      "name": "Seraph TAG",
+      "original": "Enclosed, Ground, Hands, Remote Presence, Single-Seat, Walker. Scale 2; Speed 2; Brawn 16(+2); Structure 16; Firewall 10; Armour 7; BTS 6; Passengers 0; Impact 3+7§ Knockdown. Gear ECM 1, Kinematika. Spitfire, Nanopulser, Seraph Greatsword. Ardour grants allied Remotes within Medium one bonus Momentum to Ballistics/Athletics; On Wings as Eagles improves obstacle/difficult-terrain movement.",
+      "mechanic": "Vehicle/remote workshop reference: Seraph TAG. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus."
+    },
+    {
+      "name": "SHIELD-2 Taharat",
+      "original": "Requires Medicine Expertise 2. Standard Action: allies within Long range wearing Bioscanners gain +2 BTS against Biotech or Toxic attacks until the start of the user’s next turn.",
+      "mechanic": "Standard Action: connected allies with bioscanners within 60 ft reduce incoming damage from fictional biotech/toxic game effects by 2 until next turn. Requires Medicine Focus 2+."
+    },
+    {
+      "name": "Shinobigatana (CC)",
+      "original": "Damage 1+5§; Unbalanced; Monofilament, Parry 1, Vicious 1. Restriction 5 (Yu Jing 3, Japan 2).",
+      "mechanic": "CC 5 ft, 5d6, two hands; ignore 2 Armour; once per round reroll one failed defensive CC die."
+    },
+    {
+      "name": "SHVYY Poison",
+      "original": "Tech D1 to apply to a melee weapon; lasts 1d20 rounds +1 per Momentum. Adds Biotech, Grievous and +4 Complication Range; a complication on application causes a Wound to the user.",
+      "mechanic": "Fictional single-use game hazard; GM adjudicates Poisoned on a failed Resistance D2. No permanent harm, formulation or real-world application rules."
+    },
+    {
+      "name": "Sigma-OXS Piailug",
+      "original": "Source variant of Vac Suit: Exo-Compass, two Sensor Suites of the purchaser's preferred type, one additional Oxygen Load and one Part. Users with Extraplanetary Focus below 3 suffer +2 Complication Range. Use the base Vac Suit profile; no separate acquisition row is provided.",
+      "mechanic": "Vac Suit variant; integrated compass, two selected sensor suites, four Oxygen Loads and one Part. Extraplanetary Focus below 3: D+1 to operate specialized sensors."
+    },
+    {
+      "name": "Small Improvised Explosive Device",
+      "original": "0+6§; Disposable, Indiscriminate (Close), Unsubtle; Concilium Convention prohibited.",
+      "mechanic": "GM-only fictional encounter hazard; 6d6 HP within approved small game template. Not personal loadout; no construction rules."
+    },
+    {
+      "name": "Smart Taxi",
+      "original": "ALEPH p.70: Vehicle (not normal personal Equipment): Scale 1, Speed 2, Strength 13, Armour 3, BTS 4, Impact 1+5§. Cabbie LAI has Pilot and Observation 9/1, Personality 9/1, Morale Soak 3. Crash-hull cushioning activates when vehicle suffers a Fault.",
+      "mechanic": "Vehicle/remote workshop reference: Smart Taxi. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus."
+    },
+    {
+      "name": "Sophotect Armour",
+      "original": "ALEPH p.70: Locational Armour Soak Head 1, Torso 2, Arms 1, Legs 2; BTS 2. With a Mother-Forge or equivalent nanofabricator, Standard Action remove Armour Soak from one location to create 2 Serum (Medicine D1) or 2 Parts (Tech D1); +2 of that resource per Momentum spent. Non-Sophotects have +2 Complication Range on conversion.",
+      "mechanic": "Light Armour 5. Once per rest, with Mother-Forge, Standard Action Medicine or Tech D1 to create two Serum or Parts, consuming 5 current Armour; no repeat until repair."
+    },
+    {
+      "name": "Speedboat",
+      "original": "Exposed (+2§ Cover), Watercraft. Scale 1; Speed 5; Brawn 12 (+1); Structure 10; Firewall 6; Armour 3; BTS 1; Max Passengers 6; Impact 2+5§ (Knockdown). Hard Points Chassis 1, Comms 2, External 1, Internal 1, Motive 2, Weapons 2.",
+      "mechanic": "Vehicle/remote workshop reference: Speedboat. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus."
+    },
+    {
+      "name": "Spike",
+      "original": "May be administered once per round to Absterge physical conditions. Each dose inflicts 1+1§ damage ignoring Armour and BTS; after ten minutes the user becomes Fatigued until a full night's sleep, and multiple doses add additional instances.",
+      "mechanic": "Fictional consumable once per encounter: remove one eligible physical condition through existing removal rules, suffer 2d6 HP ignoring Armour; become Fatigued until long rest."
+    },
+    {
+      "name": "Squalos TAG",
+      "original": "Enclosed, Ground, Hands, Remote Presence, Single-Seat, Walker. Scale 2; Speed 3; Brawn 17(+2); Structure 16; Firewall 10; Armour 8; BTS 6; Passengers 0; Impact 3+7§ Knockdown. Gear ECM 2. Mounted AP Heavy Pistol, MULTI HMG with Heavy HGL mod, and Heavy Grenade Launcher.",
+      "mechanic": "Vehicle/remote workshop reference: Squalos TAG. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus."
+    },
+    {
+      "name": "Sù-Jiàn Immediate Action Unit",
+      "original": "Source vehicle profile: Scale 0/1, Speed 3/1, Strength 14(+1), Armour 5, BTS 6, Impact 2+6§. Combat form supports integrated weapons; mobility form ignores Difficult/Hazardous Terrain. Restriction 5 (Yu Jing 4).",
+      "mechanic": "Vehicle/remote workshop reference: Sù-Jiàn Immediate Action Unit. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus."
+    },
+    {
+      "name": "Subdual Baton",
+      "original": "1+4§, Non-Hackable, Knockdown; proper use Subtle 1/Stun; misuse Vicious 1.",
+      "mechanic": "CC 5 ft, 4d6, one hand, non-hackable. Spend 1 Momentum on hit to inflict Stunned or Prone, not both."
+    },
+    {
+      "name": "Swiss Guard Armour",
+      "original": "Source variant of Heavy Combat Armour: Thermo-Optical Camouflage, Blade of St. George blessed by the pope (+3 Morale Soak), and +3 BTS from purified personal firewalls. Use the base Heavy Combat Armour profile; no separate acquisition row is provided.",
+      "mechanic": "Heavy Armour 15. Integrated camouflage D−1 visual Stealth. Once per encounter reduce incoming Mental Stress or Firewall by 3 (one track only)."
+    },
+    {
+      "name": "Sword of Office (CC)",
+      "original": "Damage 1+5§; Unbalanced; Piercing 2, Parry 3, Vicious 1. Restriction 4 (Imperial 1).",
+      "mechanic": "CC 5 ft, 5d6, two hands, ignore 2 Armour; once per round reroll one failed defensive CC die."
+    },
+    {
+      "name": "SWORD-X Samâ",
+      "original": "Security Soak is treated as Acrobatics Focus. After a successful attack, source Momentum spend can inflict 3+6§ physical damage with Knockdown, Nonlethal, Stun and Vicious X; Wounds can Daze or knock out the target.",
+      "mechanic": "Choose Rank I–III. Neural target only; use selected nonlethal profile."
+    },
+    {
+      "name": "Tactical Bow (BS)",
+      "original": "Core profile: Range C; 1+3§; Burst 1; 2H; Subtle 2; Vicious 2. Adds the higher of melee or ranged damage bonus.",
+      "mechanic": "BS 30 ft, 3d6, two hands. Quiet; no automatic extra damage from Brawn or other Ratings."
+    },
+    {
+      "name": "Tactical Magnetic Harness",
+      "original": "4§ cover to torso (not Armour Soak); encumbered with other armour except Bond Suit.",
+      "mechanic": "Mobility harness, no pooled Armour. Once per encounter reduce incoming collision HP damage by 4 while secured; incompatible with other bulky armour."
+    },
+    {
+      "name": "Tariki Poison",
+      "original": "Contact/Injected; Complex; Progressive 1 (2 Momentum); 1 round; 1+4§ physical damage. Effect causes Dazed, or Staggered if already Dazed.",
+      "mechanic": "Fictional GM hazard: Resistance D2 or 4d6 HP and Stunned one round. No real-world mechanics."
+    },
+    {
+      "name": "Thunka Charges",
+      "original": "Charge; 2+6§; 1H; Anti-Materiel 2, Comms, Disposable, Guided, Piercing 2, Spread 1, Thrown, Unsubtle, Vicious 2. Placement uses Athletics D1, +1 Difficulty per range category beyond Close, after which the charge guides itself to the target.",
+      "mechanic": "Fictional single-use game charge: BS or Athletics D1 to place on approved object, 6d6 object damage ignoring 2 Armour. No construction or real-world deployment rules."
+    },
+    {
+      "name": "Tikbalang TAG",
+      "original": "Enclosed, Ground, Hands, Single-Seat, Walker, Remote Presence. Scale 1; Speed 2; Brawn 16(+2); Structure 16; Firewall 10; Armour 6; BTS 6; Passengers 0; Impact 2+7§ Knockdown. Gear Chameleonwear, ECM 1. Tikbalang Sundang, HMG, Heavy Flamethrower. Mángangaso ignores Difficult Terrain up to controller Pilot Focus in dense vegetation.",
+      "mechanic": "Vehicle/remote workshop reference: Tikbalang TAG. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus."
+    },
+    {
+      "name": "Traktor Mul",
+      "original": "Source remote entry; restriction 3 (Ariadna 2), cost 8+3§, Maintenance 1.",
+      "mechanic": "Remote workshop/reference. GM records tracks and installed weapon; control via compatible device. No personal bonus."
+    },
+    {
+      "name": "Truck",
+      "original": "Exposed (+2§ Cover), Ground, Wheeled. Scale 2; Speed 2; Brawn 14 (+2); Structure 20; Firewall 6; Armour 4; BTS 1; Max Passengers 6; Impact 2+6§ (Knockdown). Hard Points Chassis 3, Comms 2, External 1, Internal 3, Motive 1, Weapons 2.",
+      "mechanic": "Vehicle/remote workshop reference: Truck. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus."
+    },
+    {
+      "name": "TZ Tsurugi Motorcycle",
+      "original": "Scale 0, Speed 4, Strength 12(+1), Armour 1, BTS 4, Impact 2+6§. Can boost to Speed 5 with Pilot D2 at +2 Complication Range, vault small obstacles, and reduces Hasty/Flat Out penalties for skilled riders. Restriction 4 (Japan 3, JSA 2, Yu Jing 3).",
+      "mechanic": "Vehicle/remote workshop reference: TZ Tsurugi Motorcycle. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus."
+    },
+    {
+      "name": "Vrabec Pistol",
+      "original": "Range R/C; 1+4§; Burst 1; 1H; Breaker; Concealed 1; Subtle 1; Vicious 1.",
+      "mechanic": "BS 30 ft, 4d6, one hand; choose HP or Firewall damage against eligible target. D+1 to discover concealed."
+    },
+    {
+      "name": "Wolfshot",
+      "original": "Core profile: Injury; Instant 2; 1+6§ physical damage. Wound Effect causes Bleeding. Dogfaces and their mothers are immune.",
+      "mechanic": "Fictional GM hazard: Resistance D2 or 6d6 HP and Poisoned; Dogface immune. No permanent damage."
+    },
+    {
+      "name": "XOFF",
+      "original": "ALEPH p.71: Personalised memetic virus for Cube 2.0 only. While active, +2 Complication Range to all actions; +2 bonus Momentum to Observation tests; with Discipline Focus 2+ also +2 Morale Soak. Activate/deactivate as Minor Action; deactivating needs Discipline D2 or suffer distraction for next two turns. A Complication invalidates the current compilation.",
+      "mechanic": "Cube 2.0 fictional memetic program. Minor Action toggle; active: 2 bonus Momentum on successful Observation, D+1 other tests. Discipline D2 to disengage without one round Stunned."
+    },
+    {
+      "name": "Yacht",
+      "original": "Exposed (+2§ Cover), Watercraft. Scale 4; Speed 5; Brawn 13 (+4); Structure 25; Firewall 14; Armour 2; BTS 4; Max Passengers 12; Impact 5+5§ (Knockdown). Hard Points Chassis 3, Comms 1, External 1, Internal 3, Motive 1, Weapons 2. Mounted Combi Rifles ×4; Lower Deck enclosed and separate zone.",
+      "mechanic": "Vehicle/remote workshop reference: Yacht. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus."
+    },
+    {
+      "name": "Yangwater",
+      "original": "Gain +3 Brawn and +3 Morale Soak until sleeping or becoming unconscious. For ten hours after waking, reduce Brawn and Morale Soak by 1d6 each (minimum Brawn 6, Morale Soak 0). Restriction 2 (Yu Jing 1).",
+      "mechanic": "Fictional consumable once per long rest: +2d20 Athletics on lifting/strength tests for one scene; D+1 Brawn tests next scene. No permanent Rating or soak."
+    },
+    {
+      "name": "Yě Jī Inspector Armour",
+      "original": "Light Combat Armour variant with Climbing Plus, either X-Visor or Multispectral Visor 1, and an imposing coat of office that adds +2§ damage to Psywar techniques against Yu Jing civilians and officers of inferior rank.",
+      "mechanic": "Light Armour 5. Integrated climbing pads and one selected X-Visor or Multispectral Visor I; once per encounter +2d6 Mental Stress on successful Psywar against recognizing subordinate or civilian."
+    },
+    {
+      "name": "al-Masjid AR",
+      "original": "Primarily narrative/AR utility; the source describes prayer cues, remote participation and subtle communication rather than a standalone test modifier.",
+      "mechanic": "Narrative AR utility for prayer reminders, remote participation and subtle communication; no numerical bonus."
+    },
+    {
+      "name": "Ariadnan Utility Vehicle (AUV)",
+      "original": "Scale 2; Speed 2; Brawn 14 (+2); Structure 24; Armour 4; Firewall 4; up to 6 passengers.",
+      "mechanic": "Vehicle reference: Ariadnan Utility Vehicle (AUV). Use dedicated workshop/host profile when available; otherwise GM records appropriate operating profile before use. Not personal equipment; no personal bonus."
+    },
+    {
+      "name": "Armour - Buffalo Powered",
+      "original": "Custom Armour: 15. Source qualities: Exoskeleton 3, Heavy Armour, Non-Hackable, Self-Repairing. Source loadout includes Chest Mines ×2, Heavy Pistol, Teseum Chopper and heavy-weapon options.",
+      "mechanic": "Heavy Armour 15. Powered exoskeleton: +2d20 Athletics lifting heavy loads. Non-hackable; Tech D2 during rest to repair. Integrated weapons use existing profiles and normal slots."
+    },
+    {
+      "name": "Armour - Cherkesska",
+      "original": "Custom Armour: 15. Source armour H2/T4/A3/L3; BTS 1; Bandolier; Teseum Knife; Non-Hackable; +1 Difficulty to Tech tests to alter it.",
+      "mechanic": "Heavy Armour 15; integrated bandolier and Teseum Knife use existing rules. Non-hackable; D+1 Tech to alter armour."
+    },
+    {
+      "name": "Armour - Dog-Bowl",
+      "original": "Custom Armour: 5. Source armour H2/T2/A1/L1; BTS 0; Non-Hackable.",
+      "mechanic": "Light Armour 5; non-hackable. No additional Armour pool."
+    },
+    {
+      "name": "Armour - Métros",
+      "original": "Custom Armour: 5. Source armour H0/T2/A1/L1; BTS 0; Hidden Armour 1.",
+      "mechanic": "Light Armour 5; D+1 Observation to detect protection under clothing."
+    },
+    {
+      "name": "Armour - Mormaer",
+      "original": "Custom Armour: 15. Source armour H3/T4/A3/L3; BTS 1; Non-Hackable; source grants +2 Morale in Caledonia.",
+      "mechanic": "Heavy Armour 15, non-hackable. Once per encounter reduce incoming Mental Stress damage by 2 while in Caledonia."
+    },
+    {
+      "name": "Armour - USARF Fighting Uniform",
+      "original": "Custom Armour: 5. Source armour H1/T2/A1/L1; BTS 0; Non-Hackable; enhances Stealth.",
+      "mechanic": "Light Armour 5; non-hackable. D−1 Stealth in matching terrain."
+    },
+    {
+      "name": "Arroaz Skimmer",
+      "original": "Scale 2; Speed 4; Brawn 14 (+3); Structure 18; Armour 3; BTS 1; up to 4 passengers; enclosed hover watercraft.",
+      "mechanic": "Vehicle reference: Arroaz Skimmer. Use dedicated workshop/host profile when available; otherwise GM records appropriate operating profile before use. Not personal equipment; no personal bonus."
+    },
+    {
+      "name": "Baba",
+      "original": "For 12 hours gain +1d20 to Resistance and Discipline tests against cold; for 4 hours afterward take double damage from extreme heat/cold. Source also defines addiction/withdrawal.",
+      "mechanic": "Fictional consumable once per long rest: +1d20 Resistance or Discipline against cold for one scene. Next scene D+1 Resistance against temperature hazards."
+    },
+    {
+      "name": "Backwoods ATV",
+      "original": "Scale 1; Speed 2; Brawn 10 (+1); Structure 14; Armour 2; up to 2 passengers; rugged all-terrain vehicle.",
+      "mechanic": "Vehicle reference: Backwoods ATV. Use dedicated workshop/host profile when available; otherwise GM records appropriate operating profile before use. Not personal equipment; no personal bonus."
+    },
+    {
+      "name": "Bagh-Mari Armour",
+      "original": "Source variant of Medium Combat Armour: biome-specific adaptations and Chameleonwear coatings (aquatic, desert or jungle) plus Multispectral Visor 1. Use the base Medium Combat Armour profile; no separate acquisition row is provided.",
+      "mechanic": "Medium Armour 10; select aquatic, desert or jungle biome. D−1 Stealth in chosen biome; integrated Multispectral Visor I."
+    },
+    {
+      "name": "Bio-Invulnerability Augmentation",
+      "original": "+6 BTS against Biotech attacks; Vigour −1 while installed. Each unpaid month of Maintenance reduces the BTS bonus by 1 until maintenance is paid.",
+      "mechanic": "While maintained, reduce incoming fictional biotech damage by 6 once per encounter; maximum HP −1, manual cap. Each missed monthly maintenance reduces reduction by 1 to minimum 0."
+    },
+    {
+      "name": "Blu Khat",
+      "original": "For 4 hours: no sleep-deprivation Resistance tests, heal 1 Resolve every 10 minutes, +1d20 Observation and Personality tests. Addiction 1 (4 doses), Compulsion 1; source also defines withdrawal.",
+      "mechanic": "Fictional consumable once per long rest: recover 1d6 Mental Stress and +1d20 Observation for one scene. Does not replace sleep."
+    },
+    {
+      "name": "Bond Suit (Heavy)",
+      "original": "Head 0/Torso 3/Arm 2/Leg 1/BTS 1; Hidden 2.",
+      "mechanic": "Medium Armour 10; D+2 Observation to discover concealed armour under ordinary clothing."
+    },
+    {
+      "name": "Bond Suit (Summer)",
+      "original": "Head 0/Torso 2/Arm 1/Leg 1/BTS 1; Hidden 2.",
+      "mechanic": "Light Armour 5; D+2 Observation to discover concealed armour under ordinary clothing."
+    },
+    {
+      "name": "Bureau Aegis Rapid Deployment Vehicle",
+      "original": "Scale 3, Speed 4/2, Brawn 18(+1), Armour 4, BTS 4; modular cargo, Ground Suppression and Cover Plating.",
+      "mechanic": "Vehicle reference: Bureau Aegis Rapid Deployment Vehicle. Use dedicated workshop/host profile when available; otherwise GM records appropriate operating profile before use. Not personal equipment; no personal bonus."
+    },
+    {
+      "name": "Chongqing Quantronic Security Kit",
+      "original": "After the user's first Breach, subsequent hacking attempts are +1 Difficulty until a second Breach or the attacker succeeds at Analysis D2. Three installations; install in five minutes with Hacking D0. Restriction 3 (Yu Jing 2).",
+      "mechanic": "After first successful hostile Hacking attack, subsequent attacks D+1 until a second hit or attacker succeeds on Analysis D2. Hacking D0 to install; three installations."
+    },
+    {
+      "name": "Cod",
+      "original": "With a month of daily use plus intense exercise, it improves the effective difficulty of increasing Brawn as described by the source; an Effect can cause a harmful reaction and a Wound.",
+      "mechanic": "Fictional training aid: after one month of GM-recorded supervised training, next eligible Brawn advance costs 4 earned Momentum instead of 5. No immediate Rating."
+    },
+    {
+      "name": "Collapsible Exoskeleton",
+      "original": "Head 0/Torso 2/Arm 1/Leg 1/BTS 0; Exoskeleton 1. Deployment requires 5 min and Tech D1.",
+      "mechanic": "Light Armour 5 while deployed; +1d20 Athletics to lift heavy loads with powered assistance. Five minutes and Tech D1 to deploy."
+    },
+    {
+      "name": "Disaster Recovery Suit",
+      "original": "Rescue TAG frame; mechanical stats depend on the particular TAG originally used.",
+      "mechanic": "Vehicle reference: Disaster Recovery Suit. Use dedicated workshop/host profile when available; otherwise GM records appropriate operating profile before use. Not personal equipment; no personal bonus."
+    },
+    {
+      "name": "Doc Armour",
+      "original": "Source variant of Light Combat Armour: MediKit in right forearm with an 8-Serum magazine, Bioscanner in left forearm, and backpack of Basic Medical Supplies. Use the base Light Combat Armour profile; no separate acquisition row is provided.",
+      "mechanic": "Light Armour 5; integrated MediKit, Bioscanner and medical supplies. Use existing Medicine and recovery rules; no extra revival."
+    },
+    {
+      "name": "ExcelRate",
+      "original": "Gain +1d20 on Coordination- and Awareness-based tests for 1d6 rounds; afterward become Dazed for 1d3 rounds. Overlapping doses can cause Staggered; source defines addiction/withdrawal.",
+      "mechanic": "Fictional single-use consumable once per long rest: +1d20 Coordination or Awareness tests for one round; afterward Stunned one round. No stacking."
+    },
+    {
+      "name": "First Responder Uniform",
+      "original": "Head 1/Torso 2/Arm 1/Leg 1/BTS 3; emergency tools and beacon.",
+      "mechanic": "Light Armour 5; integrated emergency tools and beacon use existing rules."
+    },
+    {
+      "name": "Gamma Armour",
+      "original": "Head 4/Torso 5/Arm 3/Leg 4/BTS 4; Exoskeleton 3, Bioscanner.",
+      "mechanic": "Heavy Armour 15; +2d20 Athletics to lift heavy loads with powered assistance; integrated bioscanner."
+    },
+    {
+      "name": "Gesar Augmentation",
+      "original": "Requires the Dragon-Blooded trait. Halves the XP cost to increase attributes, up to a maximum rating of 11 per attribute. Restriction 5 (Dragon-Blooded 1).",
+      "mechanic": "Requires Dragon-Blooded. Once per session one main-skill advance costs 4 earned Momentum instead of 5 if its current Rating is below 11. No automatic Rating."
+    },
+    {
+      "name": "Hexas Nightwear",
+      "original": "Source variant of Armoured Clothing: Hidden Armour 2, Kinematika, Thermo-Optical Camouflage. Use the base Armoured Clothing profile; no separate acquisition row is provided.",
+      "mechanic": "Light Armour 5; D+2 to discover armour; D−1 Stealth against visual surveillance while active."
+    },
+    {
+      "name": "i-Kohl Athnansaa",
+      "original": "After a successful Stealth or Close Combat D2 application, the target becomes Staggered for 2 rounds and remembering the event becomes harder as described by the source.",
+      "mechanic": "Fictional game effect only: opposed Stealth or CC D2 at GM discretion; target Stunned one round if affected. No memory alteration or automatic success."
+    },
+    {
+      "name": "i-Kohl Bilqis",
+      "original": "On physical contact, Persuade D1; spend up to 3 Momentum for bonus d20s on relevant attraction/seduction negotiation until sleep. Source raises Difficulty for normally unattracted targets and grants immunity after failure.",
+      "mechanic": "Fictional social utility only: in a mutually willing interaction, once per encounter +1d20 Persuade. No override of consent, automatic attraction, or effect on unwilling targets."
+    },
+    {
+      "name": "i-Kohl Ta’riya-t",
+      "original": "Animal Handling D1; spending 1 Momentum on Metanoia can make an animal friendly, suppress a guard alert, or provide bonus Momentum in social interaction with its owner. Intelligent/uplifted creatures are immune.",
+      "mechanic": "Animal Handling D1; on success spend 1 Momentum to calm ordinary animal for one scene. No effect on intelligent/uplifted creatures."
+    },
+    {
+      "name": "Knight of Santiago Armour",
+      "original": "Source variant of Powered Combat Armour: incorporates a vac suit with three additional Oxygen Loads, two Parts of sealant/emergency patches, and a powered multitool. Use the base Powered Combat Armour profile; no separate acquisition row is provided.",
+      "mechanic": "Heavy Armour 15; integrated vac suit, three extra Oxygen Loads, two Parts and Powered Multitool. No extra Armour pool."
+    },
+    {
+      "name": "Nannie-Pump",
+      "original": "ALEPH pp.68–69: Implanted nannie-synthesising artificial heart; +1 BTS and +1 Resolve; requires medical integration, software updates and Maintenance 1.",
+      "mechanic": "Installed and maintained implant. Once per encounter reduce incoming Firewall by 1; maximum Mental Stress +1 (manual cap, no refill). Does not stack with Nannies."
+    },
+    {
+      "name": "Nannies",
+      "original": "ALEPH p.68: Daily blood-borne medical nanites give +1 BTS and +1 Resolve while maintained. Personalised initial analysis paid once per body; effects stop on missed maintenance and resume on payment.",
+      "mechanic": "While maintained, once per encounter reduce incoming Firewall by 1; maximum Mental Stress +1 (manual cap, no refill). Does not stack with Nannie-Pump."
+    },
+    {
+      "name": "Numbfish (CC)",
+      "original": "Sword of Office variant with Stun. Effects rolled while Parrying can be applied to the next attack to trigger Stun and extend the Staggered condition.",
+      "mechanic": "CC 5 ft, 5d6, two hands; spend 1 Momentum on hit to inflict Stunned one round. Once per round reroll one failed defensive CC die."
+    },
+    {
+      "name": "Odalisque Augmentation",
+      "original": "Superhuman Personality 2; Psywar gains Grievous. Compatible with Silk Full-Body augmentations but incompatible with cybernetics/biografts. Source lists outsider prerequisites.",
+      "mechanic": "Installed full-body adaptation: +2d20 Persuade when relevant; once per encounter +1d6 Mental Stress on successful Psywar. No permanent Personality Rating; incompatible with other full-body cybernetic/biograft augmentations."
+    },
+    {
+      "name": "Official Vehicle",
+      "original": "Scale 1; Speed 3; Brawn/Strength 13 (+1); Armour 4; BTS 4; high-restriction Rodinan official vehicle.",
+      "mechanic": "Vehicle reference: Official Vehicle. Use dedicated workshop/host profile when available; otherwise GM records appropriate operating profile before use. Not personal equipment; no personal bonus."
+    },
+    {
+      "name": "Ore Hauler",
+      "original": "Scale 3; Speed 3; Brawn/Strength 16 (+3); Armour 4; BTS 1; heavy industrial transport.",
+      "mechanic": "Vehicle reference: Ore Hauler. Use dedicated workshop/host profile when available; otherwise GM records appropriate operating profile before use. Not personal equipment; no personal bonus."
+    },
+    {
+      "name": "Photoreactive Coating",
+      "original": "Source camouflage upgrade; bulk purchases are easier than normal. Treat as an equipment modification rather than body armour.",
+      "mechanic": "Equipment modification: D−1 Stealth against visual surveillance when coated item is being concealed. No separate Armour."
+    },
+    {
+      "name": "Proxy Mk.0-5 i-Lhost",
+      "original": "Narrative body option. Supports multi-body or remote-presence concepts with GM permission.",
+      "mechanic": "Host body reference, not personal equipment. GM records selected body through existing Host / Heritage controls; no inventory bonus."
+    },
+    {
+      "name": "Trail Bike",
+      "original": "Scale 0; Speed 3; Brawn/Strength 8; Armour 1; light frontier bike.",
+      "mechanic": "Vehicle reference: Trail Bike. Use dedicated workshop/host profile when available; otherwise GM records appropriate operating profile before use. Not personal equipment; no personal bonus."
+    }
+  ],
+  "restoredSelectable": [
+    "AECM",
+    "Agamemnon",
+    "Amygdawire Augmentation",
+    "Bocce Grenade",
+    "CLAW-2 Black Widow",
+    "Flammenspeer",
+    "Flashsocket",
+    "Fulgor Rifle (BS)",
+    "Garn Grub",
+    "Glavar Powder",
+    "Idaho",
+    "J-Tabby Socks",
+    "Jaws of Life",
+    "Khat/un Augmentation X",
+    "Khonsu",
+    "Krab Gauntlet, VaNk",
+    "L-gland",
+    "LinkSWORD",
+    "Lizard Suit",
+    "MaiSa Armour",
+    "Mess",
+    "Mgomo Tube (BS)",
+    "Mother-Forge",
+    "Multithreaded Consciousness",
+    "Naught (1 day’s dose)",
+    "Naughties (1 month)",
+    "Neurocinetics Augmentation",
+    "Nomad Spear X (CC)",
+    "Null",
+    "Old Steely",
+    "Resurrection Cake",
+    "Slag-cannon (BS)",
+    "Slammer (Ammo Type) (CC)",
+    "Smart Grenade Launcher",
+    "Smart MULTI Pistol",
+    "Smart MULTI Sniper Rifle",
+    "Sparrowfall",
+    "Spektr Armour",
+    "Subdual Baton",
+    "SWORD-1 Fritz",
+    "Tactical Magnetic Harness",
+    "Tattletale Grenade",
+    "Toque-Farra Spines",
+    "UPGRADE Fadeware",
+    "UPGRADE Solifugae",
+    "XOFF"
+  ]
+}
