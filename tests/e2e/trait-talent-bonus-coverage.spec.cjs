@@ -26,7 +26,7 @@ test('Trait and Talent catalogue has no blank or invalid Primary/Secondary bonus
   expect(result.talents).toBe(baseline.counts.talents);
   expect(result.bad).toEqual([]);
   expect([result.single,result.choice,result.special]).toEqual([baseline.counts.legacySingle,baseline.counts.legacyChoice,baseline.counts.legacySpecial]);
-  expect(result.catfall.primary).toBe('Athletics');
+  expect(result.catfall.primary).toBe('Acrobatics');
   expect(result.catfall.secondary).toBe('Not applicable');
   expect(result.catfall.skillMappingNote).toContain('Acrobatics');
 });
@@ -73,21 +73,23 @@ test('Two choice-based Traits work independently and persist in an XML roundtrip
   expect(await rating(page,'Ballistics')).toBe(oldBallistics+1);
 });
 
-test('Conditional Thievery starts at zero; Catfall maps to Athletics only',async({page})=>{
+test('Conditional Thievery starts at zero; Catfall maps to Acrobatics only',async({page})=>{
   await openSheet(page);
   const oldThievery=await rating(page,'Thievery');
   const oldAthletics=await rating(page,'Athletics');
+  const oldAcrobatics=await rating(page,'Acrobatics');
   const oldBrawn=await rating(page,'Brawn');
   await page.locator('select[data-trait-select="0"]').selectOption('It Takes One to Know One');
   expect(await rating(page,'Thievery')).toBe(oldThievery);
   await page.locator('select[data-trait-bonus-choice="0"]').selectOption('Thievery');
   expect(await rating(page,'Thievery')).toBe(oldThievery+1);
   await page.locator('select[data-talent-select="0"]').selectOption('Catfall');
-  await expect(page.locator('[data-talent-primary="0"]')).toHaveText('Athletics');
+  await expect(page.locator('[data-talent-primary="0"]')).toHaveText('Acrobatics');
   await expect(page.locator('[data-talent-secondary="0"]')).toHaveText('Not applicable');
-  // Catfall affects falling damage, not Athletics Rating.
+  // Catfall affects falling damage, not Acrobatics or Athletics Rating.
   expect(await rating(page,'Athletics')).toBe(oldAthletics);
-  await expect(page.locator('[data-skill-rule="Athletics"]')).toContainText('situational effect');
-  expect(await page.locator('[data-skill-rule="Athletics"]').getAttribute('title')).toContain('one zone shorter');
+  expect(await rating(page,'Acrobatics')).toBe(oldAcrobatics);
+  await expect(page.locator('[data-skill-rule="Acrobatics"]')).toContainText('situational effect');
+  expect(await page.locator('[data-skill-rule="Acrobatics"]').getAttribute('title')).toContain('10 ft');
   expect(await rating(page,'Brawn')).toBe(oldBrawn);
 });
