@@ -11975,7 +11975,7 @@ window.INFINITY_DATA = {
       "type": "Tool",
       "name": "360° Visor",
       "brief": "Unimplanted all-direction vision visor.",
-      "mechanic": "Gain +1d20 on Observation tests, but those tests also have +1 Complication Range.",
+      "mechanic": "+1d20 Observation when scanning surroundings; D+1 when visual overload or glare interferes.",
       "rarity": "",
       "weight": "",
       "cost": "7+2§",
@@ -11985,7 +11985,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 74,
-      "sourceRestriction": "3 (Haqqislam 1)"
+      "sourceRestriction": "3 (Haqqislam 1)",
+      "v821LegacyReview": {
+        "original": "Gain +1d20 on Observation tests, but those tests also have +1 Complication Range.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Tool",
@@ -12144,14 +12148,18 @@ window.INFINITY_DATA = {
       "type": "Explosive",
       "name": "Adarsana Grenade [Environment]",
       "brief": "Biome-specific nanotech pesticide grenade that destroys plant cover.",
-      "mechanic": "Grenade; no direct damage; 1H; Disposable, Indiscriminate (Medium), Nonlethal, Speculative Fire, Thrown, Unsubtle. Plant/fungal Cover Soak in the affected area drops by 1 each round to zero and the zone becomes D2 Difficult Terrain.",
+      "mechanic": "Single-use environmental device. Standard Action deploy: vegetation/fungal cover is removed over 2 rounds; affected zone becomes difficult terrain (Acrobatics D2 to cross quickly). No direct damage.",
       "cost": "5+2§ per 3",
       "tariff": "T2 (no tariff for Military Orders)",
       "category": "Explosive Device",
       "subtype": "Grenade",
       "loadoutEligible": true,
       "sourcePage": 67,
-      "sourceRestriction": "3 (Illicit 1)"
+      "sourceRestriction": "3 (Illicit 1)",
+      "v821LegacyReview": {
+        "original": "Grenade; no direct damage; 1H; Disposable, Indiscriminate (Medium), Nonlethal, Speculative Fire, Thrown, Unsubtle. Plant/fungal Cover Soak in the affected area drops by 1 each round to zero and the zone becomes D2 Difficult Terrain.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Weapon",
@@ -12363,14 +12371,19 @@ window.INFINITY_DATA = {
       "type": "Vehicle",
       "name": "Aeropter",
       "brief": "Lightweight civilian VTOL used as communal transport and aircab.",
-      "mechanic": "Aircraft, Exposed (+2§ Cover), Fragile. Scale 2; Speed 1/2; Brawn 9(+1); Structure 9; Firewall 6; Armour 2; BTS 0; Max Passengers 4; Impact 2+3§ Knockdown; no Hard Points.",
+      "mechanic": "Vehicle/remote workshop reference: Aeropter. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus.",
       "cost": "10+2§",
       "tariff": "—",
       "category": "Other Item",
       "subtype": "Aircraft",
       "loadoutEligible": false,
       "sourcePage": 68,
-      "sourceRestriction": "1"
+      "sourceRestriction": "1",
+      "v82RandomEligible": false,
+      "v821LegacyReview": {
+        "original": "Aircraft, Exposed (+2§ Cover), Fragile. Scale 2; Speed 1/2; Brawn 9(+1); Structure 9; Firewall 6; Armour 2; BTS 0; Max Passengers 4; Impact 2+3§ Knockdown; no Hard Points.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "name": "Agamemnon",
@@ -12470,7 +12483,7 @@ window.INFINITY_DATA = {
       "type": "Vehicle",
       "name": "Akrep TAG",
       "brief": "XPR-5 Akrep TAG of the Maghariba Guard.",
-      "mechanic": "Scale 2; Speed 2; Brawn 17 (+1); Structure 16; Firewall 10; Armour 8; BTS 6; Impact 3+6§ Knockdown. Tail MULTI HMG; secondary Heavy Flamethrower or 2 Heavy Pistols; Clamber, Hull Down, Qutb Rasasa.",
+      "mechanic": "Vehicle/remote workshop reference: Akrep TAG. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus.",
       "rarity": "",
       "weight": "",
       "cost": "14+3§",
@@ -12480,13 +12493,18 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 74,
-      "sourceRestriction": "5 (Haqqislam 4)"
+      "sourceRestriction": "5 (Haqqislam 4)",
+      "v82RandomEligible": false,
+      "v821LegacyReview": {
+        "original": "Scale 2; Speed 2; Brawn 17 (+1); Structure 16; Firewall 10; Armour 8; BTS 6; Impact 3+6§ Knockdown. Tail MULTI HMG; secondary Heavy Flamethrower or 2 Heavy Pistols; Clamber, Hull Down, Qutb Rasasa.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Weapon",
       "name": "Akrylat-Kanone (BS)",
       "brief": "A long-range anti-armour adhesive launcher mass-produced in Yu Jing from a Nomad design.",
-      "mechanic": "Range L; Damage 2+5§; Burst 1; 2H; Immobilising, Knockdown, Munition, Nonlethal, Spread 1, Unsubtle, Vicious 2. Holds two Reloads; after use, reloading requires a Standard Action Tech D1 test. Restriction 3 (Ariadna 2, Nomads 2, Yu Jing 2).",
+      "mechanic": "BS long range, 5d6 Mental Stress (nonlethal), two hands. Spend 1 Momentum on hit to inflict Restrained or Prone. Two loaded shots; Standard Action Tech D1 reload.",
       "rarity": "Rare",
       "weight": "Heavy",
       "cost": "9+1§; T2",
@@ -12496,7 +12514,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
       "sourcePage": 82,
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821LegacyReview": {
+        "original": "Range L; Damage 2+5§; Burst 1; 2H; Immobilising, Knockdown, Munition, Nonlethal, Spread 1, Unsubtle, Vicious 2. Holds two Reloads; after use, reloading requires a Standard Action Tech D1 test. Restriction 3 (Ariadna 2, Nomads 2, Yu Jing 2).",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "AR Program",
@@ -14266,17 +14288,22 @@ window.INFINITY_DATA = {
       "type": "Poison",
       "name": "Azelik Poison",
       "brief": "Tuareg poison that induces Azelik Syndrome.",
-      "mechanic": "Ingested 3; Chronic Progressive 2 (6 Momentum); Week; 1+6§ Radiation 2 physical damage.",
+      "mechanic": "Fictional GM hazard only. Resistance D2 or suffer 6d6 HP damage and Poisoned; no permanent damage or real-world exposure mechanics.",
       "rarity": "",
       "weight": "",
       "cost": "4+3§",
       "category": "Other Item",
       "subtype": "Poison",
-      "loadoutEligible": true,
+      "loadoutEligible": false,
       "loadoutConditional": false,
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 73,
-      "sourceRestriction": "3 (Tuareg 1)"
+      "sourceRestriction": "3 (Tuareg 1)",
+      "v821LegacyReview": {
+        "original": "Ingested 3; Chronic Progressive 2 (6 Momentum); Week; 1+6§ Radiation 2 physical damage.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "v82RandomEligible": false
     },
     {
       "type": "Ammunition",
@@ -14380,7 +14407,7 @@ window.INFINITY_DATA = {
       "type": "Tool",
       "name": "Baekdusan",
       "brief": "A household physical datasphere repository shaped after the revered Baekdusan mountain.",
-      "mechanic": "Creates a single-zone Commercial HighSec datasphere with +2 Interference Soak and can be physically disconnected from Maya. Provides no protection against an intruder with Hacking Focus 3+. Restriction 1.",
+      "mechanic": "Secure local datasphere. D+2 hostile Hacking to access isolated network; no bonus against an authenticated user. Can physically disconnect from Maya.",
       "rarity": "Common",
       "weight": "Medium",
       "cost": "7; no Tariff; Maintenance 1",
@@ -14389,7 +14416,11 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
-      "sourcePage": 82
+      "sourcePage": 82,
+      "v821LegacyReview": {
+        "original": "Creates a single-zone Commercial HighSec datasphere with +2 Interference Soak and can be physically disconnected from Maya. Provides no protection against an intruder with Hacking Focus 3+. Restriction 1.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "rarity": "",
@@ -14439,14 +14470,19 @@ window.INFINITY_DATA = {
       "type": "Vehicle",
       "name": "Balisong Motorcycle",
       "brief": "High-performance PanOceanian daredevil motorcycle with splitwheel suspension.",
-      "mechanic": "Exposed, Ground, Wheeled. Scale 0; Speed 3; Brawn 10; Structure 8; Firewall 6; Armour 1; BTS 0; Passenger 1; Impact 1+3§ Knockdown; Hard Points Chassis 3, Comms 1, External 1, Internal 1, Motive 1, Weapons 1. Splitwheels: Pilot D2 at +2 Complication Range can ignore up to Hazardous/Difficult Terrain 2 or vault obstacles up to 1m.",
+      "mechanic": "Vehicle/remote workshop reference: Balisong Motorcycle. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus.",
       "cost": "9+3§",
       "tariff": "T1",
       "category": "Other Item",
       "subtype": "Motorcycle",
       "loadoutEligible": false,
       "sourcePage": 68,
-      "sourceRestriction": "2"
+      "sourceRestriction": "2",
+      "v82RandomEligible": false,
+      "v821LegacyReview": {
+        "original": "Exposed, Ground, Wheeled. Scale 0; Speed 3; Brawn 10; Structure 8; Firewall 6; Armour 1; BTS 0; Passenger 1; Impact 1+3§ Knockdown; Hard Points Chassis 3, Comms 1, External 1, Internal 1, Motive 1, Weapons 1. Splitwheels: Pilot D2 at +2 Complication Range can ignore up to Hazardous/Difficult Terrain 2 or vault obstacles up to 1m.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Area Control",
@@ -14493,7 +14529,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Banduk E/Mitter",
       "brief": "Underslung electromagnetic launcher favoured by Akali commandos.",
-      "mechanic": "Range C/M; 1+5§; Burst 1; 1H; E/M ammunition; Nonlethal. Designed for weapons with MULTI Light Mod; adding it requires a Tech test at +1 Difficulty.",
+      "mechanic": "Integrated BS 60 ft, 5d6 Firewall only against eligible electronics. Tech D2 to install in compatible light weapon modification slot; no extra attack.",
       "cost": "6+4§",
       "tariff": "T1",
       "category": "Weapon",
@@ -14501,13 +14537,17 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "sourcePage": 68,
       "sourceRestriction": "3",
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821LegacyReview": {
+        "original": "Range C/M; 1+5§; Burst 1; 1H; E/M ammunition; Nonlethal. Designed for weapons with MULTI Light Mod; adding it requires a Tech test at +1 Difficulty.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Weapon",
       "name": "Bardom Rifle",
       "brief": "Custom Haqqislamite rifle with a wide-bore light grenade launcher.",
-      "mechanic": "Range M; 1+5§; Burst 2; 2H; MULTI Light Mod [light grenade launcher]; Non-Hackable; Vicious 1. Deployable repeaters can be fired as grenades at +2 Complication Range.",
+      "mechanic": "BS 60 ft, 5d6, two hands, non-hackable. Choose rifle or integrated light grenade launcher; deploy repeater instead of damaging ammunition when loaded.",
       "rarity": "",
       "weight": "",
       "cost": "6+2§",
@@ -14518,7 +14558,11 @@ window.INFINITY_DATA = {
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 73,
       "sourceRestriction": "2 (Haqqislam 1)",
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821LegacyReview": {
+        "original": "Range M; 1+5§; Burst 2; 2H; MULTI Light Mod [light grenade launcher]; Non-Hackable; Vicious 1. Deployable repeaters can be fired as grenades at +2 Complication Range.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Augmentation",
@@ -14772,7 +14816,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Blade of St. George",
       "brief": "Teseum-edged greatsword carried by Knights Hospitallers.",
-      "mechanic": "Melee; 1+5§; 2H; Grievous, Non-Hackable, Parry 2, Piercing 2, Vicious 1.",
+      "mechanic": "CC 5 ft, 5d6, two hands, ignore 2 Armour; once per round reroll one failed defensive CC die. Non-hackable.",
       "cost": "8+2§",
       "tariff": "T1",
       "category": "Weapon",
@@ -14780,13 +14824,17 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "sourcePage": 68,
       "sourceRestriction": "3 (PanOceania 2)",
-      "attackSkill": "CC"
+      "attackSkill": "CC",
+      "v821LegacyReview": {
+        "original": "Melee; 1+5§; 2H; Grievous, Non-Hackable, Parry 2, Piercing 2, Vicious 1.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Weapon",
       "name": "Blitzen",
       "brief": "E/M pulse launcher based on the Panzerfaust.",
-      "mechanic": "Range L; 2+5§; Burst 1; 2H; E/M2 Munition. Contains 2 Reloads; reloading after expenditure requires Tech D2 as a Standard Action.",
+      "mechanic": "BS long range, 5d6 Firewall only against eligible electronics, two hands, two loaded shots; Standard Action Tech D2 reload.",
       "rarity": "",
       "weight": "",
       "cost": "8+1§",
@@ -14797,7 +14845,11 @@ window.INFINITY_DATA = {
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 73,
       "sourceRestriction": "3 (Haqqislam 2)",
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821LegacyReview": {
+        "original": "Range L; 2+5§; Burst 1; 2H; E/M2 Munition. Contains 2 Reloads; reloading after expenditure requires Tech D2 as a Standard Action.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Drug",
@@ -14851,7 +14903,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Boarding-Colt",
       "brief": "Heavy revolver with a single-shot underbarrel shotgun tube.",
-      "mechanic": "Range R/C; 2+4§; Burst 1; Unbalanced; Light MULTI. Primary: Unforgiving 1, Vicious 1. Secondary: Improvised 1 plus Shell qualities. Reloading the shot tube requires Tech D1 as a Standard Action.",
+      "mechanic": "BS 30 ft, 4d6, one hand; choose standard single target or shell small template. Standard Action Tech D1 reload shell tube.",
       "rarity": "",
       "weight": "",
       "cost": "",
@@ -14862,7 +14914,11 @@ window.INFINITY_DATA = {
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 65,
       "sourceRestriction": "2 (Corsair 1; Submondo 1)",
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821LegacyReview": {
+        "original": "Range R/C; 2+4§; Burst 1; Unbalanced; Light MULTI. Primary: Unforgiving 1, Vicious 1. Secondary: Improvised 1 plus Shell qualities. Reloading the shot tube requires Tech D1 as a Standard Action.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "name": "Bocce Grenade",
@@ -15024,14 +15080,18 @@ window.INFINITY_DATA = {
       "type": "Drug",
       "name": "Bounce",
       "brief": "PanOceanian euphoric party drug followed by deep restorative sleep.",
-      "mechanic": "For three hours: +1 Morale Soak and +4 Resolve. Then heal 4 Mental Damage and fall into deep REM sleep for six hours. Addiction 1 (8 doses), Compulsion 1. Overdose doubles damage and makes it mental; withdrawal 2+2§ mental damage with the source Harm Effect.",
+      "mechanic": "Fictional consumable once per long rest: recover 4 Mental Stress; D−1 Discipline for one scene; afterward must rest and cannot act until next scene.",
       "cost": "3+1§",
       "tariff": "T1",
       "category": "Contagion",
       "subtype": "Drug",
       "loadoutEligible": true,
       "sourcePage": 68,
-      "sourceRestriction": "1 (Yu Jing 3 / Haqqislam 3)"
+      "sourceRestriction": "1 (Yu Jing 3 / Haqqislam 3)",
+      "v821LegacyReview": {
+        "original": "For three hours: +1 Morale Soak and +4 Resolve. Then heal 4 Mental Damage and fall into deep REM sleep for six hours. Addiction 1 (8 doses), Compulsion 1. Overdose doubles damage and makes it mental; withdrawal 2+2§ mental damage with the source Harm Effect.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Weapon",
@@ -15095,7 +15155,7 @@ window.INFINITY_DATA = {
       "type": "Vehicle",
       "subtype": "Ground Vehicle",
       "brief": "O-12 ground vehicle.",
-      "mechanic": "Scale 1, Speed 4, Brawn 9(+1), Armour 2, two passengers, Impact 1+3§.",
+      "mechanic": "Vehicle/remote workshop reference: Bureau Aegis Cordon Control Vehicle. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus.",
       "source": "Infinity RPG — O-12 Sourcebook",
       "sourcePage": 94,
       "sourceRestriction": "2",
@@ -15105,7 +15165,12 @@ window.INFINITY_DATA = {
       "rarity": "",
       "weight": "",
       "loadoutEligible": false,
-      "loadoutConditional": false
+      "loadoutConditional": false,
+      "v82RandomEligible": false,
+      "v821LegacyReview": {
+        "original": "Scale 1, Speed 4, Brawn 9(+1), Armour 2, two passengers, Impact 1+3§.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "name": "Bureau Aegis Interceptor Patrol Vehicle",
@@ -15113,7 +15178,7 @@ window.INFINITY_DATA = {
       "type": "Vehicle",
       "subtype": "Ground Patrol Vehicle",
       "brief": "O-12 ground patrol vehicle.",
-      "mechanic": "Scale 2, Speed 4, Brawn 16(+1), Armour 4, BTS 4, seven passengers, Impact 2+6§.",
+      "mechanic": "Vehicle/remote workshop reference: Bureau Aegis Interceptor Patrol Vehicle. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus.",
       "source": "Infinity RPG — O-12 Sourcebook",
       "sourcePage": 95,
       "sourceRestriction": "3",
@@ -15123,7 +15188,12 @@ window.INFINITY_DATA = {
       "rarity": "",
       "weight": "",
       "loadoutEligible": false,
-      "loadoutConditional": false
+      "loadoutConditional": false,
+      "v82RandomEligible": false,
+      "v821LegacyReview": {
+        "original": "Scale 2, Speed 4, Brawn 16(+1), Armour 4, BTS 4, seven passengers, Impact 2+6§.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "name": "Bureau Aegis Rapid Deployment Vehicle",
@@ -15365,7 +15435,7 @@ window.INFINITY_DATA = {
       "category": "Other Item",
       "subtype": "Vehicle",
       "brief": "Civilian four-wheeled automobile.",
-      "mechanic": "Exposed (+2§ Cover), Ground, Wheeled. Scale 1; Speed 2; Brawn 12 (+1); Structure 12; Firewall 6; Armour 3; BTS 1; Max Passengers 5; Impact 2+5§ (Knockdown). Hard Points Chassis 2, Comms 2, External 1, Internal 1, Motive 2, Weapons 2.",
+      "mechanic": "Vehicle/remote workshop reference: Car. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus.",
       "cost": "9+2§",
       "sourceRestriction": "1",
       "tariff": "—",
@@ -15376,7 +15446,12 @@ window.INFINITY_DATA = {
       "loadoutEligible": false,
       "loadoutConditional": false,
       "rarity": "",
-      "weight": ""
+      "weight": "",
+      "v82RandomEligible": false,
+      "v821LegacyReview": {
+        "original": "Exposed (+2§ Cover), Ground, Wheeled. Scale 1; Speed 2; Brawn 12 (+1); Structure 12; Firewall 6; Armour 3; BTS 1; Max Passengers 5; Impact 2+5§ (Knockdown). Hard Points Chassis 2, Comms 2, External 1, Internal 1, Motive 2, Weapons 2.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Tool",
@@ -15435,7 +15510,7 @@ window.INFINITY_DATA = {
       "type": "Tool",
       "name": "Caskuda Jewellery",
       "brief": "Rare memory-diamond jewellery containing exhaustive Infowar countermeasures.",
-      "mechanic": "Armoured 5, Comms, NFB, Concealed 1. Provides 4 Security Soak to the wearer's personal network while kept against the skin and permanently imprints on its first wearer.",
+      "mechanic": "While worn, reduce incoming Firewall damage by 4 once per encounter. Linked to first wearer; no pooled Armour.",
       "cost": "5+5§",
       "tariff": "T5",
       "maintenance": "—",
@@ -15443,7 +15518,11 @@ window.INFINITY_DATA = {
       "subtype": "Security Jewellery",
       "loadoutEligible": true,
       "sourcePage": 69,
-      "sourceRestriction": "5"
+      "sourceRestriction": "5",
+      "v821LegacyReview": {
+        "original": "Armoured 5, Comms, NFB, Concealed 1. Provides 4 Security Soak to the wearer's personal network while kept against the skin and permanently imprints on its first wearer.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Weapon",
@@ -15481,7 +15560,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Chain-Colt (BS)",
       "brief": "A compact disposable chain-rifle knockoff common among smugglers, undercover officers, and dissidents.",
-      "mechanic": "Range C; Damage 1+4§; Burst 1; 1H; Improvised 1, Spread 1, Torrent. If an attack generates a Complication, the weapon fails beyond repair. Restriction 4 (Jopok 1, Yu Jing 2).",
+      "mechanic": "BS 30 ft, 4d6 small template, one hand. Natural 20 complication may render weapon unusable until repaired; no automatic cancellation.",
       "rarity": "Very Rare",
       "weight": "Light",
       "cost": "4+1§; T1",
@@ -15491,7 +15570,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
       "sourcePage": 82,
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821LegacyReview": {
+        "original": "Range C; Damage 1+4§; Burst 1; 1H; Improvised 1, Spread 1, Torrent. If an attack generates a Complication, the weapon fails beyond repair. Restriction 4 (Jopok 1, Yu Jing 2).",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Tool",
@@ -15687,7 +15770,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Cìhuái Rifle (BS)",
       "brief": "A Yu Jing development of the Locust rifle with Breaker rounds, a toxin system, and a built-in close-combat shock plate.",
-      "mechanic": "Range C/M; Damage 1+5§; Burst 2; 2H; Breaker, Expert 1, MULTI Light Mod, Toxic 1, Vicious 1. Built-in melee charge plate functions without Improvised penalty; Tech tests to repair/modify are −1 Difficulty. Restriction 3 (Mercs 2, Yu Jing 2).",
+      "mechanic": "BS 60 ft, 5d6, two hands. Choose HP or Firewall damage against eligible target; integrated melee plate uses CC 5 ft 3d6. D−1 Tech to repair/modify.",
       "rarity": "Rare",
       "weight": "Medium",
       "cost": "6+3§; T3",
@@ -15697,7 +15780,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
       "sourcePage": 82,
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821LegacyReview": {
+        "original": "Range C/M; Damage 1+5§; Burst 2; 2H; Breaker, Expert 1, MULTI Light Mod, Toxic 1, Vicious 1. Built-in melee charge plate functions without Improvised penalty; Tech tests to repair/modify are −1 Difficulty. Restriction 3 (Mercs 2, Yu Jing 2).",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Environment Suit",
@@ -15773,7 +15860,7 @@ window.INFINITY_DATA = {
       "type": "Program",
       "name": "CLAW-2 Monkey Trap",
       "brief": "A reactive sysadmin program that punishes targets trying to break contact or escape a quantronic zone.",
-      "mechanic": "Can be used only as a Reaction when a target moves out of reach, Withdraws, or Terminates Connection. On success, cancel that movement/action and inflict 1+3§ damage.",
+      "mechanic": "Reaction with normal Momentum cost when linked target attempts to disconnect. Win opposed Hacking to cancel disconnect and deal 3d6 Firewall.",
       "rarity": "Common",
       "weight": "Light",
       "cost": "4+3§; T1",
@@ -15782,7 +15869,11 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
-      "sourcePage": 82
+      "sourcePage": 82,
+      "v821LegacyReview": {
+        "original": "Can be used only as a Reaction when a target moves out of reach, Withdraws, or Terminates Connection. On success, cancel that movement/action and inflict 1+3§ damage.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Hacking Program",
@@ -16110,7 +16201,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Contender",
       "brief": "Compact high-stopping-power duelling weapon popular in Aristeia!.",
-      "mechanic": "Range M; 1+4§; Burst 1; Unbalanced; DA ammunition; Anti-Materiel 1.",
+      "mechanic": "BS 60 ft, 4d6, one hand; ignore 2 Armour against vehicles/objects.",
       "cost": "5+5§",
       "tariff": "T2",
       "category": "Weapon",
@@ -16118,7 +16209,11 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "sourcePage": 69,
       "sourceRestriction": "1",
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821LegacyReview": {
+        "original": "Range M; 1+4§; Burst 1; Unbalanced; DA ammunition; Anti-Materiel 1.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Kit",
@@ -16366,7 +16461,7 @@ window.INFINITY_DATA = {
       "type": "Augmentation",
       "name": "Covert Dermal Grafts",
       "brief": "Full-body subdermal stealth grafts that suppress heat, footsteps, prints, and identifying biological traces.",
-      "mechanic": "Gain +1d20 on non-quantronic Stealth tests, +1 Armour Soak to all limbs, and +1 additional Difficulty to detect the grafts by scanning or other methods. Restriction 4 (Yu Jing 3).",
+      "mechanic": "+1d20 Stealth against physical surveillance; D+1 to discover grafts with scan. No separate Armour.",
       "rarity": "Very Rare",
       "weight": "Light",
       "cost": "10+1§; T4; Maintenance 1",
@@ -16375,7 +16470,12 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
-      "sourcePage": 81
+      "sourcePage": 81,
+      "v821LegacyReview": {
+        "original": "Gain +1d20 on non-quantronic Stealth tests, +1 Armour Soak to all limbs, and +1 additional Difficulty to detect the grafts by scanning or other methods. Restriction 4 (Yu Jing 3).",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "armourAutomation": false
     },
     {
       "type": "Armour",
@@ -16412,7 +16512,7 @@ window.INFINITY_DATA = {
       "type": "Armour",
       "name": "Crashsuit - S&J Zephyr Armour",
       "brief": "Long-distance motorcycle crashsuit variant.",
-      "mechanic": "Provides +1 Morale Soak and retains Armour Soak 1 to all locations after its normal crash protection dissolves.",
+      "mechanic": "Light Armour 5; once per encounter reduce crash or fall HP damage by 2. No extra pool after crash protection dissolves.",
       "rarity": "",
       "weight": "Light",
       "cost": "",
@@ -16422,7 +16522,12 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 68,
-      "sourceRestriction": ""
+      "sourceRestriction": "",
+      "v821LegacyReview": {
+        "original": "Provides +1 Morale Soak and retains Armour Soak 1 to all locations after its normal crash protection dissolves.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "armourAutomation": true
     },
     {
       "type": "Explosive Device",
@@ -16478,14 +16583,18 @@ window.INFINITY_DATA = {
       "type": "Explosive",
       "name": "Croc Mine",
       "brief": "Amphibious chameleonwear mine used by Croc Men.",
-      "mechanic": "Mine; 2+5§; 1H; Comms, Disposable, Fragile, Indiscriminate (Close), Unsubtle, Grievous. Its chameleonwear prevents it entering the Revealed state unless the viewer is within Medium range; underwater it self-adjusts buoyancy to hold position.",
+      "mechanic": "Fictional single-use game deployable: 5d6 HP on successful game attack within small area; D+1 Observation to spot concealed device. Use approved template.",
       "cost": "5+3§ per 3",
       "tariff": "T4 (no tariff for Military Orders)",
       "category": "Explosive Device",
       "subtype": "Mine",
       "loadoutEligible": true,
       "sourcePage": 69,
-      "sourceRestriction": "3 (PanOceania 2)"
+      "sourceRestriction": "3 (PanOceania 2)",
+      "v821LegacyReview": {
+        "original": "Mine; 2+5§; 1H; Comms, Disposable, Fragile, Indiscriminate (Close), Unsubtle, Grievous. Its chameleonwear prevents it entering the Revealed state unless the viewer is within Medium range; underwater it self-adjusts buoyancy to hold position.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Weapon",
@@ -16629,14 +16738,19 @@ window.INFINITY_DATA = {
       "type": "Vehicle",
       "name": "Cutter TAG",
       "brief": "Moto.tronica amphibious stealth TAG designed for naval warfare.",
-      "mechanic": "Enclosed, Ground, Hands, Remote Presence, Single-Seat, Submersible, Walker. Scale 2; Speed 2; Brawn 17(+2); Structure 16; Firewall 10; Armour 8; BTS 6; Passengers 0; Impact 3+7§ Knockdown. Gear ECM 1, TO Camouflage; MULTI HMG. Run Silent adds +1 Difficulty to Observation while using only Careful Piloting; Run Deep ignores pressure penalties.",
+      "mechanic": "Vehicle/remote workshop reference: Cutter TAG. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus.",
       "cost": "15+5§",
       "tariff": "T4",
       "category": "Other Item",
       "subtype": "TAG",
       "loadoutEligible": false,
       "sourcePage": 69,
-      "sourceRestriction": "4 (PanOceania 3)"
+      "sourceRestriction": "4 (PanOceania 3)",
+      "v82RandomEligible": false,
+      "v821LegacyReview": {
+        "original": "Enclosed, Ground, Hands, Remote Presence, Single-Seat, Submersible, Walker. Scale 2; Speed 2; Brawn 17(+2); Structure 16; Firewall 10; Armour 8; BTS 6; Passengers 0; Impact 3+7§ Knockdown. Gear ECM 1, TO Camouflage; MULTI HMG. Run Silent adds +1 Difficulty to Observation while using only Careful Piloting; Run Deep ignores pressure penalties.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Charge",
@@ -16669,14 +16783,18 @@ window.INFINITY_DATA = {
       "type": "Explosive",
       "name": "D-Thread",
       "brief": "Concealable octanitrocubane explosive thread usable as fuse or cutting charge.",
-      "mechanic": "Charge; 1+4§; 1H; Anti-Materiel 2, Concealed 3, Comms, Disposable, Piercing 2, Unsubtle, Vicious 2. Tech D2 to set; usable from Medium range or closer; repeated wrapping/coiling adds +1§ damage.",
+      "mechanic": "Fictional single-use game charge; GM-adjudicated Tech D2, 4d6 against object, ignore 2 Armour. Use approved game template.",
       "cost": "8+2§ per 3",
       "tariff": "T3",
       "category": "Explosive Device",
       "subtype": "Charge",
       "loadoutEligible": true,
       "sourcePage": 70,
-      "sourceRestriction": "3"
+      "sourceRestriction": "3",
+      "v821LegacyReview": {
+        "original": "Charge; 1+4§; 1H; Anti-Materiel 2, Concealed 3, Comms, Disposable, Piercing 2, Unsubtle, Vicious 2. Tech D2 to set; usable from Medium range or closer; repeated wrapping/coiling adds +1§ damage.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Weapon",
@@ -16807,7 +16925,7 @@ window.INFINITY_DATA = {
       "type": "Camouflage",
       "name": "Digicloak (Environment)",
       "brief": "Digital-ink camouflage cloak tuned to a particular environment.",
-      "mechanic": "Counts as a kit for face-to-face Stealth tests at Medium range or farther while prone, granting 1 bonus Momentum; if not revealed, grants +2§ Cover Soak against ranged attacks.",
+      "mechanic": "While prone/motionless at medium or long range, gain 1 bonus Momentum on successful opposed Stealth. Cover grants D+1 to incoming BS attacks while hidden.",
       "rarity": "Rare",
       "weight": "Light",
       "cost": "6+3§",
@@ -16817,7 +16935,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Ariadna Supplement (Updated)",
       "sourcePage": 63,
-      "sourceRestriction": "3"
+      "sourceRestriction": "3",
+      "v821LegacyReview": {
+        "original": "Counts as a kit for face-to-face Stealth tests at Medium range or farther while prone, granting 1 bonus Momentum; if not revealed, grants +2§ Cover Soak against ranged attacks.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "name": "Disaster Recovery Suit",
@@ -16841,7 +16963,7 @@ window.INFINITY_DATA = {
       "type": "Augmentation",
       "name": "Djanbazan Regeneration",
       "brief": "Silk-based Djanbazan regenerative treatment.",
-      "mechanic": "Minor Action: heal 2§ physical damage; if an Effect is rolled, heal 1 Wound. +5 BTS vs Biotech; rejects other biograft/cybernetic augmentation. After injury, Willpower tests have +2 Complication Range until sleep.",
+      "mechanic": "Once per long rest, Minor Action recover 2d6 HP, capped at maximum. No Wound or death removal. Incompatible with other full-body augmentations; D+1 Willpower until next rest after injury.",
       "rarity": "",
       "weight": "",
       "cost": "10+3§",
@@ -16851,7 +16973,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 73,
-      "sourceRestriction": "3 (Haqqislam 2)"
+      "sourceRestriction": "3 (Haqqislam 2)",
+      "v821LegacyReview": {
+        "original": "Minor Action: heal 2§ physical damage; if an Effect is rolled, heal 1 Wound. +5 BTS vs Biotech; rejects other biograft/cybernetic augmentation. After injury, Willpower tests have +2 Complication Range until sleep.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Tool",
@@ -16873,7 +16999,7 @@ window.INFINITY_DATA = {
       "type": "Tool",
       "name": "Djinncloak",
       "brief": "Haqqislamite stealth cloak.",
-      "mechanic": "At Medium or longer range, face-to-face Stealth tests gain 2 bonus Momentum if prone/motionless. If not Revealed, gain +3§ Cover Soak against ranged attacks.",
+      "mechanic": "When prone and motionless at medium/long range, 2 bonus Momentum on successful opposed Stealth. While Hidden, incoming BS attacks D+1; no separate Armour.",
       "rarity": "",
       "weight": "",
       "cost": "5+3§",
@@ -16883,7 +17009,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 74,
-      "sourceRestriction": "3 (Haqqislam 2)"
+      "sourceRestriction": "3 (Haqqislam 2)",
+      "v821LegacyReview": {
+        "original": "At Medium or longer range, face-to-face Stealth tests gain 2 bonus Momentum if prone/motionless. If not Revealed, gain +3§ Cover Soak against ranged attacks.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "rarity": "",
@@ -16959,7 +17089,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Dogface Claws (CC)",
       "brief": "Innate natural weapon of a Dogface, retained when transformed into Dog-Warrior form.",
-      "mechanic": "Melee; 1+2§ damage; Subtle 1; Vicious 1. Innate Dogface weapon; does not require carried gear.",
+      "mechanic": "Innate CC 5 ft, 2d6; available only in Dogface transformed form. No carried weapon slot or duplicate attack.",
       "rarity": "Innate",
       "weight": "—",
       "cost": "—",
@@ -16971,7 +17101,11 @@ window.INFINITY_DATA = {
       "hostRestriction": "Dogface",
       "source": "Infinity RPG Corebook",
       "sourcePage": 41,
-      "attackSkill": "CC"
+      "attackSkill": "CC",
+      "v821LegacyReview": {
+        "original": "Melee; 1+2§ damage; Subtle 1; Vicious 1. Innate Dogface weapon; does not require carried gear.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Tool",
@@ -17006,7 +17140,7 @@ window.INFINITY_DATA = {
       "type": "Tool",
       "name": "Dream Recorder",
       "brief": "REM neural-activity recorder for later psychological analysis.",
-      "mechanic": "Comms, Fragile. Analysing a week's data requires Psychology D2; success grants 1+2§ bonus Momentum for social skill tests targeting the subject. Failure, or any Effects, generates one Momentum and a Complication as described by the source.",
+      "mechanic": "Analyze a week of recorded dreams with Psychology D2. Success grants 2 bonus Momentum on one relevant social test with subject this session. No automatic mind reading.",
       "cost": "4+1§",
       "tariff": "T1",
       "maintenance": "—",
@@ -17014,7 +17148,11 @@ window.INFINITY_DATA = {
       "subtype": "Neural Recorder",
       "loadoutEligible": true,
       "sourcePage": 70,
-      "sourceRestriction": "1"
+      "sourceRestriction": "1",
+      "v821LegacyReview": {
+        "original": "Comms, Fragile. Analysing a week's data requires Psychology D2; success grants 1+2§ bonus Momentum for social skill tests targeting the subject. Failure, or any Effects, generates one Momentum and a Complication as described by the source.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Weapon",
@@ -17053,7 +17191,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "E/Marat",
       "brief": "Short-range E/M transmitter.",
-      "mechanic": "Range C; 1+4§; Burst 1; 1H; Torrent. On a complication the GM may drain the battery; recharge with Tech D1.",
+      "mechanic": "BS 30 ft small template, 4d6 against eligible Firewall only. Natural 20 complication may drain battery; Tech D1 recharge.",
       "rarity": "",
       "weight": "",
       "cost": "6+1§",
@@ -17064,7 +17202,11 @@ window.INFINITY_DATA = {
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 73,
       "sourceRestriction": "2 (Haqqislam 1)",
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821LegacyReview": {
+        "original": "Range C; 1+4§; Burst 1; 1H; Torrent. On a complication the GM may drain the battery; recharge with Tech D1.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Weapon",
@@ -17345,7 +17487,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Electric Pulse",
       "brief": "Contact defensive discharge commonly fitted to vehicles and remotes.",
-      "mechanic": "Melee; 1+4§; Mounted; Immobilising, Stun. Can be used for Close Combat Defence Reactions for -1 Heat (minimum 0); winning the face-to-face test also inflicts the Electric Pulse damage.",
+      "mechanic": "CC 5 ft, 4d6, mounted. Spend 1 Momentum on hit to inflict Restrained or Stunned. On winning a defensive CC Reaction, deal 4d6 instead of ordinary defense; normal Reaction cost.",
       "cost": "5+3§",
       "tariff": "T1",
       "category": "Weapon",
@@ -17353,7 +17495,11 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "sourcePage": 70,
       "sourceRestriction": "1",
-      "attackSkill": "CC"
+      "attackSkill": "CC",
+      "v821LegacyReview": {
+        "original": "Melee; 1+4§; Mounted; Immobilising, Stun. Can be used for Close Combat Defence Reactions for -1 Heat (minimum 0); winning the face-to-face test also inflicts the Electric Pulse damage.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "name": "EMT Equipment",
@@ -17857,17 +18003,22 @@ window.INFINITY_DATA = {
       "type": "Poison",
       "name": "Fasji Poison",
       "brief": "Fast-acting ingested poison.",
-      "mechanic": "Ingested; Instant; Chronic 3; 1+2§ physical damage. Effect: Staggered for 3 rounds.",
+      "mechanic": "Fictional GM hazard: Resistance D1 or 2d6 HP and Stunned for 1 round. No real-world mechanics.",
       "rarity": "",
       "weight": "",
       "cost": "3+1§",
       "category": "Other Item",
       "subtype": "Poison",
-      "loadoutEligible": true,
+      "loadoutEligible": false,
       "loadoutConditional": false,
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 73,
-      "sourceRestriction": "2 (Haqqislam 1)"
+      "sourceRestriction": "2 (Haqqislam 1)",
+      "v821LegacyReview": {
+        "original": "Ingested; Instant; Chronic 3; 1+2§ physical damage. Effect: Staggered for 3 rounds.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "v82RandomEligible": false
     },
     {
       "type": "Augmentation",
@@ -17928,17 +18079,22 @@ window.INFINITY_DATA = {
       "type": "Poison",
       "name": "Fayudan Poison",
       "brief": "Socially oriented drug used to blunt resistance to influence.",
-      "mechanic": "+3 Morale Soak against intimidation/coercion. Psychology D1 plus 2 Momentum can reduce by 2 the Difficulty of extracting information in friendly conversation for an hour. Afterward Resistance D2 or suffer 2+2§ physical damage and Dazed 2 rounds.",
+      "mechanic": "Fictional GM-adjudicated social hazard: D−1 on one Psychology test in consensual interaction; afterward Resistance D2 or 2d6 HP and Stunned one round.",
       "rarity": "",
       "weight": "",
       "cost": "4+2§",
       "category": "Other Item",
       "subtype": "Poison",
-      "loadoutEligible": true,
+      "loadoutEligible": false,
       "loadoutConditional": false,
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 73,
-      "sourceRestriction": "3 (Haqqislam 2)"
+      "sourceRestriction": "3 (Haqqislam 2)",
+      "v821LegacyReview": {
+        "original": "+3 Morale Soak against intimidation/coercion. Psychology D1 plus 2 Momentum can reduce by 2 the Difficulty of extracting information in friendly conversation for an hour. Afterward Resistance D2 or suffer 2+2§ physical damage and Dazed 2 rounds.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "v82RandomEligible": false
     },
     {
       "type": "Ammunition",
@@ -17959,7 +18115,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Feuerbach (BS)",
       "brief": "O-12 heavy ranged weapon.",
-      "mechanic": "Source name Feuerbach; legacy (BS) identifier preserved. Long range 2+5§, Burst 2, Unbalanced, Piercing 1, Salvo (Anti-Materiel 2).",
+      "mechanic": "BS long range, 5d6, two hands, ignore 1 Armour; against vehicles/objects ignore 2 instead.",
       "rarity": "",
       "weight": "",
       "cost": "10+3§",
@@ -17973,7 +18129,11 @@ window.INFINITY_DATA = {
       "sourceRestriction": "3",
       "tariff": "T2",
       "maintenance": "",
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821LegacyReview": {
+        "original": "Source name Feuerbach; legacy (BS) identifier preserved. Long range 2+5§, Burst 2, Unbalanced, Piercing 1, Salvo (Anti-Materiel 2).",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Resource",
@@ -18002,7 +18162,7 @@ window.INFINITY_DATA = {
       "type": "Explosive",
       "name": "Fireflies Grenade",
       "brief": "Micro-drone grenade that blankets a zone with low-grade sensors to expose opponents in cover.",
-      "mechanic": "Damage 2+5§; 1H; Disposable, Indiscriminate (Close), Nonlethal, Speculative Fire, Thrown, Unsubtle. After successful deployment, Analysis D1; spend Momentum to reduce effective Cover Soak by 1§ per Momentum. At 0 Cover Soak the target is Marked until leaving the zone.",
+      "mechanic": "Single-use small area marker: BS 30 ft; on hit Analysis D1 reveals target and inflicts Targetted (Hack) until it leaves area. No HP damage.",
       "rarity": "",
       "weight": "Light",
       "cost": "5+1§",
@@ -18012,7 +18172,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
       "sourcePage": 81,
-      "sourceRestriction": "2 (Yu Jing 1)"
+      "sourceRestriction": "2 (Yu Jing 1)",
+      "v821LegacyReview": {
+        "original": "Damage 2+5§; 1H; Disposable, Indiscriminate (Close), Nonlethal, Speculative Fire, Thrown, Unsubtle. After successful deployment, Analysis D1; spend Momentum to reduce effective Cover Soak by 1§ per Momentum. At 0 Cover Soak the target is Marked until leaving the zone.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Legacy Reference",
@@ -18492,7 +18656,7 @@ window.INFINITY_DATA = {
       "type": "Augmentation",
       "name": "Fúcánglóng Arm",
       "brief": "A temperature-resistant extensible cybernetic arm associated with miners, labourers, bravos, and dissidents.",
-      "mechanic": "One arm: +1d20 to tests relying on arm strength; Armour Soak 2 and immunity to extreme temperatures for that arm; unarmed strikes gain +2§ and Extended Reach. If only one is fitted and Brawn is 9 or less, Agility tests gain +1 Complication Range. Restriction 2 (Yu Jing 1).",
+      "mechanic": "+1d20 tests relying on replaced arm strength; +2d6 unarmed damage; no pooled Armour. One-arm installation with Brawn 9 or less causes D+1 Agility. Matched pair removes imbalance; aliases do not stack.",
       "rarity": "Uncommon",
       "weight": "Medium",
       "cost": "6+2§; T2; Maintenance 2",
@@ -18505,13 +18669,17 @@ window.INFINITY_DATA = {
         "status": "unverified",
         "matchType": "none",
         "note": "No exact item acquisition-table entry verified in the supplied Corebook. Player's Guide PDF not supplied; other sourcebook or custom rules may apply."
+      },
+      "v821LegacyReview": {
+        "original": "One arm: +1d20 to tests relying on arm strength; Armour Soak 2 and immunity to extreme temperatures for that arm; unarmed strikes gain +2§ and Extended Reach. If only one is fitted and Brawn is 9 or less, Agility tests gain +1 Complication Range. Restriction 2 (Yu Jing 1).",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
       }
     },
     {
       "type": "Augmentation",
       "name": "Fúcánglóng Arm (one arm)",
       "brief": "Temperature-resistant extensible replacement arm popular with workers, bravos, and dissidents.",
-      "mechanic": "Gain +1d20 on tests relying on the replaced arm’s strength; that arm gains Armour Soak 2 and immunity to extreme temperatures; unarmed strikes gain +2§ and Extended Reach. If only one arm is replaced and Brawn is 9 or less, Agility tests have +1 Complication Range.",
+      "mechanic": "+1d20 tests relying on replaced arm strength; +2d6 unarmed damage; no pooled Armour. One-arm installation with Brawn 9 or less causes D+1 Agility. Matched pair removes imbalance; aliases do not stack.",
       "rarity": "",
       "weight": "",
       "cost": "6+2§",
@@ -18521,13 +18689,17 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
       "sourcePage": 81,
-      "sourceRestriction": "2 (Yu Jing 1)"
+      "sourceRestriction": "2 (Yu Jing 1)",
+      "v821LegacyReview": {
+        "original": "Gain +1d20 on tests relying on the replaced arm’s strength; that arm gains Armour Soak 2 and immunity to extreme temperatures; unarmed strikes gain +2§ and Extended Reach. If only one arm is replaced and Brawn is 9 or less, Agility tests have +1 Complication Range.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Augmentation",
       "name": "Fúcánglóng Arms",
       "brief": "A paired set of extensible temperature-resistant cybernetic arms.",
-      "mechanic": "Both arms gain the Fúcánglóng benefits: +1d20 to arm-strength tests; Armour Soak 2 and immunity to extreme temperatures; unarmed strikes gain +2§ and Extended Reach. Restriction 2 (Yu Jing 1).",
+      "mechanic": "+1d20 tests relying on replaced arm strength; +2d6 unarmed damage; no pooled Armour. One-arm installation with Brawn 9 or less causes D+1 Agility. Matched pair removes imbalance; aliases do not stack.",
       "rarity": "Uncommon",
       "weight": "Medium",
       "cost": "10+2§; T2; Maintenance 3",
@@ -18540,13 +18712,17 @@ window.INFINITY_DATA = {
         "status": "unverified",
         "matchType": "none",
         "note": "No exact item acquisition-table entry verified in the supplied Corebook. Player's Guide PDF not supplied; other sourcebook or custom rules may apply."
+      },
+      "v821LegacyReview": {
+        "original": "Both arms gain the Fúcánglóng benefits: +1d20 to arm-strength tests; Armour Soak 2 and immunity to extreme temperatures; unarmed strikes gain +2§ and Extended Reach. Restriction 2 (Yu Jing 1).",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
       }
     },
     {
       "type": "Augmentation",
       "name": "Fúcánglóng Arms (both)",
       "brief": "Paired temperature-resistant extensible replacement arms.",
-      "mechanic": "Gain +1d20 on tests relying on arm strength; both arms gain Armour Soak 2 and immunity to extreme temperatures; unarmed strikes gain +2§ and Extended Reach. The one-arm imbalance clause does not apply to a matched pair.",
+      "mechanic": "+1d20 tests relying on replaced arm strength; +2d6 unarmed damage; no pooled Armour. One-arm installation with Brawn 9 or less causes D+1 Agility. Matched pair removes imbalance; aliases do not stack.",
       "rarity": "",
       "weight": "",
       "cost": "10+2§",
@@ -18556,7 +18732,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
       "sourcePage": 81,
-      "sourceRestriction": "2 (Yu Jing 1)"
+      "sourceRestriction": "2 (Yu Jing 1)",
+      "v821LegacyReview": {
+        "original": "Gain +1d20 on tests relying on arm strength; both arms gain Armour Soak 2 and immunity to extreme temperatures; unarmed strikes gain +2§ and Extended Reach. The one-arm imbalance clause does not apply to a matched pair.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Weapon",
@@ -18791,7 +18971,7 @@ window.INFINITY_DATA = {
       "category": "Other Item",
       "subtype": "TAG",
       "brief": "Light Corregidor reconnaissance TAG.",
-      "mechanic": "Enclosed, Ground, Hands, Single-Seat, Walker. Scale 1; Speed 2; Brawn 15 (+1); Structure 16; Firewall 10; Armour 5; BTS 6; Max Passengers 1; Impact 2+6§ (Knockdown). No Hard Points. Combi Rifles ×2, Chain-Colt, Panzerfaust; ECM 1; ignores zero-G penalties.",
+      "mechanic": "Vehicle/remote workshop reference: Gecko TAG. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus.",
       "cost": "14+4§",
       "sourceRestriction": "4 (Nomads 3)",
       "tariff": "T4",
@@ -18802,7 +18982,12 @@ window.INFINITY_DATA = {
       "loadoutEligible": false,
       "loadoutConditional": false,
       "rarity": "",
-      "weight": ""
+      "weight": "",
+      "v82RandomEligible": false,
+      "v821LegacyReview": {
+        "original": "Enclosed, Ground, Hands, Single-Seat, Walker. Scale 1; Speed 2; Brawn 15 (+1); Structure 16; Firewall 10; Armour 5; BTS 6; Max Passengers 1; Impact 2+6§ (Knockdown). No Hard Points. Combi Rifles ×2, Chain-Colt, Panzerfaust; ECM 1; ignores zero-G penalties.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Remote",
@@ -19185,7 +19370,7 @@ window.INFINITY_DATA = {
       "type": "Tool",
       "subtype": "Roadblock",
       "brief": "O-12 roadblock.",
-      "mechanic": "Armour 3, Structure 5; 2+4§ collision damage when struck.",
+      "mechanic": "Vehicle/workshop obstacle, not personal gear. On game collision, 4d6 Structure damage; obstacle Structure 5, Armour 3.",
       "source": "Infinity RPG — O-12 Sourcebook",
       "sourcePage": 98,
       "sourceRestriction": "",
@@ -19194,8 +19379,13 @@ window.INFINITY_DATA = {
       "maintenance": "",
       "rarity": "",
       "weight": "",
-      "loadoutEligible": true,
-      "loadoutConditional": false
+      "loadoutEligible": false,
+      "loadoutConditional": false,
+      "v821LegacyReview": {
+        "original": "Armour 3, Structure 5; 2+4§ collision damage when struck.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "v82RandomEligible": false
     },
     {
       "rarity": "",
@@ -19207,7 +19397,7 @@ window.INFINITY_DATA = {
       "type": "Tool",
       "name": "GT Bracelet",
       "brief": "Gerard Thom medical-monitoring bracelet subsidised by the Order of the Hospital.",
-      "mechanic": "Comms. After at least one month of continuous wear, a user with Medicine Expertise 2+ and network access gains +1d20 on tests to diagnose the wearer's health problems or provide Long-Term Care.",
+      "mechanic": "After one month continuous wear, +1d20 Medicine to diagnose wearer or provide long-term care if connected. No general Rating.",
       "cost": "3+1§",
       "tariff": "—",
       "maintenance": "—",
@@ -19215,7 +19405,11 @@ window.INFINITY_DATA = {
       "subtype": "Medical Monitor",
       "loadoutEligible": true,
       "sourcePage": 71,
-      "sourceRestriction": "1"
+      "sourceRestriction": "1",
+      "v821LegacyReview": {
+        "original": "Comms. After at least one month of continuous wear, a user with Medicine Expertise 2+ and network access gains +1d20 on tests to diagnose the wearer's health problems or provide Long-Term Care.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "name": "Gūijiă TAG",
@@ -19223,7 +19417,7 @@ window.INFINITY_DATA = {
       "category": "Other Item",
       "subtype": "TAG",
       "brief": "Yu Jing heavy armoured TAG.",
-      "mechanic": "Enclosed, Ground, Hands, Single-Seat, Walker. Scale 2; Speed 2; Brawn 17 (+2); Structure 16; Firewall 10; Armour 8; BTS 6; Max Passengers 1; Impact 3+7§ (Knockdown). No Hard Points. MULTI HMG, Heavy Flamethrower, AP Sword; ECM 1.",
+      "mechanic": "Vehicle/remote workshop reference: Gūijiă TAG. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus.",
       "cost": "16+4§",
       "sourceRestriction": "4 (Yu Jing 3)",
       "tariff": "T4",
@@ -19234,7 +19428,12 @@ window.INFINITY_DATA = {
       "loadoutEligible": false,
       "loadoutConditional": false,
       "rarity": "",
-      "weight": ""
+      "weight": "",
+      "v82RandomEligible": false,
+      "v821LegacyReview": {
+        "original": "Enclosed, Ground, Hands, Single-Seat, Walker. Scale 2; Speed 2; Brawn 17 (+2); Structure 16; Firewall 10; Armour 8; BTS 6; Max Passengers 1; Impact 3+7§ (Knockdown). No Hard Points. MULTI HMG, Heavy Flamethrower, AP Sword; ECM 1.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Ammunition",
@@ -19925,7 +20124,7 @@ window.INFINITY_DATA = {
       "type": "Armour",
       "name": "Heavy Combat Armour - Azra'il Variant",
       "brief": "Azra’il heavy combat armour variant.",
-      "mechanic": "Adds Exoskeleton 1 without reducing protection; its bulk adds +1 Complication Range to Agility tests.",
+      "mechanic": "Heavy Armour 15. +1d20 Athletics to lift heavy loads with powered exoskeleton; Agility tests D+1 while worn.",
       "rarity": "",
       "weight": "Heavy",
       "cost": "",
@@ -19935,7 +20134,12 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 72,
-      "sourceRestriction": ""
+      "sourceRestriction": "",
+      "v821LegacyReview": {
+        "original": "Adds Exoskeleton 1 without reducing protection; its bulk adds +1 Complication Range to Agility tests.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "armourAutomation": true
     },
     {
       "type": "Weapon",
@@ -20120,17 +20324,22 @@ window.INFINITY_DATA = {
       "type": "Poison",
       "name": "Hofrehgiyahi Poison",
       "brief": "Hallucinogenic inhaled poison.",
-      "mechanic": "Inhaled; Progressive 1 (2 Momentum); Hour; 1+3§ physical and mental damage. Effects can cause Dazed or +2 Complication Range to all tests if already Dazed.",
+      "mechanic": "Fictional GM hazard: Resistance D2 or 3d6 HP and 3d6 Mental Stress; spend one turn Stunned. No permanent damage.",
       "rarity": "",
       "weight": "",
       "cost": "3+2§",
       "category": "Other Item",
       "subtype": "Poison",
-      "loadoutEligible": true,
+      "loadoutEligible": false,
       "loadoutConditional": false,
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 73,
-      "sourceRestriction": "2 (Illicit 1)"
+      "sourceRestriction": "2 (Illicit 1)",
+      "v821LegacyReview": {
+        "original": "Inhaled; Progressive 1 (2 Momentum); Hour; 1+3§ physical and mental damage. Effects can cause Dazed or +2 Complication Range to all tests if already Dazed.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "v82RandomEligible": false
     },
     {
       "type": "Holographic Device",
@@ -20238,7 +20447,7 @@ window.INFINITY_DATA = {
       "category": "Other Item",
       "subtype": "Vehicle",
       "brief": "Repulsor-assisted ground and water hovercraft.",
-      "mechanic": "Exposed (+4§ Cover), Ground, Hover, Watercraft. Scale 3; Speed 2; Brawn 14 (+3); Structure 20; Firewall 8; Armour 4; BTS 1; Max Passengers 14; Impact 4+6§ (E/M, Knockdown). Hard Points Chassis 3, Comms 2, External 1, Internal 2, Motive 1, Weapons 3.",
+      "mechanic": "Vehicle/remote workshop reference: Hovercraft. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus.",
       "cost": "11+2§",
       "sourceRestriction": "2",
       "tariff": "T1",
@@ -20249,13 +20458,18 @@ window.INFINITY_DATA = {
       "loadoutEligible": false,
       "loadoutConditional": false,
       "rarity": "",
-      "weight": ""
+      "weight": "",
+      "v82RandomEligible": false,
+      "v821LegacyReview": {
+        "original": "Exposed (+4§ Cover), Ground, Hover, Watercraft. Scale 3; Speed 2; Brawn 14 (+3); Structure 20; Firewall 8; Armour 4; BTS 1; Max Passengers 14; Impact 4+6§ (E/M, Knockdown). Hard Points Chassis 3, Comms 2, External 1, Internal 2, Motive 1, Weapons 3.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Armour",
       "name": "Hsien Emissary Armour",
       "brief": "Heavy combat armour used by the Emperor's Immortal Guard when acting as his diplomatic or military response force.",
-      "mechanic": "Heavy Combat Armour variant. Grants +4 Morale Soak, BTS 6, Multispectral Visor 2, and an integrated nanopulser.",
+      "mechanic": "Heavy Armour 15; once per encounter reduce incoming Mental Stress damage by 4. Integrated Multispectral Visor II and Nanopulser use existing profiles.",
       "rarity": "Variable",
       "weight": "Heavy",
       "cost": "Career/Variant",
@@ -20264,8 +20478,12 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
-      "armourAutomation": false,
-      "sourcePage": 93
+      "armourAutomation": true,
+      "sourcePage": 93,
+      "v821LegacyReview": {
+        "original": "Heavy Combat Armour variant. Grants +4 Morale Soak, BTS 6, Multispectral Visor 2, and an integrated nanopulser.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Armour",
@@ -20286,7 +20504,7 @@ window.INFINITY_DATA = {
       "type": "Tool",
       "name": "Hykaate Dome Kit",
       "brief": "A portable kit for rapidly constructing a sturdy geodesic shelter from polymer panels and sealant.",
-      "mechanic": "Survival or Tech Expertise 2+ can assemble a roughly 2 m radius dome in one hour; multiple kits combine into larger structures. Restriction 1.",
+      "mechanic": "Survival or Tech D2 and one hour assemble shelter for one small group. D−1 Resistance against ordinary weather inside; additional kits increase space, not bonus.",
       "rarity": "Common",
       "weight": "Medium",
       "cost": "5+2§",
@@ -20295,7 +20513,11 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
-      "sourcePage": 82
+      "sourcePage": 82,
+      "v821LegacyReview": {
+        "original": "Survival or Tech Expertise 2+ can assemble a roughly 2 m radius dome in one hour; multiple kits combine into larger structures. Restriction 1.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Weapon",
@@ -20519,7 +20741,7 @@ window.INFINITY_DATA = {
       "type": "Program",
       "name": "IC-X Haboob",
       "brief": "Intrusion countermeasure for concealing a target Quantronic Zone.",
-      "mechanic": "Increase by X the Difficulty of Observation tests made to discover the protected Quantronic Zone.",
+      "mechanic": "Choose Rank I–III on acquisition; protect one quantronic zone while installed.",
       "rarity": "",
       "weight": "",
       "cost": "5+X§",
@@ -20529,7 +20751,32 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 73,
-      "sourceRestriction": "X+1"
+      "sourceRestriction": "X+1",
+      "v821LegacyReview": {
+        "original": "Increase by X the Difficulty of Observation tests made to discover the protected Quantronic Zone.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "v82Config": {
+        "kind": "rank",
+        "options": [
+          {
+            "value": "1",
+            "label": "Rank I",
+            "mechanic": "Hostile Observation to discover protected connected zone D+1, maximum D5; no effect outside that zone."
+          },
+          {
+            "value": "2",
+            "label": "Rank II",
+            "mechanic": "Hostile Observation to discover protected connected zone D+2, maximum D5; no effect outside that zone."
+          },
+          {
+            "value": "3",
+            "label": "Rank III",
+            "mechanic": "Hostile Observation to discover protected connected zone D+3, maximum D5; no effect outside that zone."
+          }
+        ]
+      },
+      "v82RandomEligible": false
     },
     {
       "rarity": "",
@@ -20541,14 +20788,19 @@ window.INFINITY_DATA = {
       "type": "Vehicle",
       "name": "Ice Crawler Transport",
       "brief": "Tracked Svalarheiman survival transport with heated cabin and slowmelt flamethrower.",
-      "mechanic": "Enclosed, Ground, Wheeled (Tracks). Scale 2; Speed 3; Brawn 13(+2); Structure 16; Firewall 6; Armour 4; BTS 1; Passengers 7; Impact 3+5§ Knockdown; Hard Points Chassis 3, Comms 2, External 1, Internal 2, Motive 2, Weapons 2. Slowmelt Flamethrower C, 2+5§, Incendiary 4, Munition, Nonlethal, Torrent. Toasty protects passengers from extreme cold; Low Gear makes Ram Through cost 1 Momentum.",
+      "mechanic": "Vehicle/remote workshop reference: Ice Crawler Transport. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus.",
       "cost": "12+2§",
       "tariff": "—",
       "category": "Other Item",
       "subtype": "Tracked Transport",
       "loadoutEligible": false,
       "sourcePage": 71,
-      "sourceRestriction": "2"
+      "sourceRestriction": "2",
+      "v82RandomEligible": false,
+      "v821LegacyReview": {
+        "original": "Enclosed, Ground, Wheeled (Tracks). Scale 2; Speed 3; Brawn 13(+2); Structure 16; Firewall 6; Armour 4; BTS 1; Passengers 7; Impact 3+5§ Knockdown; Hard Points Chassis 3, Comms 2, External 1, Internal 2, Motive 2, Weapons 2. Slowmelt Flamethrower C, 2+5§, Incendiary 4, Munition, Nonlethal, Torrent. Toasty protects passengers from extreme cold; Low Gear makes Ram Through cost 1 Momentum.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "name": "Idaho",
@@ -20893,7 +21145,7 @@ window.INFINITY_DATA = {
       "type": "Installation",
       "subtype": "Interrogation Facility",
       "brief": "O-12 interrogation facility.",
-      "mechanic": "After one hour, Vicious 2 on Psywar; later 4§ mental damage after Willpower×10 min; legal consequences.",
+      "mechanic": "GM-only facility/reference: after one hour of lawful interview, +1d20 Psychology to assess testimony. No automatic harm or coercion bonus.",
       "source": "Infinity RPG — O-12 Sourcebook",
       "sourcePage": 102,
       "sourceRestriction": "3",
@@ -20903,7 +21155,11 @@ window.INFINITY_DATA = {
       "rarity": "",
       "weight": "",
       "loadoutEligible": false,
-      "loadoutConditional": false
+      "loadoutConditional": false,
+      "v821LegacyReview": {
+        "original": "After one hour, Vicious 2 on Psywar; later 4§ mental damage after Willpower×10 min; legal consequences.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Armour",
@@ -20973,7 +21229,7 @@ window.INFINITY_DATA = {
       "type": "Vehicle",
       "name": "Jamal Transport",
       "brief": "Massive three-tiered hover transport used for freight and settlement logistics.",
-      "mechanic": "Scale 4; Speed 2; Brawn 16 (+2); Structure 27; Firewall 6; Armour 2/4 at reinforced prow; BTS 1; Impact 4+7§. Cargo Cranes, Hard-headed prow and Modular Interior.",
+      "mechanic": "Vehicle/remote workshop reference: Jamal Transport. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus.",
       "rarity": "",
       "weight": "",
       "cost": "13+1§",
@@ -20983,7 +21239,12 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 74,
-      "sourceRestriction": "3 (Haqqislam 1)"
+      "sourceRestriction": "3 (Haqqislam 1)",
+      "v82RandomEligible": false,
+      "v821LegacyReview": {
+        "original": "Scale 4; Speed 2; Brawn 16 (+2); Structure 27; Firewall 6; Armour 2/4 at reinforced prow; BTS 1; Impact 4+7§. Cargo Cranes, Hard-headed prow and Modular Interior.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "name": "Jaws of Life",
@@ -20991,7 +21252,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "subtype": "Rescue Cutter / Melee",
       "brief": "O-12 rescue cutter / melee.",
-      "mechanic": "3+5§, Grievous, Piercing 2, Vicious 2; +2 Difficulty when used to cut in melee.",
+      "mechanic": "Tech rescue tool: D−1 Tech to cut obstructing vehicle material. Improvised CC 5 ft, 5d6, attack D+2; ignore 2 Armour against objects.",
       "source": "Infinity RPG — O-12 Sourcebook",
       "sourcePage": 101,
       "sourceRestriction": "1",
@@ -21002,13 +21263,18 @@ window.INFINITY_DATA = {
       "weight": "",
       "loadoutEligible": true,
       "loadoutConditional": false,
-      "attackSkill": "BS"
+      "attackSkill": "CC",
+      "v821LegacyReview": {
+        "original": "3+5§, Grievous, Piercing 2, Vicious 2; +2 Difficulty when used to cut in melee.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "v82RandomEligible": false
     },
     {
       "type": "Armour",
       "name": "Kanrèn Gatecrasher Armour",
       "brief": "Low-profile light combat armour for Kanrèn counter-insurgency infiltrators.",
-      "mechanic": "Light Combat Armour variant with Holomask, +2§ Security Soak, Kinematika mesh, and Hidden Armour 1.",
+      "mechanic": "Light Armour 5; integrated Holomask and concealed protection. Once per encounter reduce incoming Firewall damage by 2; D+1 to detect armour beneath disguise.",
       "rarity": "Variable",
       "weight": "Light",
       "cost": "Career/Variant",
@@ -21017,8 +21283,12 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
-      "armourAutomation": false,
-      "sourcePage": 94
+      "armourAutomation": true,
+      "sourcePage": 94,
+      "v821LegacyReview": {
+        "original": "Light Combat Armour variant with Holomask, +2§ Security Soak, Kinematika mesh, and Hidden Armour 1.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Remote",
@@ -21088,9 +21358,9 @@ window.INFINITY_DATA = {
       "type": "Armour",
       "name": "Khafiin Microservo Armour",
       "brief": "Compact Áyyār microservo armour that folds into a backpack.",
-      "mechanic": "Source location protection: Head 2, Torso 3, Arms 3, Legs 3; BTS 1; Comms, Exoskeleton 1, Self-Repairing 4. If Agility 10+, donning from storage takes 1+1§ rounds per hit location.",
+      "mechanic": "Medium Armour 10; +1d20 Athletics when powered assistance applies. Tech D1 during rest to repair; no automatic Armour refill.",
       "rarity": "",
-      "weight": "",
+      "weight": "Medium",
       "cost": "7+7§",
       "category": "Armour",
       "subtype": "Powered Armour",
@@ -21099,7 +21369,11 @@ window.INFINITY_DATA = {
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 72,
       "sourceRestriction": "4",
-      "armourAutomation": false
+      "armourAutomation": true,
+      "v821LegacyReview": {
+        "original": "Source location protection: Head 2, Torso 3, Arms 3, Legs 3; BTS 1; Comms, Exoskeleton 1, Self-Repairing 4. If Agility 10+, donning from storage takes 1+1§ rounds per hit location.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Augmentation",
@@ -21237,7 +21511,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Ki-rin Rifle (BS)",
       "brief": "A single-shot bolt-action hunting rifle designed around nonlethal licensed Ki-rin ammunition.",
-      "mechanic": "Range L; Damage 1+5§; Burst 1; 2H; Ki-rin/Standard; Vicious 1, Unforgiving 1. Reloading is a Standard Action with Ballistics D0; gain +1d20 when firing Ki-rin Ammo. Restriction 1.",
+      "mechanic": "BS long range, 5d6, two hands. Standard or Ki-rin tracking ammo; +1d20 BS with Ki-rin and use its configured nonlethal tracking effect instead of damage. Standard Action reload.",
       "rarity": "Common",
       "weight": "Medium",
       "cost": "6+2§; T3",
@@ -21247,7 +21521,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
       "sourcePage": 82,
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821LegacyReview": {
+        "original": "Range L; Damage 1+5§; Burst 1; 2H; Ki-rin/Standard; Vicious 1, Unforgiving 1. Reloading is a Standard Action with Ballistics D0; gain +1d20 when firing Ki-rin Ammo. Restriction 1.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "rarity": "",
@@ -21488,7 +21766,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Kukri (CC)",
       "brief": "A modern Nepalese short blade with an E/M mode for attacking both people and systems.",
-      "mechanic": "Damage 1+4§; 1H. Primary: Non-Hackable, Piercing 1, Thrown, Unforgiving 2, Vicious 1. E/M mode: Breaker, E/M, Thrown, Unforgiving 1. Switching modes is a Minor Action. Restriction 3 (Jopok 1).",
+      "mechanic": "CC 5 ft or thrown BS 30 ft, 4d6, one hand. Normal ignores 1 Armour or E/M mode deals Firewall only against eligible electronics. Minor Action switch mode.",
       "rarity": "Rare",
       "weight": "Light",
       "cost": "4+2§; T2",
@@ -21498,13 +21776,17 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
       "sourcePage": 81,
-      "attackSkill": "CC"
+      "attackSkill": "CC",
+      "v821LegacyReview": {
+        "original": "Damage 1+4§; 1H. Primary: Non-Hackable, Piercing 1, Thrown, Unforgiving 2, Vicious 1. E/M mode: Breaker, E/M, Thrown, Unforgiving 1. Switching modes is a Minor Action. Restriction 3 (Jopok 1).",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Vehicle",
       "name": "Kum Motorcycle",
       "brief": "Kum motorised troop motorcycle.",
-      "mechanic": "Scale 0; Speed 3; Brawn 10 (+1); Structure 10; Firewall 6; Armour 2; BTS 0; Impact 2+4§. Chassis cache Concealed 2; Sālik! Pilot D2 +2 Complication Range can increase Speed to 4 for 2 rounds.",
+      "mechanic": "Vehicle/remote workshop reference: Kum Motorcycle. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus.",
       "rarity": "",
       "weight": "",
       "cost": "9+3§",
@@ -21514,13 +21796,18 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 74,
-      "sourceRestriction": "3 (Haqqislam 2; Kum 1)"
+      "sourceRestriction": "3 (Haqqislam 2; Kum 1)",
+      "v82RandomEligible": false,
+      "v821LegacyReview": {
+        "original": "Scale 0; Speed 3; Brawn 10 (+1); Structure 10; Firewall 6; Armour 2; BTS 0; Impact 2+4§. Chassis cache Concealed 2; Sālik! Pilot D2 +2 Complication Range can increase Speed to 4 for 2 rounds.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Vehicle",
       "name": "Kumoropu Bicycle",
       "brief": "A collapsible smart-material electric-assist bicycle designed for urban commuting and rugged trails.",
-      "mechanic": "Scale 0, Speed 2, Strength 7, Armour 1, BTS 3, Impact 1+3§. Collapses to briefcase size; Athletics D2 can push Speed to 3; Acrobatics D2 halves fall damage. Restriction 2 (Japan 1, Yu Jing 1).",
+      "mechanic": "Vehicle/remote workshop reference: Kumoropu Bicycle. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus.",
       "rarity": "Uncommon",
       "weight": "Heavy",
       "cost": "7+2§; T1",
@@ -21529,13 +21816,18 @@ window.INFINITY_DATA = {
       "loadoutEligible": false,
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
-      "sourcePage": 83
+      "sourcePage": 83,
+      "v82RandomEligible": false,
+      "v821LegacyReview": {
+        "original": "Scale 0, Speed 2, Strength 7, Armour 1, BTS 3, Impact 1+3§. Collapses to briefcase size; Athletics D2 can push Speed to 3; Acrobatics D2 halves fall damage. Restriction 2 (Japan 1, Yu Jing 1).",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Vehicle",
       "name": "Kumoropu Bicycle (Reinforced)",
       "brief": "A more expensive reinforced Kumoropu bicycle using higher-strength structural materials.",
-      "mechanic": "Scale 0, Speed 2, Strength 8, Armour 2, BTS 3, Impact 1+4§. Retains the collapsible-frame, Crank It, and Struts abilities. Restriction 3 (Japan 2, Yu Jing 2).",
+      "mechanic": "Vehicle/remote workshop reference: Kumoropu Bicycle (Reinforced). Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus.",
       "rarity": "Rare",
       "weight": "Heavy",
       "cost": "9+3§; T1",
@@ -21544,7 +21836,12 @@ window.INFINITY_DATA = {
       "loadoutEligible": false,
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
-      "sourcePage": 83
+      "sourcePage": 83,
+      "v82RandomEligible": false,
+      "v821LegacyReview": {
+        "original": "Scale 0, Speed 2, Strength 8, Armour 2, BTS 3, Impact 1+4§. Retains the collapsible-frame, Crank It, and Struts abilities. Restriction 3 (Japan 2, Yu Jing 2).",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "name": "L-gland",
@@ -21670,7 +21967,7 @@ window.INFINITY_DATA = {
       "type": "Explosive",
       "subtype": "Mine",
       "brief": "O-12 mine.",
-      "mechanic": "0+7§; Disposable, Indiscriminate (Medium), Unsubtle; prohibited.",
+      "mechanic": "GM-only fictional encounter hazard; 7d6 HP within approved medium game template. Not personal loadout; no construction rules.",
       "source": "Infinity RPG — O-12 Sourcebook",
       "sourcePage": 101,
       "sourceRestriction": "3 (Submondo 2)",
@@ -21679,14 +21976,19 @@ window.INFINITY_DATA = {
       "maintenance": "",
       "rarity": "",
       "weight": "",
-      "loadoutEligible": true,
-      "loadoutConditional": false
+      "loadoutEligible": false,
+      "loadoutConditional": false,
+      "v821LegacyReview": {
+        "original": "0+7§; Disposable, Indiscriminate (Medium), Unsubtle; prohibited.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "v82RandomEligible": false
     },
     {
       "type": "Kit",
       "name": "Li-Turing Kit",
       "brief": "Tool for distinguishing and understanding AI identities",
-      "mechanic": "ALEPH p.68: Against a quantronic mind, +1 bonus Momentum on Analysis, Hacking, Persuade or Psychology tests if the user has Expertise 2+ in the tested skill. Requires Comms; T1.",
+      "mechanic": "Connected kit: once per encounter gain 1 bonus Momentum on successful Analysis, Hacking, Persuade or Psychology against a quantronic mind if relevant subskill Focus 2+.",
       "rarity": "",
       "weight": "",
       "cost": "5+2§",
@@ -21697,7 +21999,11 @@ window.INFINITY_DATA = {
       "legacyMechanic": "Gain +1d20 to Analysis or Psychology tests involving AIs, recreations, or quantronic identity questions.",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 73,
-      "sourceRestriction": "5 (Bureau Toth 1)"
+      "sourceRestriction": "5 (Bureau Toth 1)",
+      "v821LegacyReview": {
+        "original": "ALEPH p.68: Against a quantronic mind, +1 bonus Momentum on Analysis, Hacking, Persuade or Psychology tests if the user has Expertise 2+ in the tested skill. Requires Comms; T1.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Armour",
@@ -21835,7 +22141,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "subtype": "Melee / Infowar",
       "brief": "O-12 melee / infowar.",
-      "mechanic": "1+4§, Unbalanced, Parry 2, Vicious 1. On successful melee add 1§ quantronic damage per Hacking Focus; SWORD program rerolls per Close Combat Focus.",
+      "mechanic": "CC 5 ft, 4d6; on hit spend 1 Momentum for additional Firewall damage equal to Hacking Focus (minimum 0). Once per round reroll one failed defensive CC die.",
       "source": "Infinity RPG — O-12 Sourcebook",
       "sourcePage": 101,
       "sourceRestriction": "3",
@@ -21846,7 +22152,12 @@ window.INFINITY_DATA = {
       "weight": "",
       "loadoutEligible": true,
       "loadoutConditional": false,
-      "attackSkill": "BS"
+      "attackSkill": "CC",
+      "v821LegacyReview": {
+        "original": "1+4§, Unbalanced, Parry 2, Vicious 1. On successful melee add 1§ quantronic damage per Hacking Focus; SWORD program rerolls per Close Combat Focus.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "v82RandomEligible": false
     },
     {
       "type": "Armour",
@@ -21942,7 +22253,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Locust Rifle",
       "brief": "Clandestine-action Combi Rifle with breaker ammunition and an integrated charge plate.",
-      "mechanic": "Range C/M; 1+5§; Burst 2; 2H; Breaker ammunition; Expert 1, MULTI Light Mod, Vicious 1. The stock includes a charge plate equivalent to a Stun Baton usable in melee without an Improvised penalty.",
+      "mechanic": "BS 60 ft, 5d6, two hands; choose HP or Firewall damage against eligible target. Integrated charge plate CC 5 ft 3d6; no extra attack.",
       "cost": "6+4§",
       "tariff": "T3",
       "category": "Weapon",
@@ -21950,7 +22261,11 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "sourcePage": 71,
       "sourceRestriction": "3",
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821LegacyReview": {
+        "original": "Range C/M; 1+5§; Burst 2; 2H; Breaker ammunition; Expert 1, MULTI Light Mod, Vicious 1. The stock includes a charge plate equivalent to a Stun Baton usable in melee without an Improvised penalty.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Clothing",
@@ -22061,7 +22376,7 @@ window.INFINITY_DATA = {
       "type": "Vehicle",
       "name": "Lunar Dragon Head",
       "brief": "The armoured control module at the head of a modular luxury 'lunar dragon' vehicle.",
-      "mechanic": "Scale 2, Speed 2, Strength 14(+1), Armour 5, BTS 6, Impact 2+6§. Links to Lunar Dragon Modules; skilled pilots can perform Earthshaking Dance manoeuvres. Restriction 2 (Yu Jing 1).",
+      "mechanic": "Vehicle/remote workshop reference: Lunar Dragon Head. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus.",
       "rarity": "Uncommon",
       "weight": "Heavy",
       "cost": "12+1§; T2",
@@ -22070,7 +22385,12 @@ window.INFINITY_DATA = {
       "loadoutEligible": false,
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
-      "sourcePage": 83
+      "sourcePage": 83,
+      "v82RandomEligible": false,
+      "v821LegacyReview": {
+        "original": "Scale 2, Speed 2, Strength 14(+1), Armour 5, BTS 6, Impact 2+6§. Links to Lunar Dragon Modules; skilled pilots can perform Earthshaking Dance manoeuvres. Restriction 2 (Yu Jing 1).",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Vehicle Module",
@@ -22177,7 +22497,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Matulid Rifle",
       "brief": "Tuareg custom rifle with underbarrel light shotgun.",
-      "mechanic": "Range M; 1+5§; Burst 2; 2H; MULTI Light Mod [light shotgun]; Non-Hackable; Unforgiving 1; Vicious 1; chamber supports Azelik ammunition.",
+      "mechanic": "BS 60 ft, 5d6, two hands; choose rifle or integrated light shotgun (4d6, small template). Non-hackable.",
       "rarity": "",
       "weight": "",
       "cost": "7+2§",
@@ -22188,7 +22508,11 @@ window.INFINITY_DATA = {
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 73,
       "sourceRestriction": "2",
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821LegacyReview": {
+        "original": "Range M; 1+5§; Burst 2; 2H; MULTI Light Mod [light shotgun]; Non-Hackable; Unforgiving 1; Vicious 1; chamber supports Azelik ammunition.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Kit",
@@ -22298,7 +22622,7 @@ window.INFINITY_DATA = {
       "type": "Keepsake Kit",
       "name": "Memories Kit",
       "brief": "A small collection of family mementos and valued objects assembled for someone leaving home.",
-      "mechanic": "Non-Hackable. Reduce Difficulty by 1 to remember childhood, family, and close friends. After 30 minutes, self-treat Mental damage with Psychology without penalty, healing 4+4§ plus 1 per Momentum; each Effect reduces healing by 1. Usually gifted rather than bought.",
+      "mechanic": "D−1 on tests to recall family/childhood. Once per long rest Psychology D2 after 30 minutes; success recover 4d6 Mental Stress capped at maximum.",
       "rarity": "Common",
       "weight": "Light",
       "cost": "6+2§ construction value",
@@ -22307,7 +22631,11 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
-      "sourcePage": 82
+      "sourcePage": 82,
+      "v821LegacyReview": {
+        "original": "Non-Hackable. Reduce Difficulty by 1 to remember childhood, family, and close friends. After 30 minutes, self-treat Mental damage with Psychology without penalty, healing 4+4§ plus 1 per Momentum; each Effect reduces healing by 1. Usually gifted rather than bought.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "rarity": "",
@@ -22922,7 +23250,7 @@ window.INFINITY_DATA = {
       "category": "Other Item",
       "subtype": "Vehicle",
       "brief": "Light, exposed two-wheel transport.",
-      "mechanic": "Exposed, Ground, Single-Seat, Wheeled. Scale 0; Speed 3; Brawn 9; Structure 7; Firewall 6; Armour 2; BTS 1; Max Passengers 2; Impact 1+3§ (Knockdown). Hard Points Chassis 1, Comms 1, Motive 2, Weapons 1.",
+      "mechanic": "Vehicle/remote workshop reference: Motorcycle. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus.",
       "cost": "8+2§",
       "sourceRestriction": "1",
       "tariff": "—",
@@ -22933,7 +23261,12 @@ window.INFINITY_DATA = {
       "loadoutEligible": false,
       "loadoutConditional": false,
       "rarity": "",
-      "weight": ""
+      "weight": "",
+      "v82RandomEligible": false,
+      "v821LegacyReview": {
+        "original": "Exposed, Ground, Single-Seat, Wheeled. Scale 0; Speed 3; Brawn 9; Structure 7; Firewall 6; Armour 2; BTS 1; Max Passengers 2; Impact 1+3§ (Knockdown). Hard Points Chassis 1, Comms 1, Motive 2, Weapons 1.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "rarity": "",
@@ -22945,7 +23278,7 @@ window.INFINITY_DATA = {
       "type": "Remote",
       "name": "Mulebot",
       "brief": "PanOceanian multifunction logistics remote with open architecture.",
-      "mechanic": "Source trooper: AGI 11, AWA 10, BRW 9(+3), COO 11, INT 7, PER 4, WIL 4; Firewall 6, Resolve 6, Structure 12, Armour 2. Electric Pulse; Repeater. Open Architecture grants Morale/Security Soak 2 when controlled by a geist/native LAI and Tech tests to modify/repair at -1 Difficulty; Tri-Sync grants +1d20 per coordinated mulebot for cargo work.",
+      "mechanic": "Vehicle/remote workshop reference: Mulebot. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus.",
       "cost": "9+3§",
       "tariff": "T3",
       "maintenance": "3",
@@ -22953,7 +23286,12 @@ window.INFINITY_DATA = {
       "subtype": "Logistics Remote",
       "loadoutEligible": false,
       "sourcePage": 72,
-      "sourceRestriction": "2 (PanOceania 1)"
+      "sourceRestriction": "2 (PanOceania 1)",
+      "v82RandomEligible": false,
+      "v821LegacyReview": {
+        "original": "Source trooper: AGI 11, AWA 10, BRW 9(+3), COO 11, INT 7, PER 4, WIL 4; Firewall 6, Resolve 6, Structure 12, Armour 2. Electric Pulse; Repeater. Open Architecture grants Morale/Security Soak 2 when controlled by a geist/native LAI and Tech tests to modify/repair at -1 Difficulty; Tri-Sync grants +1d20 per coordinated mulebot for cargo work.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Weapon",
@@ -23271,7 +23609,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Nanopulser Jewellery",
       "brief": "Elite PanOceanian protective jewellery containing a single-use nanopulser.",
-      "mechanic": "Range C; 1+5§; Burst 1; Biotech, Comms, Disposable, Torrent, Vicious 2. Acts as Heritage Weapon 1 in polite social interactions with PanOceanian Elites and Hyper-Elites.",
+      "mechanic": "BS 30 ft, 5d6 small template, single use. Once per encounter +1d20 Persuade when displayed to recognizing PanOceanian elites.",
       "cost": "10+3§",
       "tariff": "T2",
       "category": "Weapon",
@@ -23279,7 +23617,11 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "sourcePage": 72,
       "sourceRestriction": "5 (PanOceania 4)",
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821LegacyReview": {
+        "original": "Range C; 1+5§; Burst 1; Biotech, Comms, Disposable, Torrent, Vicious 2. Acts as Heritage Weapon 1 in polite social interactions with PanOceanian Elites and Hyper-Elites.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Tool",
@@ -23428,7 +23770,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Neokatana (CC)",
       "brief": "A high-technology katana built for traditional Nipponese Bushi techniques and lethal penetrating cuts.",
-      "mechanic": "Damage 1+3§; Unbalanced; Non-Hackable, Piercing 3, Vicious 3. Gain +1 bonus Momentum on successful social tests with Japanese characters, but +1 Difficulty on such tests with the rest of Yu Jing. Restriction 3 (Yu Jing 4, Japan 2).",
+      "mechanic": "CC 5 ft, 3d6, two hands, ignore 3 Armour, non-hackable. Once per encounter 1 bonus Momentum on successful social test with recognizing Japanese contact; D+1 with hostile Yu Jing authority.",
       "rarity": "Rare",
       "weight": "Medium",
       "cost": "8+8§; T2",
@@ -23438,7 +23780,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
       "sourcePage": 81,
-      "attackSkill": "CC"
+      "attackSkill": "CC",
+      "v821LegacyReview": {
+        "original": "Damage 1+3§; Unbalanced; Non-Hackable, Piercing 3, Vicious 3. Gain +1 bonus Momentum on successful social tests with Japanese characters, but +1 Difficulty on such tests with the rest of Yu Jing. Restriction 3 (Yu Jing 4, Japan 2).",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Tool",
@@ -23588,7 +23934,7 @@ window.INFINITY_DATA = {
       "type": "Drug",
       "name": "Ngam Drops",
       "brief": "A mild euphoric commonly served in sweet drinks, especially in fashionable Yu Jing venues.",
-      "mechanic": "Over half an hour, heal 3 mental damage and gain +1§ Morale Soak. If an Effect is rolled, Resolve is reduced by 2 for two hours. Restriction 1 (Party or Imperial 3).",
+      "mechanic": "Fictional downtime consumable once per long rest: recover 3 Mental Stress; next scene D+1 Discipline if natural 20 on recovery-related test.",
       "rarity": "Common",
       "weight": "Light",
       "cost": "4+1§; T2",
@@ -23597,7 +23943,11 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
-      "sourcePage": 81
+      "sourcePage": 81,
+      "v821LegacyReview": {
+        "original": "Over half an hour, heal 3 mental damage and gain +1§ Morale Soak. If an Effect is rolled, Resolve is reduced by 2 for two hours. Restriction 1 (Party or Imperial 3).",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Visor",
@@ -23628,14 +23978,18 @@ window.INFINITY_DATA = {
       "type": "Drug",
       "name": "Noimosyn",
       "brief": "Prescription cognition enhancer commonly abused by students and data workers.",
-      "mechanic": "For one hour gain a free d20 reroll on Analysis tests requiring concentration, memorisation or recall; Pattern Recognition grants a second free reroll. Afterwards Brawn tests are +1 Difficulty for two hours. Addiction 2 (6 doses), Compulsion 1; withdrawal 1+1§ mental damage with the source Harm Effect.",
+      "mechanic": "Fictional consumable once per long rest: for one scene reroll one failed Analysis die requiring concentration; afterward D+1 Brawn tests until next rest. No duplicate reroll.",
       "cost": "2+2§",
       "tariff": "T2",
       "category": "Contagion",
       "subtype": "Drug",
       "loadoutEligible": true,
       "sourcePage": 72,
-      "sourceRestriction": "2"
+      "sourceRestriction": "2",
+      "v821LegacyReview": {
+        "original": "For one hour gain a free d20 reroll on Analysis tests requiring concentration, memorisation or recall; Pattern Recognition grants a second free reroll. Afterwards Brawn tests are +1 Difficulty for two hours. Addiction 2 (6 doses), Compulsion 1; withdrawal 1+1§ mental damage with the source Harm Effect.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Weapon",
@@ -23718,7 +24072,7 @@ window.INFINITY_DATA = {
       "type": "AR Program",
       "name": "Noor AR",
       "brief": "Educational Maya overlay supporting the Search for Knowledge.",
-      "mechanic": "Using it for hours each day for a month halves the XP cost to acquire one specific Education Talent; Observation tests have +1 Complication Range while using it. One Noor course at a time.",
+      "mechanic": "One active study course at a time. After a month of recorded study, next eligible Education Talent/subskill advance costs one fewer earned Momentum, minimum 1. D+1 Observation while studying.",
       "rarity": "",
       "weight": "",
       "cost": "5+1§",
@@ -23728,7 +24082,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 74,
-      "sourceRestriction": "3 (Haqqislam 1)"
+      "sourceRestriction": "3 (Haqqislam 1)",
+      "v821LegacyReview": {
+        "original": "Using it for hours each day for a month halves the XP cost to acquire one specific Education Talent; Observation tests have +1 Complication Range while using it. One Noor course at a time.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "name": "Null",
@@ -23900,7 +24258,7 @@ window.INFINITY_DATA = {
       "type": "Vehicle",
       "name": "Olabisi Board",
       "brief": "Smart-sail water board.",
-      "mechanic": "Scale 0; Speed 1; Brawn 7; Structure 6; Firewall 6; Armour 1; BTS 2; Impact 1+3§; Superhuman Agility 1. Smart-Sail can raise Speed by 1 after Agility + Pilot test at current Speed Difficulty until a test fails.",
+      "mechanic": "Vehicle/remote workshop reference: Olabisi Board. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus.",
       "rarity": "",
       "weight": "",
       "cost": "6+1§",
@@ -23910,7 +24268,12 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 74,
-      "sourceRestriction": "1"
+      "sourceRestriction": "1",
+      "v82RandomEligible": false,
+      "v821LegacyReview": {
+        "original": "Scale 0; Speed 1; Brawn 7; Structure 6; Firewall 6; Armour 1; BTS 2; Impact 1+3§; Superhuman Agility 1. Smart-Sail can raise Speed by 1 after Agility + Pilot test at current Speed Difficulty until a test fails.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Resource",
@@ -24165,19 +24528,24 @@ window.INFINITY_DATA = {
       "type": "Lhost",
       "name": "Paragon Lhost",
       "brief": "Source physical Lhost template; 4 Life Points",
-      "mechanic": "ALEPH p.69: Preserves birth host's modifiers; highest attribute modifier gains an additional +2, lowest takes an additional −1, including ties. Cannot purchase if birth host has no modifiers. Inured to Disease, +1 BTS; Morale Soak equals highest attribute modifier; additional +3 BTS versus Biotech weapons. Requires GM-selected birth host/body; no automatic free skill bonus.",
+      "mechanic": "Host-only reference; GM selects valid birth host and body. Record identity using existing Host / Heritage controls; no extra inventory modifier.",
       "rarity": "",
       "weight": "",
       "cost": "10+11§",
       "category": "Lhost",
       "subtype": "Lhost",
-      "loadoutEligible": true,
+      "loadoutEligible": false,
       "loadoutConditional": true,
       "loadoutNote": "Reference/master-catalogue asset; not valid for a normal carried Equipment slot.",
       "legacyMechanic": "Narrative body option. When selected as gear, choose one physical sub-skill to gain +1 starting allocation, max +2 total starting allocation.",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 72,
-      "sourceRestriction": "2"
+      "sourceRestriction": "2",
+      "v821LegacyReview": {
+        "original": "ALEPH p.69: Preserves birth host's modifiers; highest attribute modifier gains an additional +2, lowest takes an additional −1, including ties. Cannot purchase if birth host has no modifiers. Inured to Disease, +1 BTS; Morale Soak equals highest attribute modifier; additional +3 BTS versus Biotech weapons. Requires GM-selected birth host/body; no automatic free skill bonus.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "v82RandomEligible": false
     },
     {
       "type": "Companion",
@@ -24249,7 +24617,7 @@ window.INFINITY_DATA = {
       "type": "Program Upgrade",
       "name": "Phoenixware Upgrade",
       "brief": "Supportware that accelerates recovery after a hacking-device reset.",
-      "mechanic": "Reset may be a Hacking D0 Minor Action; reduce the post-reset Difficulty penalty to +3, reducible by 1 per Momentum. Against duly designated representatives of ALEPH or the Emperor, the device has +4 Complication Range. Restriction 2 (Yu Jing 1).",
+      "mechanic": "Hacking D0 Minor Action reset a connected device; next connected action D+2, reduce by 1 per Momentum spent (minimum D0). No instant Firewall refill.",
       "rarity": "Uncommon",
       "weight": "Light",
       "cost": "4+4§",
@@ -24259,7 +24627,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
       "sourcePage": 82,
-      "sourceProfile": "Source table: UPGRADE - Phoenixware."
+      "sourceProfile": "Source table: UPGRADE - Phoenixware.",
+      "v821LegacyReview": {
+        "original": "Reset may be a Hacking D0 Minor Action; reduce the post-reset Difficulty penalty to +3, reducible by 1 per Momentum. Against duly designated representatives of ALEPH or the Emperor, the device has +4 Complication Range. Restriction 2 (Yu Jing 1).",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Camouflage",
@@ -24499,17 +24871,22 @@ window.INFINITY_DATA = {
       "type": "Poison",
       "name": "Pop-pod Poison",
       "brief": "Injected progressive poison.",
-      "mechanic": "Injected; Progressive 1 (2 Momentum); Hour; 1+4§ physical damage; ineffective against BTS 1+. Effect causes Dazed; if already Dazed the victim suffocates until Resistance D1 succeeds.",
+      "mechanic": "Fictional GM hazard: Resistance D2 or 4d6 HP and Stunned one round. If already Stunned, Resistance D1 next turn to recover.",
       "rarity": "",
       "weight": "",
       "cost": "3+1§",
       "category": "Other Item",
       "subtype": "Poison",
-      "loadoutEligible": true,
+      "loadoutEligible": false,
       "loadoutConditional": false,
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 73,
-      "sourceRestriction": "2 (Haqqislam 1)"
+      "sourceRestriction": "2 (Haqqislam 1)",
+      "v821LegacyReview": {
+        "original": "Injected; Progressive 1 (2 Momentum); Hour; 1+4§ physical damage; ineffective against BTS 1+. Effect causes Dazed; if already Dazed the victim suffocates until Resistance D1 succeeds.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "v82RandomEligible": false
     },
     {
       "type": "Weapon",
@@ -24670,14 +25047,19 @@ window.INFINITY_DATA = {
       "type": "Vehicle",
       "name": "Prison Transport",
       "brief": "Secure VTOL aircraft for moving immobilised prisoners.",
-      "mechanic": "Aircraft, Enclosed. Scale 3; Speed 2/4; Brawn 13(+1); Structure 28; Firewall 10; Armour 4; BTS 5; crew/passengers 2/12; Impact 4+5§ Knockdown; Hard Points Chassis 3, Comms 2, External 2, Internal 2, Motive 1, Weapons 3. Gear ECM 1, Electric Pulse. Holding Area escape tests +1 Difficulty and can be flooded with Oneiros gas via Tech D1 from cockpit.",
+      "mechanic": "Vehicle/remote workshop reference: Prison Transport. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus.",
       "cost": "10+4§",
       "tariff": "T2",
       "category": "Other Item",
       "subtype": "Aircraft",
       "loadoutEligible": false,
       "sourcePage": 73,
-      "sourceRestriction": "3"
+      "sourceRestriction": "3",
+      "v82RandomEligible": false,
+      "v821LegacyReview": {
+        "original": "Aircraft, Enclosed. Scale 3; Speed 2/4; Brawn 13(+1); Structure 28; Firewall 10; Armour 4; BTS 5; crew/passengers 2/12; Impact 4+5§ Knockdown; Hard Points Chassis 3, Comms 2, External 2, Internal 2, Motive 1, Weapons 3. Gear ECM 1, Electric Pulse. Holding Area escape tests +1 Difficulty and can be flooded with Oneiros gas via Tech D1 from cockpit.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "name": "Prisoner Habitation",
@@ -24703,15 +25085,20 @@ window.INFINITY_DATA = {
       "category": "Lhost",
       "subtype": "Lhost",
       "brief": "Source physical Lhost template; 3 Life Points",
-      "mechanic": "ALEPH p.69: Proxy Mk.0, all-location Armour Soak 1, BTS 2, Gecko Pads, Kinematika; all Proxy models possess Cube 2.0, Nanopulser, Immune to Disease and Pain. Proxy is a Posthuman body; Quantronic Jump requires separate ability.",
+      "mechanic": "Host-only reference. Record physical body through existing Host / Heritage rules; no inventory bonus or automatic quantronic jump.",
       "cost": "12+6§",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 72,
       "sourceRestriction": "4 (ALEPH 2)",
       "rarity": "",
       "weight": "",
-      "loadoutEligible": true,
-      "loadoutConditional": true
+      "loadoutEligible": false,
+      "loadoutConditional": true,
+      "v821LegacyReview": {
+        "original": "ALEPH p.69: Proxy Mk.0, all-location Armour Soak 1, BTS 2, Gecko Pads, Kinematika; all Proxy models possess Cube 2.0, Nanopulser, Immune to Disease and Pain. Proxy is a Posthuman body; Quantronic Jump requires separate ability.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "v82RandomEligible": false
     },
     {
       "type": "Lhost",
@@ -24943,7 +25330,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Qiang (CC)",
       "brief": "A modern monofilament-tipped StateArmy spear that preserves a traditional leaf-bladed design.",
-      "mechanic": "Damage 1+4§; 2H; Extended Reach, Monofilament, Thrown, Vicious 1. Exploit may be a Minor Action when Close Combat Focus exceeds the target's; with Focus 2+, Complication Range is only +1. Restriction 4 (Yu Jing 2).",
+      "mechanic": "CC 10 ft or thrown BS 30 ft, 4d6, two hands. Ignore 2 Armour. Once per round take Aim as Minor Action before attack if CC Focus exceeds target's.",
       "rarity": "Very Rare",
       "weight": "Medium",
       "cost": "6+3§; T1",
@@ -24953,13 +25340,17 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
       "sourcePage": 81,
-      "attackSkill": "CC"
+      "attackSkill": "CC",
+      "v821LegacyReview": {
+        "original": "Damage 1+4§; 2H; Extended Reach, Monofilament, Thrown, Vicious 1. Exploit may be a Minor Action when Close Combat Focus exceeds the target's; with Focus 2+, Complication Range is only +1. Restriction 4 (Yu Jing 2).",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Weapon",
       "name": "Qiang, Heavy (CC)",
       "brief": "A scaled-up monofilament spear for TAGs and heavy infantry.",
-      "mechanic": "Damage 2+6§; Massive; Extended Reach, Monofilament, Vicious 1. Exploit may be a Minor Action when Close Combat or Pilot Focus exceeds the target's; with Focus 3+, Complication Range is only +1. Restriction 4 (Yu Jing 2).",
+      "mechanic": "CC 10 ft, 6d6, two hands, ignore 2 Armour. Once per round Aim as Minor Action if CC or Pilot Focus exceeds target's; no additional attack.",
       "rarity": "Very Rare",
       "weight": "Heavy",
       "cost": "10+3§; T2",
@@ -24969,7 +25360,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
       "sourcePage": 81,
-      "attackSkill": "CC"
+      "attackSkill": "CC",
+      "v821LegacyReview": {
+        "original": "Damage 2+6§; Massive; Extended Reach, Monofilament, Vicious 1. Exploit may be a Minor Action when Close Combat or Pilot Focus exceeds the target's; with Focus 3+, Complication Range is only +1. Restriction 4 (Yu Jing 2).",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "name": "Quantronic Paints",
@@ -25055,9 +25450,9 @@ window.INFINITY_DATA = {
       "type": "Armour",
       "name": "Recreation Garb",
       "brief": "Locational hidden armour, beacon and recorder",
-      "mechanic": "ALEPH p.69: Locational Armour Soak Head 0, Torso 2, Arms 1, Legs 2, BTS 3; Hidden Armour 3, Beacon, Stealth Repeater, Recorder. When a Recreation meets an audience's expectations, +1d20 and bonus Momentum equal to Psychology Focus on relevant social tests; +2 Morale Soak.",
+      "mechanic": "Light Armour 5; integrated beacon, repeater and recorder. Once per encounter +1d20 and bonus Momentum equal to Psychology Focus on successful social test matching audience expectations.",
       "rarity": "",
-      "weight": "",
+      "weight": "Light",
       "cost": "11+3§",
       "category": "Armour",
       "subtype": "ALEPH Armour",
@@ -25066,7 +25461,12 @@ window.INFINITY_DATA = {
       "legacyMechanic": "Gain +1d20 to one Lifestyle or Psychology test when maintaining a specific persona.",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 72,
-      "sourceRestriction": "4 (ALEPH 3, Recreations 1)"
+      "sourceRestriction": "4 (ALEPH 3, Recreations 1)",
+      "v821LegacyReview": {
+        "original": "ALEPH p.69: Locational Armour Soak Head 0, Torso 2, Arms 1, Legs 2, BTS 3; Hidden Armour 3, Beacon, Stealth Repeater, Recorder. When a Recreation meets an audience's expectations, +1d20 and bonus Momentum equal to Psychology Focus on relevant social tests; +2 Morale Soak.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "armourAutomation": true
     },
     {
       "type": "Armour",
@@ -25406,7 +25806,7 @@ window.INFINITY_DATA = {
       "category": "Other Item",
       "subtype": "Resurrection Therapeutic",
       "brief": "Restoration consumable related to Lifestyle rating",
-      "mechanic": "ALEPH p.69: Shared approximately one week after resurrection, heals Mental damage equal to cost and one Metanoia per effect rolled for recovery from ectogenesis or new-Lhost dysmorphia. Eaten alone, benefits fall to 1+1§ healing.",
+      "mechanic": "Downtime ritual, not ordinary combat recovery. Once after new host transfer, recover 1d6 Mental Stress when sharing with companions; no Wound removal or repeated grant.",
       "cost": "Per Lifestyle Rating meal",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 73,
@@ -25414,7 +25814,12 @@ window.INFINITY_DATA = {
       "rarity": "",
       "weight": "",
       "loadoutEligible": true,
-      "loadoutConditional": false
+      "loadoutConditional": false,
+      "v821LegacyReview": {
+        "original": "ALEPH p.69: Shared approximately one week after resurrection, heals Mental damage equal to cost and one Metanoia per effect rolled for recovery from ectogenesis or new-Lhost dysmorphia. Eaten alone, benefits fall to 1+1§ healing.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "v82RandomEligible": false
     },
     {
       "type": "Weapon",
@@ -25464,7 +25869,7 @@ window.INFINITY_DATA = {
       "type": "Rations",
       "name": "Rihla Rations",
       "brief": "Haqqislamite travel ration pack.",
-      "mechanic": "Provides +1 Morale Soak while supplies last and feeds one traveller for one month.",
+      "mechanic": "Feeds one traveller for a month. Once per encounter D−1 Discipline against travel-related hardship while supplies last.",
       "rarity": "",
       "weight": "",
       "cost": "3+3§",
@@ -25474,7 +25879,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 74,
-      "sourceRestriction": "3 (Haqqislam 1)"
+      "sourceRestriction": "3 (Haqqislam 1)",
+      "v821LegacyReview": {
+        "original": "Provides +1 Morale Soak while supplies last and feeds one traveller for one month.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "rarity": "",
@@ -25707,7 +26116,7 @@ window.INFINITY_DATA = {
       "type": "Service",
       "name": "Sanctuary Service",
       "brief": "Order of Santiago church service combining spiritual and quantronic recovery.",
-      "mechanic": "Comms, Disposable. Heals 2+2§ Mental Damage for believers, 2+4§ quantronic damage, and one Breach per Effect rolled. Free for Church employees, Military Order members and Circular workers.",
+      "mechanic": "Facility service during downtime: recover 2d6 Mental Stress or 4d6 Firewall (choose one); remove one related condition only if permitted by existing recovery rules.",
       "cost": "4+2§",
       "tariff": "—",
       "maintenance": "—",
@@ -25715,7 +26124,11 @@ window.INFINITY_DATA = {
       "subtype": "Service",
       "loadoutEligible": false,
       "sourcePage": 73,
-      "sourceRestriction": "2 (PanOceania 1)"
+      "sourceRestriction": "2 (PanOceania 1)",
+      "v821LegacyReview": {
+        "original": "Comms, Disposable. Heals 2+2§ Mental Damage for believers, 2+4§ quantronic damage, and one Breach per Effect rolled. Free for Church employees, Military Order members and Circular workers.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "name": "Screwtape",
@@ -25764,7 +26177,7 @@ window.INFINITY_DATA = {
       "type": "Drug",
       "name": "Second Skin",
       "brief": "Nanomedical second-skin treatment",
-      "mechanic": "ALEPH p.69: Temporary injected disguise for 24 hours; reduce Difficulty of Disguise tests by 1; +1 Complication Range on social tests with people familiar with the user's face; causes one Wound as its effects wear off. Not armour.",
+      "mechanic": "Fictional disguise service: D−1 Stealth/Persuade to maintain unfamiliar disguise for one scene; D+1 with people who know original face. No Armour.",
       "rarity": "",
       "weight": "",
       "cost": "4+1§",
@@ -25775,7 +26188,11 @@ window.INFINITY_DATA = {
       "legacyMechanic": "Armour 5. Counts as light armour and can be concealed under normal clothing.",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 72,
-      "sourceRestriction": "3"
+      "sourceRestriction": "3",
+      "v821LegacyReview": {
+        "original": "ALEPH p.69: Temporary injected disguise for 24 hours; reduce Difficulty of Disguise tests by 1; +1 Complication Range on social tests with people familiar with the user's face; causes one Wound as its effects wear off. Not armour.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Restraint",
@@ -25838,7 +26255,7 @@ window.INFINITY_DATA = {
       "type": "Tool",
       "name": "Sensatranslator",
       "brief": "Passive Cube-linked device for experiencing sensaseries.",
-      "mechanic": "Comms, Fragile. Base cost covers current access to a number of sensaseries equal to Earnings; increasing Maintenance by 1 grants the same number again. With GM permission, extensive related viewing can halve the XP cost of the first Expertise rank in a relevant skill.",
+      "mechanic": "Connected media translator; +1d20 Education when using relevant accessible sensaseries once per encounter. No automatic advancement or XP.",
       "cost": "12+1§",
       "tariff": "—",
       "maintenance": "1",
@@ -25846,7 +26263,11 @@ window.INFINITY_DATA = {
       "subtype": "Sensatech",
       "loadoutEligible": true,
       "sourcePage": 74,
-      "sourceRestriction": "1"
+      "sourceRestriction": "1",
+      "v821LegacyReview": {
+        "original": "Comms, Fragile. Base cost covers current access to a number of sensaseries equal to Earnings; increasing Maintenance by 1 grants the same number again. With GM permission, extensive related viewing can halve the XP cost of the first Expertise rank in a relevant skill.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "name": "Sense Link",
@@ -25870,7 +26291,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Sensei Wraps (CC)",
       "brief": "Smart-material martial-arts wraps that analyse technique and vary hardness to improve strikes and blocks.",
-      "mechanic": "Damage 1+3§; Comms, Expert 1, Nonlethal, Parry 1, Stun, Subtle 1. Nonlethal can be toggled as a Free Action. Restriction 2 (Yu Jing 1).",
+      "mechanic": "CC 5 ft, 3d6. Choose HP or nonlethal Mental Stress per attack; spend 1 Momentum on hit to inflict Stunned. Once per round reroll one failed defensive CC die.",
       "rarity": "Uncommon",
       "weight": "Light",
       "cost": "8+1§ per pair; T2",
@@ -25880,7 +26301,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
       "sourcePage": 81,
-      "attackSkill": "CC"
+      "attackSkill": "CC",
+      "v821LegacyReview": {
+        "original": "Damage 1+3§; Comms, Expert 1, Nonlethal, Parry 1, Stun, Subtle 1. Nonlethal can be toggled as a Free Action. Restriction 2 (Yu Jing 1).",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Suite",
@@ -25975,14 +26400,19 @@ window.INFINITY_DATA = {
       "type": "Vehicle",
       "name": "Seraph TAG",
       "brief": "Military Order remote TAG for Father-Officers with coordination systems and heavy close support.",
-      "mechanic": "Enclosed, Ground, Hands, Remote Presence, Single-Seat, Walker. Scale 2; Speed 2; Brawn 16(+2); Structure 16; Firewall 10; Armour 7; BTS 6; Passengers 0; Impact 3+7§ Knockdown. Gear ECM 1, Kinematika. Spitfire, Nanopulser, Seraph Greatsword. Ardour grants allied Remotes within Medium one bonus Momentum to Ballistics/Athletics; On Wings as Eagles improves obstacle/difficult-terrain movement.",
+      "mechanic": "Vehicle/remote workshop reference: Seraph TAG. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus.",
       "cost": "14+4§",
       "tariff": "T4 (no tariff for Military Orders)",
       "category": "Other Item",
       "subtype": "TAG",
       "loadoutEligible": false,
       "sourcePage": 75,
-      "sourceRestriction": "4 (PanOceania 3, Military Orders 2)"
+      "sourceRestriction": "4 (PanOceania 3, Military Orders 2)",
+      "v82RandomEligible": false,
+      "v821LegacyReview": {
+        "original": "Enclosed, Ground, Hands, Remote Presence, Single-Seat, Walker. Scale 2; Speed 2; Brawn 16(+2); Structure 16; Firewall 10; Armour 7; BTS 6; Passengers 0; Impact 3+7§ Knockdown. Gear ECM 1, Kinematika. Spitfire, Nanopulser, Seraph Greatsword. Ardour grants allied Remotes within Medium one bonus Momentum to Ballistics/Athletics; On Wings as Eagles improves obstacle/difficult-terrain movement.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Weapon",
@@ -26059,7 +26489,7 @@ window.INFINITY_DATA = {
       "type": "Program",
       "name": "SHIELD-2 Taharat",
       "brief": "Medical Supportware against biological and toxic attack.",
-      "mechanic": "Requires Medicine Expertise 2. Standard Action: allies within Long range wearing Bioscanners gain +2 BTS against Biotech or Toxic attacks until the start of the user’s next turn.",
+      "mechanic": "Standard Action: connected allies with bioscanners within 60 ft reduce incoming damage from fictional biotech/toxic game effects by 2 until next turn. Requires Medicine Focus 2+.",
       "rarity": "",
       "weight": "",
       "cost": "4+3§",
@@ -26069,7 +26499,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 73,
-      "sourceRestriction": "3 (Haqqislam 2)"
+      "sourceRestriction": "3 (Haqqislam 2)",
+      "v821LegacyReview": {
+        "original": "Requires Medicine Expertise 2. Standard Action: allies within Long range wearing Bioscanners gain +2 BTS against Biotech or Toxic attacks until the start of the user’s next turn.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Hacking Program",
@@ -26094,7 +26528,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Shinobigatana (CC)",
       "brief": "A rare monofilament blade associated with Oniwaban and legendary ninja traditions.",
-      "mechanic": "Damage 1+5§; Unbalanced; Monofilament, Parry 1, Vicious 1. Restriction 5 (Yu Jing 3, Japan 2).",
+      "mechanic": "CC 5 ft, 5d6, two hands; ignore 2 Armour; once per round reroll one failed defensive CC die.",
       "rarity": "Legendary",
       "weight": "Medium",
       "cost": "9+5§; T3",
@@ -26104,7 +26538,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
       "sourcePage": 81,
-      "attackSkill": "CC"
+      "attackSkill": "CC",
+      "v821LegacyReview": {
+        "original": "Damage 1+5§; Unbalanced; Monofilament, Parry 1, Vicious 1. Restriction 5 (Yu Jing 3, Japan 2).",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Kit",
@@ -26192,17 +26630,22 @@ window.INFINITY_DATA = {
       "type": "Poison",
       "name": "SHVYY Poison",
       "brief": "Weapon-applied combat toxin.",
-      "mechanic": "Tech D1 to apply to a melee weapon; lasts 1d20 rounds +1 per Momentum. Adds Biotech, Grievous and +4 Complication Range; a complication on application causes a Wound to the user.",
+      "mechanic": "Fictional single-use game hazard; GM adjudicates Poisoned on a failed Resistance D2. No permanent harm, formulation or real-world application rules.",
       "rarity": "",
       "weight": "",
       "cost": "1+5§",
       "category": "Other Item",
       "subtype": "Poison",
-      "loadoutEligible": true,
+      "loadoutEligible": false,
       "loadoutConditional": false,
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 73,
-      "sourceRestriction": "3 (Illicit 1)"
+      "sourceRestriction": "3 (Illicit 1)",
+      "v821LegacyReview": {
+        "original": "Tech D1 to apply to a melee weapon; lasts 1d20 rounds +1 per Momentum. Adds Biotech, Grievous and +4 Complication Range; a complication on application causes a Wound to the user.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "v82RandomEligible": false
     },
     {
       "rarity": "",
@@ -26214,14 +26657,18 @@ window.INFINITY_DATA = {
       "type": "Armour",
       "name": "Sigma-OXS Piailug",
       "brief": "Advanced Vac Suit variant for experienced solitary explorers.",
-      "mechanic": "Source variant of Vac Suit: Exo-Compass, two Sensor Suites of the purchaser's preferred type, one additional Oxygen Load and one Part. Users with Extraplanetary Focus below 3 suffer +2 Complication Range. Use the base Vac Suit profile; no separate acquisition row is provided.",
+      "mechanic": "Vac Suit variant; integrated compass, two selected sensor suites, four Oxygen Loads and one Part. Extraplanetary Focus below 3: D+1 to operate specialized sensors.",
       "cost": "Variant — use Vac Suit",
       "category": "Armour",
       "subtype": "Vac Suit Variant",
       "loadoutEligible": true,
       "sourcePage": 75,
       "sourceRestriction": "Source variant; use base item",
-      "armourAutomation": false
+      "armourAutomation": false,
+      "v821LegacyReview": {
+        "original": "Source variant of Vac Suit: Exo-Compass, two Sensor Suites of the purchaser's preferred type, one additional Oxygen Load and one Part. Users with Extraplanetary Focus below 3 suffer +2 Complication Range. Use the base Vac Suit profile; no separate acquisition row is provided.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Weapon",
@@ -26483,7 +26930,7 @@ window.INFINITY_DATA = {
       "type": "Explosive",
       "subtype": "Mine",
       "brief": "O-12 mine.",
-      "mechanic": "0+6§; Disposable, Indiscriminate (Close), Unsubtle; Concilium Convention prohibited.",
+      "mechanic": "GM-only fictional encounter hazard; 6d6 HP within approved small game template. Not personal loadout; no construction rules.",
       "source": "Infinity RPG — O-12 Sourcebook",
       "sourcePage": 101,
       "sourceRestriction": "3 (Submondo 2)",
@@ -26492,8 +26939,13 @@ window.INFINITY_DATA = {
       "maintenance": "",
       "rarity": "",
       "weight": "",
-      "loadoutEligible": true,
-      "loadoutConditional": false
+      "loadoutEligible": false,
+      "loadoutConditional": false,
+      "v821LegacyReview": {
+        "original": "0+6§; Disposable, Indiscriminate (Close), Unsubtle; Concilium Convention prohibited.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "v82RandomEligible": false
     },
     {
       "name": "Smart Grenade Launcher",
@@ -26657,7 +27109,7 @@ window.INFINITY_DATA = {
       "category": "Other Item",
       "subtype": "Vehicle",
       "brief": "Autonomous taxi",
-      "mechanic": "ALEPH p.70: Vehicle (not normal personal Equipment): Scale 1, Speed 2, Strength 13, Armour 3, BTS 4, Impact 1+5§. Cabbie LAI has Pilot and Observation 9/1, Personality 9/1, Morale Soak 3. Crash-hull cushioning activates when vehicle suffers a Fault.",
+      "mechanic": "Vehicle/remote workshop reference: Smart Taxi. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus.",
       "cost": "10+2§",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 73,
@@ -26665,7 +27117,12 @@ window.INFINITY_DATA = {
       "rarity": "",
       "weight": "",
       "loadoutEligible": false,
-      "loadoutConditional": false
+      "loadoutConditional": false,
+      "v82RandomEligible": false,
+      "v821LegacyReview": {
+        "original": "ALEPH p.70: Vehicle (not normal personal Equipment): Scale 1, Speed 2, Strength 13, Armour 3, BTS 4, Impact 1+5§. Cabbie LAI has Pilot and Observation 9/1, Personality 9/1, Morale Soak 3. Crash-hull cushioning activates when vehicle suffers a Fault.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Grenade",
@@ -26902,9 +27359,9 @@ window.INFINITY_DATA = {
       "type": "Armour",
       "name": "Sophotect Armour",
       "brief": "Technician's protective suit, special functions as description",
-      "mechanic": "ALEPH p.70: Locational Armour Soak Head 1, Torso 2, Arms 1, Legs 2; BTS 2. With a Mother-Forge or equivalent nanofabricator, Standard Action remove Armour Soak from one location to create 2 Serum (Medicine D1) or 2 Parts (Tech D1); +2 of that resource per Momentum spent. Non-Sophotects have +2 Complication Range on conversion.",
+      "mechanic": "Light Armour 5. Once per rest, with Mother-Forge, Standard Action Medicine or Tech D1 to create two Serum or Parts, consuming 5 current Armour; no repeat until repair.",
       "rarity": "",
-      "weight": "",
+      "weight": "Light",
       "cost": "9+2§",
       "category": "Armour",
       "subtype": "ALEPH Armour",
@@ -26913,7 +27370,12 @@ window.INFINITY_DATA = {
       "legacyMechanic": "Armour 10. Also grants +1d20 to one Medicine or Tech stabilisation test per mission.",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 72,
-      "sourceRestriction": "4 (ALEPH 3, Sophotects 1)"
+      "sourceRestriction": "4 (ALEPH 3, Sophotects 1)",
+      "v821LegacyReview": {
+        "original": "ALEPH p.70: Locational Armour Soak Head 1, Torso 2, Arms 1, Legs 2; BTS 2. With a Mother-Forge or equivalent nanofabricator, Standard Action remove Armour Soak from one location to create 2 Serum (Medicine D1) or 2 Parts (Tech D1); +2 of that resource per Momentum spent. Non-Sophotects have +2 Complication Range on conversion.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "armourAutomation": true
     },
     {
       "name": "Sparrowfall",
@@ -26984,7 +27446,7 @@ window.INFINITY_DATA = {
       "category": "Other Item",
       "subtype": "Vehicle",
       "brief": "High-speed exposed watercraft.",
-      "mechanic": "Exposed (+2§ Cover), Watercraft. Scale 1; Speed 5; Brawn 12 (+1); Structure 10; Firewall 6; Armour 3; BTS 1; Max Passengers 6; Impact 2+5§ (Knockdown). Hard Points Chassis 1, Comms 2, External 1, Internal 1, Motive 2, Weapons 2.",
+      "mechanic": "Vehicle/remote workshop reference: Speedboat. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus.",
       "cost": "9+3§",
       "sourceRestriction": "2",
       "tariff": "T1",
@@ -26995,7 +27457,12 @@ window.INFINITY_DATA = {
       "loadoutEligible": false,
       "loadoutConditional": false,
       "rarity": "",
-      "weight": ""
+      "weight": "",
+      "v82RandomEligible": false,
+      "v821LegacyReview": {
+        "original": "Exposed (+2§ Cover), Watercraft. Scale 1; Speed 5; Brawn 12 (+1); Structure 10; Firewall 6; Armour 3; BTS 1; Max Passengers 6; Impact 2+5§ (Knockdown). Hard Points Chassis 1, Comms 2, External 1, Internal 1, Motive 2, Weapons 2.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Armour",
@@ -27039,14 +27506,18 @@ window.INFINITY_DATA = {
       "type": "Drug",
       "name": "Spike",
       "brief": "Fast-acting medicated adhesive patch used by Aristeia! competitors.",
-      "mechanic": "May be administered once per round to Absterge physical conditions. Each dose inflicts 1+1§ damage ignoring Armour and BTS; after ten minutes the user becomes Fatigued until a full night's sleep, and multiple doses add additional instances.",
+      "mechanic": "Fictional consumable once per encounter: remove one eligible physical condition through existing removal rules, suffer 2d6 HP ignoring Armour; become Fatigued until long rest.",
       "cost": "3+1§",
       "tariff": "T1",
       "category": "Contagion",
       "subtype": "Drug",
       "loadoutEligible": true,
       "sourcePage": 75,
-      "sourceRestriction": "1"
+      "sourceRestriction": "1",
+      "v821LegacyReview": {
+        "original": "May be administered once per round to Absterge physical conditions. Each dose inflicts 1+1§ damage ignoring Armour and BTS; after ten minutes the user becomes Fatigued until a full night's sleep, and multiple doses add additional instances.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Weapon",
@@ -27206,14 +27677,19 @@ window.INFINITY_DATA = {
       "type": "Vehicle",
       "name": "Squalos TAG",
       "brief": "Unmanned second-generation Stingray TAG focused on firepower and manoeuvrability.",
-      "mechanic": "Enclosed, Ground, Hands, Remote Presence, Single-Seat, Walker. Scale 2; Speed 3; Brawn 17(+2); Structure 16; Firewall 10; Armour 8; BTS 6; Passengers 0; Impact 3+7§ Knockdown. Gear ECM 2. Mounted AP Heavy Pistol, MULTI HMG with Heavy HGL mod, and Heavy Grenade Launcher.",
+      "mechanic": "Vehicle/remote workshop reference: Squalos TAG. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus.",
       "cost": "14+5§",
       "tariff": "T3",
       "category": "Other Item",
       "subtype": "TAG",
       "loadoutEligible": false,
       "sourcePage": 75,
-      "sourceRestriction": "4 (PanOceania 3)"
+      "sourceRestriction": "4 (PanOceania 3)",
+      "v82RandomEligible": false,
+      "v821LegacyReview": {
+        "original": "Enclosed, Ground, Hands, Remote Presence, Single-Seat, Walker. Scale 2; Speed 3; Brawn 17(+2); Structure 16; Firewall 10; Armour 8; BTS 6; Passengers 0; Impact 3+7§ Knockdown. Gear ECM 2. Mounted AP Heavy Pistol, MULTI HMG with Heavy HGL mod, and Heavy Grenade Launcher.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Tool",
@@ -27414,7 +27890,7 @@ window.INFINITY_DATA = {
       "type": "Remote",
       "name": "Sù-Jiàn Immediate Action Unit",
       "brief": "A remotely operated heavy-infantry platform that transforms between a fast mobility form and humanoid combat form.",
-      "mechanic": "Source vehicle profile: Scale 0/1, Speed 3/1, Strength 14(+1), Armour 5, BTS 6, Impact 2+6§. Combat form supports integrated weapons; mobility form ignores Difficult/Hazardous Terrain. Restriction 5 (Yu Jing 4).",
+      "mechanic": "Vehicle/remote workshop reference: Sù-Jiàn Immediate Action Unit. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus.",
       "rarity": "Legendary",
       "weight": "Heavy",
       "cost": "15+3§; T4; Maintenance 6",
@@ -27423,7 +27899,12 @@ window.INFINITY_DATA = {
       "loadoutEligible": false,
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
-      "sourcePage": 82
+      "sourcePage": 82,
+      "v82RandomEligible": false,
+      "v821LegacyReview": {
+        "original": "Source vehicle profile: Scale 0/1, Speed 3/1, Strength 14(+1), Armour 5, BTS 6, Impact 2+6§. Combat form supports integrated weapons; mobility form ignores Difficult/Hazardous Terrain. Restriction 5 (Yu Jing 4).",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "name": "Subdual Baton",
@@ -27431,7 +27912,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "subtype": "Nonlethal Baton",
       "brief": "O-12 nonlethal baton.",
-      "mechanic": "1+4§, Non-Hackable, Knockdown; proper use Subtle 1/Stun; misuse Vicious 1.",
+      "mechanic": "CC 5 ft, 4d6, one hand, non-hackable. Spend 1 Momentum on hit to inflict Stunned or Prone, not both.",
       "source": "Infinity RPG — O-12 Sourcebook",
       "sourcePage": 101,
       "sourceRestriction": "2",
@@ -27442,7 +27923,12 @@ window.INFINITY_DATA = {
       "weight": "",
       "loadoutEligible": true,
       "loadoutConditional": false,
-      "attackSkill": "BS"
+      "attackSkill": "CC",
+      "v821LegacyReview": {
+        "original": "1+4§, Non-Hackable, Knockdown; proper use Subtle 1/Stun; misuse Vicious 1.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "v82RandomEligible": false
     },
     {
       "type": "Weapon",
@@ -27773,7 +28259,7 @@ window.INFINITY_DATA = {
     },
     {
       "rarity": "",
-      "weight": "",
+      "weight": "Heavy",
       "loadoutConditional": false,
       "source": "Infinity RPG — PanOceania Faction Book",
       "sourceFile": "MUH050224 Infinity RPG - PanOceania Faction Book.pdf",
@@ -27781,14 +28267,18 @@ window.INFINITY_DATA = {
       "type": "Armour",
       "name": "Swiss Guard Armour",
       "brief": "Heavy Combat Armour variant used by the NeoVatican Swiss Guard.",
-      "mechanic": "Source variant of Heavy Combat Armour: Thermo-Optical Camouflage, Blade of St. George blessed by the pope (+3 Morale Soak), and +3 BTS from purified personal firewalls. Use the base Heavy Combat Armour profile; no separate acquisition row is provided.",
+      "mechanic": "Heavy Armour 15. Integrated camouflage D−1 visual Stealth. Once per encounter reduce incoming Mental Stress or Firewall by 3 (one track only).",
       "cost": "Variant — use Heavy Combat Armour",
       "category": "Armour",
       "subtype": "Heavy Combat Armour Variant",
       "loadoutEligible": true,
       "sourcePage": 72,
       "sourceRestriction": "Source variant; use base item",
-      "armourAutomation": false
+      "armourAutomation": true,
+      "v821LegacyReview": {
+        "original": "Source variant of Heavy Combat Armour: Thermo-Optical Camouflage, Blade of St. George blessed by the pope (+3 Morale Soak), and +3 BTS from purified personal firewalls. Use the base Heavy Combat Armour profile; no separate acquisition row is provided.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Weapon",
@@ -27826,7 +28316,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Sword of Office (CC)",
       "brief": "A smart ceremonial blade marking Imperial authority and providing real-time defensive feedback.",
-      "mechanic": "Damage 1+5§; Unbalanced; Piercing 2, Parry 3, Vicious 1. Restriction 4 (Imperial 1).",
+      "mechanic": "CC 5 ft, 5d6, two hands, ignore 2 Armour; once per round reroll one failed defensive CC die.",
       "rarity": "Very Rare",
       "weight": "Medium",
       "cost": "6+3§; T3",
@@ -27836,7 +28326,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
       "sourcePage": 81,
-      "attackSkill": "CC"
+      "attackSkill": "CC",
+      "v821LegacyReview": {
+        "original": "Damage 1+5§; Unbalanced; Piercing 2, Parry 3, Vicious 1. Restriction 4 (Imperial 1).",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Hacking Program",
@@ -27923,7 +28417,7 @@ window.INFINITY_DATA = {
       "type": "Program",
       "name": "SWORD-X Samâ",
       "brief": "Neural attack program.",
-      "mechanic": "Security Soak is treated as Acrobatics Focus. After a successful attack, source Momentum spend can inflict 3+6§ physical damage with Knockdown, Nonlethal, Stun and Vicious X; Wounds can Daze or knock out the target.",
+      "mechanic": "Choose Rank I–III. Neural target only; use selected nonlethal profile.",
       "rarity": "",
       "weight": "",
       "cost": "4+2X§",
@@ -27933,7 +28427,32 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 73,
-      "sourceRestriction": "X+1 (Haqqislam X)"
+      "sourceRestriction": "X+1 (Haqqislam X)",
+      "v821LegacyReview": {
+        "original": "Security Soak is treated as Acrobatics Focus. After a successful attack, source Momentum spend can inflict 3+6§ physical damage with Knockdown, Nonlethal, Stun and Vicious X; Wounds can Daze or knock out the target.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "v82Config": {
+        "kind": "rank",
+        "options": [
+          {
+            "value": "1",
+            "label": "Rank I",
+            "mechanic": "Hacking, device range against neural target, 6d6 Mental Stress (not HP). Spend 1 Momentum on hit to inflict Stunned for one round; no duplicate condition."
+          },
+          {
+            "value": "2",
+            "label": "Rank II",
+            "mechanic": "Hacking, device range against neural target, 6d6 Mental Stress (not HP). Spend 2 Momentum on hit to inflict Stunned for one round; no duplicate condition."
+          },
+          {
+            "value": "3",
+            "label": "Rank III",
+            "mechanic": "Hacking, device range against neural target, 6d6 Mental Stress (not HP). Spend 3 Momentum on hit to inflict Stunned for one round; no duplicate condition."
+          }
+        ]
+      },
+      "v82RandomEligible": false
     },
     {
       "type": "Augmentation",
@@ -28039,7 +28558,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Tactical Bow (BS)",
       "brief": "Modern silent combat bow useful where firearms are too loud or conspicuous.",
-      "mechanic": "Core profile: Range C; 1+3§; Burst 1; 2H; Subtle 2; Vicious 2. Adds the higher of melee or ranged damage bonus.",
+      "mechanic": "BS 30 ft, 3d6, two hands. Quiet; no automatic extra damage from Brawn or other Ratings.",
       "rarity": "Uncommon",
       "weight": "Medium",
       "cost": "Core gear",
@@ -28050,7 +28569,11 @@ window.INFINITY_DATA = {
       "source": "Infinity RPG — Ariadna Supplement (Updated)",
       "sourcePage": 383,
       "sourceRestriction": "2",
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821LegacyReview": {
+        "original": "Core profile: Range C; 1+3§; Burst 1; 2H; Subtle 2; Vicious 2. Adds the higher of melee or ranged damage bonus.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "name": "Tactical Magnetic Harness",
@@ -28058,7 +28581,7 @@ window.INFINITY_DATA = {
       "type": "Armour",
       "subtype": "Portable Cover",
       "brief": "O-12 portable cover.",
-      "mechanic": "4§ cover to torso (not Armour Soak); encumbered with other armour except Bond Suit.",
+      "mechanic": "Mobility harness, no pooled Armour. Once per encounter reduce incoming collision HP damage by 4 while secured; incompatible with other bulky armour.",
       "source": "Infinity RPG — O-12 Sourcebook",
       "sourcePage": 101,
       "sourceRestriction": "2",
@@ -28069,7 +28592,12 @@ window.INFINITY_DATA = {
       "weight": "",
       "loadoutEligible": true,
       "loadoutConditional": false,
-      "armourAutomation": false
+      "armourAutomation": false,
+      "v821LegacyReview": {
+        "original": "4§ cover to torso (not Armour Soak); encumbered with other armour except Bond Suit.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "v82RandomEligible": false
     },
     {
       "type": "Load-Bearing Gear",
@@ -28106,17 +28634,22 @@ window.INFINITY_DATA = {
       "type": "Poison",
       "name": "Tariki Poison",
       "brief": "Fast injected/contact poison.",
-      "mechanic": "Contact/Injected; Complex; Progressive 1 (2 Momentum); 1 round; 1+4§ physical damage. Effect causes Dazed, or Staggered if already Dazed.",
+      "mechanic": "Fictional GM hazard: Resistance D2 or 4d6 HP and Stunned one round. No real-world mechanics.",
       "rarity": "",
       "weight": "",
       "cost": "3+3§",
       "category": "Other Item",
       "subtype": "Poison",
-      "loadoutEligible": true,
+      "loadoutEligible": false,
       "loadoutConditional": false,
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 73,
-      "sourceRestriction": "3 (Haqqislam 2)"
+      "sourceRestriction": "3 (Haqqislam 2)",
+      "v821LegacyReview": {
+        "original": "Contact/Injected; Complex; Progressive 1 (2 Momentum); 1 round; 1+4§ physical damage. Effect causes Dazed, or Staggered if already Dazed.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "v82RandomEligible": false
     },
     {
       "name": "Tattletale Grenade",
@@ -28543,14 +29076,18 @@ window.INFINITY_DATA = {
       "type": "Explosive",
       "name": "Thunka Charges",
       "brief": "Guided D-Charges with micro-jets and permabond adhesive.",
-      "mechanic": "Charge; 2+6§; 1H; Anti-Materiel 2, Comms, Disposable, Guided, Piercing 2, Spread 1, Thrown, Unsubtle, Vicious 2. Placement uses Athletics D1, +1 Difficulty per range category beyond Close, after which the charge guides itself to the target.",
+      "mechanic": "Fictional single-use game charge: BS or Athletics D1 to place on approved object, 6d6 object damage ignoring 2 Armour. No construction or real-world deployment rules.",
       "cost": "7+2§ per 3",
       "tariff": "T2",
       "category": "Explosive Device",
       "subtype": "Charge",
       "loadoutEligible": true,
       "sourcePage": 76,
-      "sourceRestriction": "3 (PanOceania 2)"
+      "sourceRestriction": "3 (PanOceania 2)",
+      "v821LegacyReview": {
+        "original": "Charge; 2+6§; 1H; Anti-Materiel 2, Comms, Disposable, Guided, Piercing 2, Spread 1, Thrown, Unsubtle, Vicious 2. Placement uses Athletics D1, +1 Difficulty per range category beyond Close, after which the charge guides itself to the target.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "rarity": "",
@@ -28562,14 +29099,19 @@ window.INFINITY_DATA = {
       "type": "Vehicle",
       "name": "Tikbalang TAG",
       "brief": "Compact remote Acontecimento jungle TAG with mimetic protection and heavy anti-infantry weapons.",
-      "mechanic": "Enclosed, Ground, Hands, Single-Seat, Walker, Remote Presence. Scale 1; Speed 2; Brawn 16(+2); Structure 16; Firewall 10; Armour 6; BTS 6; Passengers 0; Impact 2+7§ Knockdown. Gear Chameleonwear, ECM 1. Tikbalang Sundang, HMG, Heavy Flamethrower. Mángangaso ignores Difficult Terrain up to controller Pilot Focus in dense vegetation.",
+      "mechanic": "Vehicle/remote workshop reference: Tikbalang TAG. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus.",
       "cost": "13+3§",
       "tariff": "T3",
       "category": "Other Item",
       "subtype": "TAG",
       "loadoutEligible": false,
       "sourcePage": 76,
-      "sourceRestriction": "4"
+      "sourceRestriction": "4",
+      "v82RandomEligible": false,
+      "v821LegacyReview": {
+        "original": "Enclosed, Ground, Hands, Single-Seat, Walker, Remote Presence. Scale 1; Speed 2; Brawn 16(+2); Structure 16; Firewall 10; Armour 6; BTS 6; Passengers 0; Impact 2+7§ Knockdown. Gear Chameleonwear, ECM 1. Tikbalang Sundang, HMG, Heavy Flamethrower. Mángangaso ignores Difficult Terrain up to controller Pilot Focus in dense vegetation.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Remote",
@@ -28801,7 +29343,7 @@ window.INFINITY_DATA = {
       "type": "Remote",
       "name": "Traktor Mul",
       "brief": "Rugged Ariadnan utility/combat remote controlled through dedicated equipment.",
-      "mechanic": "Source remote entry; restriction 3 (Ariadna 2), cost 8+3§, Maintenance 1.",
+      "mechanic": "Remote workshop/reference. GM records tracks and installed weapon; control via compatible device. No personal bonus.",
       "rarity": "Rare",
       "weight": "Medium",
       "cost": "8+3§",
@@ -28811,7 +29353,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Ariadna Supplement (Updated)",
       "sourcePage": 63,
-      "sourceRestriction": "3"
+      "sourceRestriction": "3",
+      "v821LegacyReview": {
+        "original": "Source remote entry; restriction 3 (Ariadna 2), cost 8+3§, Maintenance 1.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Remote Control",
@@ -28865,7 +29411,7 @@ window.INFINITY_DATA = {
       "category": "Other Item",
       "subtype": "Vehicle",
       "brief": "Heavy-duty overland cargo vehicle.",
-      "mechanic": "Exposed (+2§ Cover), Ground, Wheeled. Scale 2; Speed 2; Brawn 14 (+2); Structure 20; Firewall 6; Armour 4; BTS 1; Max Passengers 6; Impact 2+6§ (Knockdown). Hard Points Chassis 3, Comms 2, External 1, Internal 3, Motive 1, Weapons 2.",
+      "mechanic": "Vehicle/remote workshop reference: Truck. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus.",
       "cost": "9+2§",
       "sourceRestriction": "1",
       "tariff": "T1",
@@ -28876,7 +29422,12 @@ window.INFINITY_DATA = {
       "loadoutEligible": false,
       "loadoutConditional": false,
       "rarity": "",
-      "weight": ""
+      "weight": "",
+      "v82RandomEligible": false,
+      "v821LegacyReview": {
+        "original": "Exposed (+2§ Cover), Ground, Wheeled. Scale 2; Speed 2; Brawn 14 (+2); Structure 20; Firewall 6; Armour 4; BTS 1; Max Passengers 6; Impact 2+6§ (Knockdown). Hard Points Chassis 3, Comms 2, External 1, Internal 3, Motive 1, Weapons 2.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Credential",
@@ -28901,7 +29452,7 @@ window.INFINITY_DATA = {
       "type": "Vehicle",
       "name": "TZ Tsurugi Motorcycle",
       "brief": "A hardened all-terrain racing motorcycle developed for the Aragoto Senkenbutai.",
-      "mechanic": "Scale 0, Speed 4, Strength 12(+1), Armour 1, BTS 4, Impact 2+6§. Can boost to Speed 5 with Pilot D2 at +2 Complication Range, vault small obstacles, and reduces Hasty/Flat Out penalties for skilled riders. Restriction 4 (Japan 3, JSA 2, Yu Jing 3).",
+      "mechanic": "Vehicle/remote workshop reference: TZ Tsurugi Motorcycle. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus.",
       "rarity": "Very Rare",
       "weight": "Heavy",
       "cost": "13+2§; T2",
@@ -28910,7 +29461,12 @@ window.INFINITY_DATA = {
       "loadoutEligible": false,
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
-      "sourcePage": 83
+      "sourcePage": 83,
+      "v82RandomEligible": false,
+      "v821LegacyReview": {
+        "original": "Scale 0, Speed 4, Strength 12(+1), Armour 1, BTS 4, Impact 2+6§. Can boost to Speed 5 with Pilot D2 at +2 Complication Range, vault small obstacles, and reduces Hasty/Flat Out penalties for skilled riders. Restriction 4 (Japan 3, JSA 2, Yu Jing 3).",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Program",
@@ -29681,7 +30237,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Vrabec Pistol",
       "brief": "Concealable Haqqislamite Breaker pistol.",
-      "mechanic": "Range R/C; 1+4§; Burst 1; 1H; Breaker; Concealed 1; Subtle 1; Vicious 1.",
+      "mechanic": "BS 30 ft, 4d6, one hand; choose HP or Firewall damage against eligible target. D+1 to discover concealed.",
       "rarity": "",
       "weight": "",
       "cost": "6+1§",
@@ -29692,7 +30248,11 @@ window.INFINITY_DATA = {
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 73,
       "sourceRestriction": "2",
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821LegacyReview": {
+        "original": "Range R/C; 1+4§; Burst 1; 1H; Breaker; Concealed 1; Subtle 1; Vicious 1.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Weapon",
@@ -29762,17 +30322,22 @@ window.INFINITY_DATA = {
       "type": "Poison",
       "name": "Wolfshot",
       "brief": "Rare organic compound used on River Tribe Antipode blades and arrows.",
-      "mechanic": "Core profile: Injury; Instant 2; 1+6§ physical damage. Wound Effect causes Bleeding. Dogfaces and their mothers are immune.",
+      "mechanic": "Fictional GM hazard: Resistance D2 or 6d6 HP and Poisoned; Dogface immune. No permanent damage.",
       "rarity": "Very Rare",
       "weight": "Light",
       "cost": "Core gear",
       "category": "Contagion",
       "subtype": "Poison",
-      "loadoutEligible": true,
+      "loadoutEligible": false,
       "loadoutConditional": false,
       "source": "Infinity RPG — Ariadna Supplement (Updated)",
       "sourcePage": 386,
-      "sourceRestriction": "4"
+      "sourceRestriction": "4",
+      "v821LegacyReview": {
+        "original": "Core profile: Injury; Instant 2; 1+6§ physical damage. Wound Effect causes Bleeding. Dogfaces and their mothers are immune.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "v82RandomEligible": false
     },
     {
       "type": "Clothing",
@@ -29811,7 +30376,7 @@ window.INFINITY_DATA = {
       "category": "Other Item",
       "subtype": "Drug",
       "brief": "ALEPH-source pharmaceutical",
-      "mechanic": "ALEPH p.71: Personalised memetic virus for Cube 2.0 only. While active, +2 Complication Range to all actions; +2 bonus Momentum to Observation tests; with Discipline Focus 2+ also +2 Morale Soak. Activate/deactivate as Minor Action; deactivating needs Discipline D2 or suffer distraction for next two turns. A Complication invalidates the current compilation.",
+      "mechanic": "Cube 2.0 fictional memetic program. Minor Action toggle; active: 2 bonus Momentum on successful Observation, D+1 other tests. Discipline D2 to disengage without one round Stunned.",
       "cost": "5+2§",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 72,
@@ -29819,7 +30384,12 @@ window.INFINITY_DATA = {
       "rarity": "",
       "weight": "",
       "loadoutEligible": true,
-      "loadoutConditional": false
+      "loadoutConditional": false,
+      "v821LegacyReview": {
+        "original": "ALEPH p.71: Personalised memetic virus for Cube 2.0 only. While active, +2 Complication Range to all actions; +2 bonus Momentum to Observation tests; with Discipline Focus 2+ also +2 Morale Soak. Activate/deactivate as Minor Action; deactivating needs Discipline D2 or suffer distraction for next two turns. A Complication invalidates the current compilation.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "v82RandomEligible": false
     },
     {
       "name": "Yacht",
@@ -29827,7 +30397,7 @@ window.INFINITY_DATA = {
       "category": "Other Item",
       "subtype": "Vehicle",
       "brief": "Luxury watercraft with enclosed lower deck.",
-      "mechanic": "Exposed (+2§ Cover), Watercraft. Scale 4; Speed 5; Brawn 13 (+4); Structure 25; Firewall 14; Armour 2; BTS 4; Max Passengers 12; Impact 5+5§ (Knockdown). Hard Points Chassis 3, Comms 1, External 1, Internal 3, Motive 1, Weapons 2. Mounted Combi Rifles ×4; Lower Deck enclosed and separate zone.",
+      "mechanic": "Vehicle/remote workshop reference: Yacht. Use dedicated workshop profile when available; otherwise GM records operating tracks, movement and fitted weapons before use. Not personal equipment; no personal Rating or Armour bonus.",
       "cost": "12+3§",
       "sourceRestriction": "2",
       "tariff": "T3",
@@ -29838,7 +30408,12 @@ window.INFINITY_DATA = {
       "loadoutEligible": false,
       "loadoutConditional": false,
       "rarity": "",
-      "weight": ""
+      "weight": "",
+      "v82RandomEligible": false,
+      "v821LegacyReview": {
+        "original": "Exposed (+2§ Cover), Watercraft. Scale 4; Speed 5; Brawn 13 (+4); Structure 25; Firewall 14; Armour 2; BTS 4; Max Passengers 12; Impact 5+5§ (Knockdown). Hard Points Chassis 3, Comms 1, External 1, Internal 3, Motive 1, Weapons 2. Mounted Combi Rifles ×4; Lower Deck enclosed and separate zone.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Drug",
@@ -29927,7 +30502,7 @@ window.INFINITY_DATA = {
       "type": "Drug",
       "name": "Yangwater",
       "brief": "A stimulant powder that sharply increases physical power and confidence before causing a severe crash.",
-      "mechanic": "Gain +3 Brawn and +3 Morale Soak until sleeping or becoming unconscious. For ten hours after waking, reduce Brawn and Morale Soak by 1d6 each (minimum Brawn 6, Morale Soak 0). Restriction 2 (Yu Jing 1).",
+      "mechanic": "Fictional consumable once per long rest: +2d20 Athletics on lifting/strength tests for one scene; D+1 Brawn tests next scene. No permanent Rating or soak.",
       "rarity": "Uncommon",
       "weight": "Light",
       "cost": "4+2§; T2",
@@ -29936,7 +30511,11 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
-      "sourcePage": 81
+      "sourcePage": 81,
+      "v821LegacyReview": {
+        "original": "Gain +3 Brawn and +3 Morale Soak until sleeping or becoming unconscious. For ten hours after waking, reduce Brawn and Morale Soak by 1d6 each (minimum Brawn 6, Morale Soak 0). Restriction 2 (Yu Jing 1).",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Remote",
@@ -29971,7 +30550,7 @@ window.INFINITY_DATA = {
       "type": "Armour",
       "name": "Yě Jī Inspector Armour",
       "brief": "Light combat armour tailored to independent Imperial Agent investigators and tactical advisers.",
-      "mechanic": "Light Combat Armour variant with Climbing Plus, either X-Visor or Multispectral Visor 1, and an imposing coat of office that adds +2§ damage to Psywar techniques against Yu Jing civilians and officers of inferior rank.",
+      "mechanic": "Light Armour 5. Integrated climbing pads and one selected X-Visor or Multispectral Visor I; once per encounter +2d6 Mental Stress on successful Psywar against recognizing subordinate or civilian.",
       "rarity": "Variable",
       "weight": "Light",
       "cost": "Career/Variant",
@@ -29980,8 +30559,12 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
-      "armourAutomation": false,
-      "sourcePage": 93
+      "armourAutomation": true,
+      "sourcePage": 93,
+      "v821LegacyReview": {
+        "original": "Light Combat Armour variant with Climbing Plus, either X-Visor or Multispectral Visor 1, and an imposing coat of office that adds +2§ damage to Psywar techniques against Yu Jing civilians and officers of inferior rank.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Tool",
@@ -32089,8 +32672,10 @@ window.INFINITY_DATA = {
       "E/Mauler Deployable",
       "E/Mauler, Non-Hackable (BS)",
       "Feuerbach (BS)",
+      "Flammenspeer",
       "Flammenspeer (BS)",
       "Flash Pulse (BS)",
+      "Fulgor Rifle (BS)",
       "Garrotte (CC)",
       "Grazeblade (CC)",
       "Grenade Launcher (BS)",
@@ -32105,6 +32690,7 @@ window.INFINITY_DATA = {
       "Heavy Shotgun (BS)",
       "Hedgehog Implant (CC)",
       "Hyper-Rapid Magnetic Cannon / HMC (BS)",
+      "Jaws of Life",
       "Ki-rin Rifle (BS)",
       "Kirpan I",
       "Kirpan II",
@@ -32113,10 +32699,12 @@ window.INFINITY_DATA = {
       "Light Flamethrower (BS)",
       "Light Shotgun (BS)",
       "Linkspike (CC)",
+      "LinkSWORD",
       "Matulid Rifle",
       "Mere I",
       "Mere II",
       "Mere III",
+      "Mgomo Tube (BS)",
       "Missile Launcher (BS)",
       "Mk12 Rifle (BS)",
       "Modhand (CC)",
@@ -32131,6 +32719,7 @@ window.INFINITY_DATA = {
       "Neokatana (CC)",
       "Nokogiri Benkei (CC)",
       "Nomad Spear (CC)",
+      "Nomad Spear X (CC)",
       "Numbfish (CC)",
       "Ojotnik (BS)",
       "Panzerfaust (BS)",
@@ -32153,8 +32742,13 @@ window.INFINITY_DATA = {
       "Shock CC Weapon (CC)",
       "Shock Rifle (BS)",
       "Silenced Light MULTI Assault Pistol (BS)",
+      "Slag-cannon (BS)",
+      "Slammer (Ammo Type) (CC)",
+      "Smart Grenade Launcher",
       "Smart Grenade Launcher (BS)",
+      "Smart MULTI Pistol",
       "Smart MULTI Pistol (BS)",
+      "Smart MULTI Sniper Rifle",
       "Smart MULTI Sniper Rifle (BS)",
       "Smoke Grenade (BS)",
       "Sniper Rifle (BS)",
@@ -32163,6 +32757,7 @@ window.INFINITY_DATA = {
       "Spitfire (BS)",
       "Spitfire Rifle (BS)",
       "Stun Baton (CC)",
+      "Subdual Baton",
       "Submachine Gun (BS)",
       "Sword (CC)",
       "Sword of Office (CC)",
@@ -32199,13 +32794,15 @@ window.INFINITY_DATA = {
       "Adarsana Grenade [Environment]",
       "Adhesive Shells",
       "Adrenaline shots (in syringe)",
-      "Agora Suite",
+      "AECM",
+      "Agamemnon",
       "AiQ Upgrade",
       "Akbar Kit",
       "al-Masjid AR",
       "Albedo",
       "Aletheia Kit",
       "Alpenstock X",
+      "Amygdawire Augmentation",
       "Analysis Suite",
       "Analytical Kit",
       "Animal Habitat",
@@ -32248,7 +32845,6 @@ window.INFINITY_DATA = {
       "Attribute Augmentation X (Biografted)",
       "Attribute Augmentation X (Cyber)",
       "AutoMediKit",
-      "Azelik Poison",
       "Azelik Shells",
       "Baba",
       "Baba/Yaga",
@@ -32271,6 +32867,7 @@ window.INFINITY_DATA = {
       "Bioscanner",
       "Blade of St. George",
       "Blu Khat",
+      "Bocce Grenade",
       "Bocce Grenade (BS)",
       "Bottled Water",
       "Bounce",
@@ -32285,6 +32882,7 @@ window.INFINITY_DATA = {
       "Chongqing Quantronic Security Kit",
       "Circular Crew Vacc Suit",
       "Citplant",
+      "CLAW-2 Black Widow",
       "CLAW-2 Monkey Trap",
       "CLAW-3 Sparrowfall",
       "Climbing gear",
@@ -32338,13 +32936,12 @@ window.INFINITY_DATA = {
       "Fake ID II",
       "Fake ID III",
       "Fake ID X",
-      "Fasji Poison",
       "Fast Download Port",
-      "Fayudan Poison",
       "Ferro-gel Ammo",
       "Fireflies Grenade",
       "Firewall Programme (USB)",
       "Flares",
+      "Flashsocket",
       "Flying Drone",
       "Foldable bicycle",
       "Forensics Kit I",
@@ -32360,10 +32957,11 @@ window.INFINITY_DATA = {
       "Fusebox",
       "GADGET-3 Zhang Xun",
       "Gallabeyya",
+      "Garn Grub",
       "Gecko Pads",
       "GeePal Remote",
-      "GemmaGeist",
       "Gesar Augmentation",
+      "Glavar Powder",
       "Grappling Hook",
       "Grenade - Eclipse",
       "Grenade - Electric",
@@ -32390,7 +32988,6 @@ window.INFINITY_DATA = {
       "Health Kit",
       "Heavy Combat Armour - Azra'il Variant",
       "Hexas Nightwear",
-      "Hofrehgiyahi Poison",
       "Holo-Projector Level 1",
       "Holo-Projector Level 2",
       "Holomask",
@@ -32407,6 +33004,7 @@ window.INFINITY_DATA = {
       "i-Kohl Concealer",
       "i-Kohl Ta’riya-t",
       "IC-X Haboob",
+      "Idaho",
       "Ihya Pendant",
       "Imperial Messenger Ceremonial Kit",
       "Implanted Equipment",
@@ -32418,28 +33016,30 @@ window.INFINITY_DATA = {
       "Internal Pocket III",
       "Internal Pocket X",
       "Iron Turtle Suit",
+      "J-Tabby Socks",
       "Kanrèn Gatecrasher Armour",
-      "Karkata Remote",
       "Katyusha Ammunition",
       "Khafiin Microservo Armour",
+      "Khat/un Augmentation X",
       "Khmoc Outfit",
+      "Khonsu",
       "Ki-rin Ammo X",
       "Kirpan X",
       "Knight of Santiago Armour",
-      "Kumoropu Bicycle",
-      "Kumoropu Bicycle (Reinforced)",
+      "Krab Gauntlet, VaNk",
+      "L-gland",
       "Laboratory (Corporate Lease)",
       "Lantern",
       "Li-Turing Kit",
       "Light Combat Armour - Bashi Bazouk Armour",
       "Limb Socket",
+      "Lizard Suit",
       "Location Beacon",
       "Lockpick Set",
       "Locust Rifle",
       "Long Jehans",
       "Loudcast Box X",
-      "Lunar Dragon Head",
-      "Lunar Dragon Module X",
+      "MaiSa Armour",
       "Malasartes Grenade",
       "Mantella Poison Augmentation",
       "Mechanic Tools",
@@ -32449,39 +33049,45 @@ window.INFINITY_DATA = {
       "Meme-Virii (M-V)",
       "Memories Kit",
       "Mere X",
+      "Mess",
       "Micro-Torch",
       "Military Rations",
-      "Mílù Hovercycle X",
       "Mobility Armour",
       "Morat War Harness",
       "Morpho Scanner",
+      "Mother-Forge",
       "Mother-Forge Access Token",
       "Multispectral Visor Level 1",
       "Multispectral Visor Level 2",
       "Multispectral Visor Level 3",
+      "Multithreaded Consciousness",
       "Nannie-Pump",
       "Nano Shield",
       "Nanopulser Jewellery",
+      "Naught (1 day’s dose)",
+      "Naughties (1 month)",
       "Nav Suite (Region)",
       "Negotiator's Suite",
       "Net",
       "Neural Comlog",
       "Neural Hacking Socket",
       "Neural Shunts",
+      "Neurocinetics Augmentation",
       "Ngam Drops",
       "Night Vision Goggles",
       "Noimosyn",
       "Noor AR",
+      "Null",
       "Nullifier",
       "Odalisque Augmentation",
       "Official Vehicle",
+      "Old Steely",
       "Optical Disruption Device",
       "Orb-Light",
       "Ore Hauler",
       "Pain Filters",
       "Palad Khik Ammo",
       "Parachute",
-      "Paragon Lhost",
       "Pet X (tiny/small/large)",
       "Pheromone Dispenser",
       "Phoenixware Upgrade",
@@ -32489,7 +33095,6 @@ window.INFINITY_DATA = {
       "Pitcher",
       "Poison Vial",
       "Pollock Grenade",
-      "Pop-pod Poison",
       "Portable Rescue Supply Kit",
       "Powered Multitool",
       "Praxis Bodymod Kit",
@@ -32508,10 +33113,10 @@ window.INFINITY_DATA = {
       "Respirator II",
       "Respirator III",
       "Respirator X",
+      "Resurrection Cake",
       "Rihla Rations",
       "Rocket pack",
       "Rucksack X",
-      "Rui Shi Remote",
       "Runihura Augmentation",
       "S-Beacon",
       "Saifari AR",
@@ -32528,7 +33133,6 @@ window.INFINITY_DATA = {
       "SHIELD-3 AECM",
       "Shipboard Repair Kit",
       "Shovel",
-      "SHVYY Poison",
       "Sigma-OXS Piailug",
       "Silver Bullets",
       "Sixth Sense",
@@ -32541,11 +33145,12 @@ window.INFINITY_DATA = {
       "Sniffer X",
       "Soldering Kit",
       "Sophotect Armour",
+      "Sparrowfall",
+      "Spektr Armour",
       "Spike",
       "Steady",
       "Stealth Repeater",
       "Strides",
-      "Sù-Jiàn Immediate Action Unit",
       "Super-Jump",
       "Surgical Bay",
       "Surgical Waldo I",
@@ -32556,13 +33161,15 @@ window.INFINITY_DATA = {
       "Survival Pod",
       "Suture Kit",
       "Swiss Guard Armour",
+      "SWORD-1 Fritz",
       "SWORD-1 Horrorshow X",
       "SWORD-X Samâ",
       "Sygmaa Masking Bio-Graft",
       "SymbioMate",
       "T2 Slugs",
+      "Tactical Magnetic Harness",
       "Tactical Webbing",
-      "Tariki Poison",
+      "Tattletale Grenade",
       "Tattletale Grenade (BS)",
       "TF Coat",
       "Theraic Pod X",
@@ -32570,36 +33177,35 @@ window.INFINITY_DATA = {
       "Thermo-Tactical Visor (MSV L2)",
       "Thunka Charges",
       "TinBot (X)",
+      "Toque-Farra Spines",
       "Torch Light",
       "Tracking Collar",
       "Trail Bike",
-      "Traktor Mul",
       "Traktor Mul Control Device",
       "Trauma Analysis and Neutralisation Kit (TANK)",
       "Tunguska Data Vault Key",
-      "TZ Tsurugi Motorcycle",
       "UPGRADE Bendelladj Archive I",
       "UPGRADE Bendelladj Archive II",
       "UPGRADE Bendelladj Archive III",
       "UPGRADE Bendelladj Archive X",
+      "UPGRADE Fadeware",
       "UPGRADE Flashsocket",
       "UPGRADE Idaho",
       "UPGRADE Null",
+      "UPGRADE Solifugae",
       "USAriadnan Entrenching Tool, Custom X",
       "Vac Suit",
       "Varuna Lungs",
       "Vertexpert Journal",
       "Vigour Poison Charge X",
-      "Vigour Poison X",
       "VoodooTech Relay",
       "Vorpal Armour",
-      "Wolfshot",
       "Wushu Tracksuit",
       "X-Visor",
+      "XOFF",
       "Yaga",
       "Yan Huo Invincibles Armour",
       "Yangwater",
-      "Yáozao Remote",
       "Yě Jī Inspector Armour",
       "Zero-G Tool Harness",
       "Zond Remote Kit"
@@ -46290,7 +46896,10 @@ window.INFINITY_DATA = {
     "sourceUnavailable": 59,
     "sourceInformed": 69,
     "mechanicalStatus": "Custom conversions defined; contextual effects adjudicated by GM; automated feature verification pending",
-    "originalApproval": "V82 fixture retained; V82.1 overlay supersedes Hold rows only"
+    "originalApproval": "V82 fixture retained; V82.1 overlay supersedes Hold rows only",
+    "legacyReconciled": 122,
+    "legacyScanned": 481,
+    "restoredSelectable": 46
   }
 };
 window.DATA = window.INFINITY_DATA;
