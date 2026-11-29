@@ -1,5 +1,6 @@
 const {test,expect}=require('@playwright/test');
 const fixture=require('../fixtures/v82-approved-reconciliation.json');
+const resolutions=require('../fixtures/v821-resolved-holds.json');
 const site=process.env.PORTFOLIO_URL||'https://moizmalik0703.github.io/infinity-2d20-character-sheet/';
 test.setTimeout(120000);
 async function open(page){await page.goto(site,{waitUntil:'domcontentloaded'});await expect(page.locator('select[data-equipment-select="0"]')).toBeVisible();}
@@ -22,7 +23,11 @@ test('V82 independent approved reconciliation fixture and all X records',async({
       expect(entry,row.name).toBeTruthy();
       expect(entry.v82Review.proposed,row.name).toBe(row.proposal);
       if(row.decision==='Hold'){
-        expect(entry[ability?'effect':'mechanic'],row.name).toMatch(/^HOLD/);
+        const resolved=resolutions.rows.find(x=>x.name===row.name&&x.group===(ability?group:'equipment'));
+        expect(resolved,row.name).toBeTruthy();
+        expect(entry[ability?'effect':'mechanic'],row.name).toBe(resolved.effect);
+        expect(entry.v82Review.status,row.name).toBe('Reconciled — custom house rule');
+        if(resolved.config)expect(entry.v82Config,row.name).toEqual(resolved.config);
       }else if(!entry.v82Config){
         expect(entry[ability?'effect':'mechanic'],row.name).toBe(row.proposal);
       }
@@ -119,6 +124,36 @@ test('V82.1 verified reference-only gear is not offered for new personal loadout
     await page.evaluate(name=>{const s=collectState();s.equipment=[name];s.equipmentNotes=['Legacy reference'];applyState(s);},name);
     await expect(page.locator('[data-equipment-select="0"]')).toHaveValue(name);
     await expect(page.locator('[data-equipment-note="0"]')).toHaveValue('Legacy reference');
-    await expect(page.locator('[data-equipment-rules="0"]')).toContainText('HOLD');
+    await expect(page.locator('[data-equipment-rules="0"]')).toContainText(name==='Agora Suite'?'negotiation facility':'workshop/reference');
+  }
+});
+
+test('V82.1 skeletal rank and ordinary Brawn augmentation use highest bonus and preserve legacy XML',async({page})=>{
+  await open(page);
+  await page.evaluate(()=>{const s=collectState();s.equipment=[];s.weapons=[];applyState(s);});
+  const base=Number(await page.locator('[data-rating="Brawn"]').innerText());
+  const athletics=Number(await page.locator('[data-rating="Athletics"]').innerText());
+  await page.evaluate(()=>{const s=collectState();s.equipment=['Skeletal Reinforcement X','Attribute Augmentation X (Cyber)'];applyState(s);});
+  await page.locator('[data-v82-config="equipment:0"] select').selectOption('3');
+  await page.locator('[data-v82-config="equipment:1"] select').selectOption('Brawn');
+  expect(Number(await page.locator('[data-rating="Brawn"]').innerText())).toBe(Math.min(20,base+3));
+  expect(Number(await page.locator('[data-rating="Athletics"]').innerText())).toBe(athletics+Math.min(3,20-base));
+  const xml=await page.evaluate(()=>characterStateToXml(collectState()));
+  await page.evaluate(xml=>applyState(characterXmlToState(xml)),xml);
+  await expect(page.locator('[data-v82-config="equipment:0"] select')).toHaveValue('3');
+  await expect(page.locator('[data-focus="Brawn"]')).toHaveCount(0);
+});
+test('V82.1 all former holds have a mechanical or explicit reference disposition',async({page})=>{
+  await open(page);
+  const result=await page.evaluate(()=>({traits:DATA.traits,talents:DATA.talents,equipment:DATA.equipment}));
+  for(const row of resolutions.rows){
+    const record=result[row.group].find(x=>x.name===row.name);
+    expect(record?.[row.group==='equipment'?'mechanic':'effect'],row.name).toBe(row.effect);
+    expect(record?.v821Review?.classification,row.name).toBe(row.classification);
+  }
+  expect(resolutions.rows.length).toBe(128);
+  for(const [group,items] of Object.entries(result))for(const item of items){
+    expect(item[group==='equipment'?'mechanic':'effect'],item.name).toBeTruthy();
+    expect(item[group==='equipment'?'mechanic':'effect'],item.name).not.toMatch(/^HOLD/);
   }
 });
