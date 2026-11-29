@@ -80,3 +80,32 @@ test('legacy heritage weapon uses explicit Close Combat and preserves name',asyn
   await expect(page.locator('[data-weapon-rules="0"]')).toContainText('5d6');
   await expect(page.locator('[data-weapon-rules="0"]')).toContainText('+1d20');
 });
+
+
+test('V82.1 sparse legacy saves cannot inherit gear, notes or augmentation from another character',async({page})=>{
+  await open(page);
+  const baseline=await page.evaluate(()=>{const s=collectState();s.equipment=[];s.weapons=[];s.equipmentNotes=[];s.weaponNotes=[];delete s.v82GearConfigurations;applyState(s);return Number(document.querySelector('[data-rating="Agility"]').textContent);});
+  await page.evaluate(()=>{const s=collectState();s.equipment=['','Attribute Augmentation X (Cyber)'];s.weapons=['','Bush Knife X'];s.equipmentNotes=['','Outgoing gear'];s.weaponNotes=['','Outgoing weapon'];applyState(s);});
+  await page.locator('[data-v82-config="equipment:1"] select').selectOption('Agility');
+  await page.locator('[data-v82-config="weapon:1"] select').selectOption('2');
+  expect(Number(await page.locator('[data-rating="Agility"]').innerText())).toBe(baseline+1);
+  await page.evaluate(()=>{const s=collectState();s.equipment=['Respirator X'];s.weapons=[];s.equipmentNotes=['Incoming gear'];s.weaponNotes=[];delete s.v82GearConfigurations;applyState(s);});
+  await expect(page.locator('[data-equipment-select="1"]')).toHaveValue('');
+  await expect(page.locator('[data-weapon-select="1"]')).toHaveValue('');
+  await expect(page.locator('[data-equipment-note="1"]')).toHaveValue('');
+  await expect(page.locator('[data-weapon-note="1"]')).toHaveValue('');
+  await expect(page.locator('[data-v82-config="equipment:0"] select')).toHaveValue('');
+  expect(Number(await page.locator('[data-rating="Agility"]').innerText())).toBe(baseline);
+  expect(await page.evaluate(()=>collectState().v82GearConfigurations)).toEqual({});
+});
+test('V82.1 rejects stale or invalid configuration and does not stack duplicate attribute upgrades',async({page})=>{
+  await open(page);
+  const baseline=await page.evaluate(()=>Number(document.querySelector('[data-rating="Agility"]').textContent));
+  await page.evaluate(()=>{const s=collectState();s.equipment=['Attribute Augmentation X (Cyber)','Attribute Augmentation X (Biografted)','Respirator X'];s.v82GearConfigurations={'equipment:0':{name:'Attribute Augmentation X (Cyber)',value:'Agility'},'equipment:1':{name:'Attribute Augmentation X (Biografted)',value:'Agility'},'equipment:2':{name:'Respirator X',value:'999'}};applyState(s);});
+  expect(Number(await page.locator('[data-rating="Agility"]').innerText())).toBe(baseline+1);
+  await expect(page.locator('[data-v82-config="equipment:2"] select')).toHaveValue('');
+  await page.locator('[data-v82-config="equipment:0"] select').selectOption('Agility|disabled');
+  expect(Number(await page.locator('[data-rating="Agility"]').innerText())).toBe(baseline+1);
+  await page.locator('[data-v82-config="equipment:1"] select').selectOption('');
+  expect(Number(await page.locator('[data-rating="Agility"]').innerText())).toBe(baseline);
+});
