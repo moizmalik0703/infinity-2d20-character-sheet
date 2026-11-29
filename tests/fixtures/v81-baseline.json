@@ -1,6 +1,6 @@
 {
-  "qaVersion": "V81.1",
-  "build": "v81-approved-house-rules",
+  "qaVersion": "V82",
+  "build": "v82-mechanical-reconciliation",
   "counts": {
     "traits": 318,
     "talents": 203,
