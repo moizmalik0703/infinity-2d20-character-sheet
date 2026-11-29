@@ -1607,7 +1607,7 @@ function v82ConfiguredMechanic(item, value) {
   if (!item?.name) return "";
   const cfg=item.v82Config;
   if (!cfg) return item.mechanic || item.brief || "";
-  if (cfg.kind==="custom") return value.trim() ? item.mechanic+" Configuration (GM approved): "+value.trim() : "Unconfigured — "+cfg.prompt+" No configured bonus applies yet.";
+  if (cfg.kind==="custom") return value.trim() ? item.mechanic+" Configuration (recorded; GM verification required): "+value.trim() : "Unconfigured — "+cfg.prompt+" No configured bonus applies yet.";
   if(cfg.kind==="attribute"&&value.endsWith("|disabled")&&item.name.includes("(Cyber)"))return "Installed "+value.split("|")[0]+" augmentation is disabled; no bonus until restored.";
   const option=cfg.options.find(o=>o.value===value);
   return option ? option.mechanic : "Unconfigured — choose a rank or configuration before applying any bonus.";
@@ -1754,7 +1754,7 @@ function collectState() {
   state.weaponNotes = [...document.querySelectorAll("input[data-weapon-note]")].map(el => el.value);
   state.equipmentNotes = [...document.querySelectorAll("input[data-equipment-note]")].map(el => el.value);
   state.v82GearConfigurations = {};
-  for(const kind of ["weapon","equipment"]) document.querySelectorAll(`select[data-${kind}-select]`).forEach((el,index)=>{const c=v82GearConfiguration(kind,index);if(c.name&&c.value)state.v82GearConfigurations[kind+":"+index]=c;});
+  for(const kind of ["weapon","equipment"]) document.querySelectorAll(`select[data-${kind}-select]`).forEach((el,index)=>{const c=v82GearConfiguration(kind,index);if(c.name===el.value&&c.name&&c.value)state.v82GearConfigurations[kind+":"+index]=c;});
   state.conditionNotes = [...document.querySelectorAll("input[data-condition-note]")].map(el => el.value);
   // Career is the sole persisted field. Older saved records are migrated in applyState().
   state.careerEligibility = activeRestrictions().filter(value => value !== "No Restrictions");
@@ -1836,6 +1836,15 @@ function applyState(rawState) {
       el.dispatchEvent(new Event("change"));
     }
   });
+  // V82.1: sparse legacy inventory is a complete snapshot, not a patch.
+  // Clear omitted slots and notes so gear cannot leak between saved characters.
+  for (const kind of ["weapon", "equipment"]) {
+    document.querySelectorAll("select[data-"+kind+"-select]").forEach(el => {
+      el.value = "";
+      el.dispatchEvent(new Event("change"));
+    });
+    document.querySelectorAll("input[data-"+kind+"-note]").forEach(el => { el.value = ""; });
+  }
   const migratedWeaponEquipment = [];
   const legacyWeaponToEquipment = {
     "Fireflies Grenade (BS)": "Fireflies Grenade",
@@ -1863,7 +1872,7 @@ function applyState(rawState) {
     "Medikit": "MediKit",
     "smoke bomb (BS)": "Smoke Bomb (BS)"
   };
-  const equipmentValues = (state.equipment || []).map(v => legacyEquipmentAliases[v] || v);
+  const equipmentValues = Array.from({length:10}, (_, index) => {const v=(state.equipment || [])[index] || "";return legacyEquipmentAliases[v] || v;});
   migratedWeaponEquipment.forEach(migration => {
     if (equipmentValues.includes(migration.value)) return;
     let emptyIndex = equipmentValues.findIndex(value => !value);
