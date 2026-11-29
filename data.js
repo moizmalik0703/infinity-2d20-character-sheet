@@ -169,7 +169,7 @@ window.INFINITY_DATA = {
       "primary": "Not applicable",
       "secondary": "Not applicable",
       "brief": "Playable member of Dawn's native species whose sapience is distributed across a trinary.",
-      "effect": "HOLD — GM/source verification required. Existing character history and explicit acquisition grants are retained; do not apply an unverified ongoing bonus. Host heritage only. Preserve existing host main-skill modifiers and no-Firewall restrictions; +2d20 Observation when tracking by scent (5d20 cap). Reconcile HP/soak and named qualities against existing host UI before changing; never grant duplicate Trait modifiers.",
+      "effect": "Host / Heritage only. Use existing Antipode modifiers and no-Firewall restrictions. +2d20 Observation by scent; no duplicate host bonuses or extra Armour.",
       "rarity": "Heritage",
       "cost": "Granted by Lifepath",
       "restriction": "Ariadna Antipode career",
@@ -181,11 +181,18 @@ window.INFINITY_DATA = {
       "rulesClassification": "Custom House Rule",
       "rulesReview": "Existing expanded catalogue — not individually workbook-approved",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "AGI +2, AWA +1, BRW +2, COO −1, INT −2, PER −2; scent +2d20; +2 Vigour soak; Monstrous; Super-Jump; Primal Technology; Pack Mentality; Trinary Mind; no Firewall/geist/cybernetic augments.",
         "proposed": "Host heritage only. Preserve existing host main-skill modifiers and no-Firewall restrictions; +2d20 Observation when tracking by scent (5d20 cap). Reconcile HP/soak and named qualities against existing host UI before changing; never grant duplicate Trait modifiers.",
-        "locator": "Repository expanded catalogue; current effect summarized; source not reverified"
+        "locator": "Repository expanded catalogue; current effect summarized; source not reverified",
+        "resolution": "Host / Heritage only. Use existing Antipode modifiers and no-Firewall restrictions. +2d20 Observation by scent; no duplicate host bonuses or extra Armour.",
+        "sourceVerification": "Original not verified; custom conversion"
+      },
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
       }
     },
     {
@@ -591,7 +598,7 @@ window.INFINITY_DATA = {
       "primary": "Not applicable",
       "secondary": "Not applicable",
       "brief": "An early Ariadnan weapon became your personal standard.",
-      "effect": "HOLD — GM/source verification required. Existing character history and explicit acquisition grants are retained; do not apply an unverified ongoing bonus. Record one approved signature weapon as creation equipment, not additional free slot. Proposed D+1 on first attack with unfamiliar weapon per encounter; verify source and player acceptance before conversion.",
+      "effect": "Record one signature Americolt Eagle, Ojotnik or Teseum Hatchet in a normal weapon slot at creation. D+1 on first attack with an unfamiliar weapon per encounter. No extra slot or repeat grant.",
       "rarity": "Lifepath Event",
       "cost": "Granted by Lifepath",
       "restriction": "Ariadna sourcebook career",
@@ -602,11 +609,18 @@ window.INFINITY_DATA = {
       "rulesClassification": "Custom House Rule",
       "rulesReview": "Existing expanded catalogue — not individually workbook-approved",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Acquire Americolt Eagle, Ojotnik or Teseum Hatchet; other-weapon tests have +1 complication range.",
         "proposed": "Record one approved signature weapon as creation equipment, not additional free slot. Proposed D+1 on first attack with unfamiliar weapon per encounter; verify source and player acceptance before conversion.",
-        "locator": "Repository expanded catalogue; current effect summarized; source not reverified"
+        "locator": "Repository expanded catalogue; current effect summarized; source not reverified",
+        "resolution": "Record one signature Americolt Eagle, Ojotnik or Teseum Hatchet in a normal weapon slot at creation. D+1 on first attack with an unfamiliar weapon per encounter. No extra slot or repeat grant.",
+        "sourceVerification": "Original not verified; custom conversion"
+      },
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
       }
     },
     {
@@ -1257,7 +1271,7 @@ window.INFINITY_DATA = {
       "primary": "Discipline",
       "secondary": "Not applicable",
       "brief": "Suggested character trait from the Haqqislam Adolescent Event Table (roll 7).",
-      "effect": "HOLD — GM/source verification required. Existing character history and explicit acquisition grants are retained; do not apply an unverified ongoing bonus. Gain +1 Discipline Rating once; maximum HP reduced by 1 while Trait retained. Do not also subtract HP on every load. Requires confirmation because default HP is 20.",
+      "effect": "+1 Discipline Rating through the existing lifepath grant. Maximum HP −1 while retained (manual cap; never subtract repeatedly from current HP).",
       "rarity": "Lifepath Event",
       "cost": "Granted by Lifepath",
       "restriction": "Haqqislam sourcebook career",
@@ -1268,11 +1282,18 @@ window.INFINITY_DATA = {
       "rulesClassification": "Custom House Rule",
       "rulesReview": "Existing expanded catalogue — not individually workbook-approved",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Grant + drawback",
         "original": "Source event option: Reduce Vigour by 1 and gain +1 Discipline.",
         "proposed": "Gain +1 Discipline Rating once; maximum HP reduced by 1 while Trait retained. Do not also subtract HP on every load. Requires confirmation because default HP is 20.",
-        "locator": "Haqqislam p78 (catalogue locator)"
+        "locator": "Haqqislam p78 (catalogue locator)",
+        "resolution": "+1 Discipline Rating through the existing lifepath grant. Maximum HP −1 while retained (manual cap; never subtract repeatedly from current HP).",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
+      },
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
       }
     },
     {
@@ -1570,7 +1591,7 @@ window.INFINITY_DATA = {
       "primary": "Not applicable",
       "secondary": "Not applicable",
       "brief": "A serious accident left a lasting disability and hardened resolve.",
-      "effect": "HOLD — GM/source verification required. Existing character history and explicit acquisition grants are retained; do not apply an unverified ongoing bonus. Preserve existing disability as player/GM-defined accessibility context; only apply D+1 to affected movement when relevant, D−1 Discipline min D1. Agree accommodations and exact impairment with player; no generic penalty based on real disability.",
+      "effect": "Agree the fictional impairment and accommodations with player and GM. D+1 on movement directly affected by the impairment; D−1 Discipline, minimum D1.",
       "rarity": "Lifepath Event",
       "cost": "Granted by Lifepath",
       "restriction": "Ariadna sourcebook career",
@@ -1581,11 +1602,18 @@ window.INFINITY_DATA = {
       "rulesClassification": "Custom House Rule",
       "rulesReview": "Existing expanded catalogue — not individually workbook-approved",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Movement-related tests +1 Difficulty; Discipline tests −1 Difficulty, minimum D1.",
         "proposed": "Preserve existing disability as player/GM-defined accessibility context; only apply D+1 to affected movement when relevant, D−1 Discipline min D1. Agree accommodations and exact impairment with player; no generic penalty based on real disability.",
-        "locator": "Repository expanded catalogue; current effect summarized; source not reverified"
+        "locator": "Repository expanded catalogue; current effect summarized; source not reverified",
+        "resolution": "Agree the fictional impairment and accommodations with player and GM. D+1 on movement directly affected by the impairment; D−1 Discipline, minimum D1.",
+        "sourceVerification": "Original not verified; custom conversion"
+      },
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
       }
     },
     {
@@ -1639,7 +1667,7 @@ window.INFINITY_DATA = {
       "primary": "Not applicable",
       "secondary": "Not applicable",
       "brief": "Dog-Blooded Ariadnan who transforms into a Dog-Warrior under injury.",
-      "effect": "HOLD — GM/source verification required. Existing character history and explicit acquisition grants are retained; do not apply an unverified ongoing bonus. Host heritage only. Retain current transformation mechanics until host/armour and recovery reconciliation. +2d20 Observation by scent; do not duplicate modifiers with a purchased Trait. Confirm no automatic repeat healing exploit.",
+      "effect": "Host / Heritage only. Use existing transformation controls and recovery rules; +2d20 Observation by scent. No additional Trait Rating, Armour or healing.",
       "rarity": "Heritage",
       "cost": "Granted by Lifepath",
       "restriction": "Ariadna Dog-Blooded career",
@@ -1651,11 +1679,18 @@ window.INFINITY_DATA = {
       "rulesClassification": "Custom House Rule",
       "rulesReview": "Existing expanded catalogue — not individually workbook-approved",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Scent +2d20. On Wound: Discipline D1 or transform (may voluntarily fail): +2 Brawn, +2 Agility, +1 Vigour soak, recover all Vigour, Monstrous/Snarling Beast/Super-Jump; armour can be damaged; Fatigued when form ends.",
         "proposed": "Host heritage only. Retain current transformation mechanics until host/armour and recovery reconciliation. +2d20 Observation by scent; do not duplicate modifiers with a purchased Trait. Confirm no automatic repeat healing exploit.",
-        "locator": "Repository expanded catalogue; current effect summarized; source not reverified"
+        "locator": "Repository expanded catalogue; current effect summarized; source not reverified",
+        "resolution": "Host / Heritage only. Use existing transformation controls and recovery rules; +2d20 Observation by scent. No additional Trait Rating, Armour or healing.",
+        "sourceVerification": "Original not verified; custom conversion"
+      },
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
       }
     },
     {
@@ -2287,7 +2322,7 @@ window.INFINITY_DATA = {
       "primary": "Not applicable",
       "secondary": "Not applicable",
       "brief": "Suggested character trait from the Haqqislam Adolescent Event Table (roll 17).",
-      "effect": "HOLD — GM/source verification required. Existing character history and explicit acquisition grants are retained; do not apply an unverified ongoing bonus. Increase Difficulty by 1 on Persuade or Lifestyle tests where interacting with Haqqislam faction members triggers the established anxiety. No additional complication range.",
+      "effect": "D+1 Persuade or Lifestyle when interaction with Haqqislam faction members triggers established anxiety.",
       "rarity": "Lifepath Event",
       "cost": "Granted by Lifepath",
       "restriction": "Haqqislam sourcebook career",
@@ -2298,11 +2333,18 @@ window.INFINITY_DATA = {
       "rulesClassification": "Custom House Rule",
       "rulesReview": "Existing expanded catalogue — not individually workbook-approved",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Drawback",
         "original": "Source event option: Increase Complication Range by 2 on social skill tests with Haqqislam faction members.",
         "proposed": "Increase Difficulty by 1 on Persuade or Lifestyle tests where interacting with Haqqislam faction members triggers the established anxiety. No additional complication range.",
-        "locator": "Haqqislam p78 (catalogue locator); custom conversion"
+        "locator": "Haqqislam p78 (catalogue locator); custom conversion",
+        "resolution": "D+1 Persuade or Lifestyle when interaction with Haqqislam faction members triggers established anxiety.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
+      },
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
       }
     },
     {
@@ -3049,7 +3091,7 @@ window.INFINITY_DATA = {
       "primary": "Choose below",
       "secondary": "Not applicable",
       "brief": "An early brush with crime taught you how offenders think.",
-      "effect": "HOLD — GM/source verification required. Existing character history and explicit acquisition grants are retained; do not apply an unverified ongoing bonus. Choose jail history (no skill increase) or GM-recorded debt plus +1 Thievery once. Retain existing skill-choice UI and XML behaviour.",
+      "effect": "Choose jail history (leave skill choice blank) or GM-recorded debt and select Thievery for +1 Rating once. No repeated grant.",
       "rarity": "Lifepath Event",
       "cost": "Granted by Lifepath",
       "restriction": "Ariadna sourcebook career",
@@ -3063,11 +3105,18 @@ window.INFINITY_DATA = {
       "rulesClassification": "Custom House Rule",
       "rulesReview": "Existing expanded catalogue — not individually workbook-approved",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Selectable grant",
         "original": "Source event offers jail time, or an Asset debt plus 1 rank of Thievery.",
         "proposed": "Choose jail history (no skill increase) or GM-recorded debt plus +1 Thievery once. Retain existing skill-choice UI and XML behaviour.",
-        "locator": "Ariadna p67 (source absent)"
+        "locator": "Ariadna p67 (source absent)",
+        "resolution": "Choose jail history (leave skill choice blank) or GM-recorded debt and select Thievery for +1 Rating once. No repeated grant.",
+        "sourceVerification": "Original not verified; custom conversion"
+      },
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
       }
     },
     {
@@ -3988,7 +4037,7 @@ window.INFINITY_DATA = {
       "primary": "Not applicable",
       "secondary": "Not applicable",
       "brief": "You foiled galactic sabotage and became associated with Ariadna's defence.",
-      "effect": "HOLD — GM/source verification required. Existing character history and explicit acquisition grants are retained; do not apply an unverified ongoing bonus. Record recognized patriotic contacts; once per session D−1 Lifestyle when requesting routine non-monetary assistance from a sympathetic faction contact. No Earnings tracking.",
+      "effect": "Once per session D−1 Lifestyle for routine non-monetary assistance from a sympathetic faction contact.",
       "rarity": "Lifepath Event",
       "cost": "Granted by Lifepath",
       "restriction": "Ariadna sourcebook career",
@@ -3999,11 +4048,18 @@ window.INFINITY_DATA = {
       "rulesClassification": "Custom House Rule",
       "rulesReview": "Existing expanded catalogue — not individually workbook-approved",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Narrative-only / proposed benefit",
         "original": "Source event also grants +1 Earnings.",
         "proposed": "Record recognized patriotic contacts; once per session D−1 Lifestyle when requesting routine non-monetary assistance from a sympathetic faction contact. No Earnings tracking.",
-        "locator": "Ariadna p68 (source absent); custom addition requires approval"
+        "locator": "Ariadna p68 (source absent); custom addition requires approval",
+        "resolution": "Once per session D−1 Lifestyle for routine non-monetary assistance from a sympathetic faction contact.",
+        "sourceVerification": "Original not verified; custom conversion"
+      },
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
       }
     },
     {
@@ -4624,7 +4680,7 @@ window.INFINITY_DATA = {
       "primary": "Not applicable",
       "secondary": "Not applicable",
       "brief": "A Hiraeth music career brought fame and its complications.",
-      "effect": "HOLD — GM/source verification required. Existing character history and explicit acquisition grants are retained; do not apply an unverified ongoing bonus. Preserve D−1 Lifestyle in recognized performer/social contexts; any fictional addiction/doses require GM/player opt-in and approved conditions. No real-world drug advice.",
+      "effect": "D−1 Lifestyle in recognized performance or celebrity contexts. Any fictional dependency is agreed with player and GM; no automatic supplies.",
       "rarity": "Lifepath Event",
       "cost": "Granted by Lifepath",
       "restriction": "Ariadna sourcebook career",
@@ -4635,11 +4691,18 @@ window.INFINITY_DATA = {
       "rulesClassification": "Custom House Rule",
       "rulesReview": "Existing expanded catalogue — not individually workbook-approved",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Begin at a chosen drug's addiction threshold with starting doses; Lifestyle tests −1 Difficulty, minimum D0.",
         "proposed": "Preserve D−1 Lifestyle in recognized performer/social contexts; any fictional addiction/doses require GM/player opt-in and approved conditions. No real-world drug advice.",
-        "locator": "Repository expanded catalogue; current effect summarized; source not reverified"
+        "locator": "Repository expanded catalogue; current effect summarized; source not reverified",
+        "resolution": "D−1 Lifestyle in recognized performance or celebrity contexts. Any fictional dependency is agreed with player and GM; no automatic supplies.",
+        "sourceVerification": "Original not verified; custom conversion"
+      },
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
       }
     },
     {
@@ -4690,7 +4753,7 @@ window.INFINITY_DATA = {
       "primary": "Not applicable",
       "secondary": "Not applicable",
       "brief": "Suggested character trait from the Haqqislam Adolescent Event Table (roll 2).",
-      "effect": "HOLD — GM/source verification required. Existing character history and explicit acquisition grants are retained; do not apply an unverified ongoing bonus. Increase maximum Mental Stress/Resolve by 1 once; record 21 if baseline is 20. No automatic full heal or duplicate increase on XML reload.",
+      "effect": "Maximum Mental Stress +1 while retained; manually record adjusted cap. May stack once with Vengeful. No current-track refill.",
       "rarity": "Lifepath Event",
       "cost": "Granted by Lifepath",
       "restriction": "Haqqislam sourcebook career",
@@ -4701,11 +4764,18 @@ window.INFINITY_DATA = {
       "rulesClassification": "Custom House Rule",
       "rulesReview": "Existing expanded catalogue — not individually workbook-approved",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Permanent track grant",
         "original": "Source event option: Increase Resolve by 1.",
         "proposed": "Increase maximum Mental Stress/Resolve by 1 once; record 21 if baseline is 20. No automatic full heal or duplicate increase on XML reload.",
-        "locator": "Haqqislam p78 (catalogue locator); track automation needs approval"
+        "locator": "Haqqislam p78 (catalogue locator); track automation needs approval",
+        "resolution": "Maximum Mental Stress +1 while retained; manually record adjusted cap. May stack once with Vengeful. No current-track refill.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
+      },
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
       }
     },
     {
@@ -5977,7 +6047,7 @@ window.INFINITY_DATA = {
       "primary": "Not applicable",
       "secondary": "Not applicable",
       "brief": "You endured disaster through sheer determination.",
-      "effect": "HOLD — GM/source verification required. Existing character history and explicit acquisition grants are retained; do not apply an unverified ongoing bonus. Gain 1 Infinity Point once when this lifepath event is first acquired; not per rest, load or session. Record manually to avoid repeated currency grant.",
+      "effect": "Record +1 Infinity Point manually on first acquisition only; never on load, rest or session start.",
       "rarity": "Lifepath Event",
       "cost": "Granted by Lifepath",
       "restriction": "Ariadna sourcebook career",
@@ -5988,11 +6058,18 @@ window.INFINITY_DATA = {
       "rulesClassification": "Custom House Rule",
       "rulesReview": "Existing expanded catalogue — not individually workbook-approved",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "One-time creation grant",
         "original": "Source event grants 1 Life Point during Lifepath creation.",
         "proposed": "Gain 1 Infinity Point once when this lifepath event is first acquired; not per rest, load or session. Record manually to avoid repeated currency grant.",
-        "locator": "Ariadna p68 (source absent); custom currency conversion"
+        "locator": "Ariadna p68 (source absent); custom currency conversion",
+        "resolution": "Record +1 Infinity Point manually on first acquisition only; never on load, rest or session start.",
+        "sourceVerification": "Original not verified; custom conversion"
+      },
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
       }
     },
     {
@@ -6196,7 +6273,7 @@ window.INFINITY_DATA = {
       "primary": "Not applicable",
       "secondary": "Not applicable",
       "brief": "Suggested character trait from the Haqqislam Adolescent Event Table (roll 14).",
-      "effect": "HOLD — GM/source verification required. Existing character history and explicit acquisition grants are retained; do not apply an unverified ongoing bonus. Increase maximum Mental Stress/Resolve by 1 once; no automatic healing. Review track limit and stacking with Sālik! before implementation.",
+      "effect": "Maximum Mental Stress +1 while retained; manually record adjusted cap. May stack once with Sālik!. No current-track refill.",
       "rarity": "Lifepath Event",
       "cost": "Granted by Lifepath",
       "restriction": "Haqqislam sourcebook career",
@@ -6207,11 +6284,18 @@ window.INFINITY_DATA = {
       "rulesClassification": "Custom House Rule",
       "rulesReview": "Existing expanded catalogue — not individually workbook-approved",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Permanent track grant",
         "original": "Source event option: Increase Resolve by 1.",
         "proposed": "Increase maximum Mental Stress/Resolve by 1 once; no automatic healing. Review track limit and stacking with Sālik! before implementation.",
-        "locator": "Haqqislam p78 (catalogue locator)"
+        "locator": "Haqqislam p78 (catalogue locator)",
+        "resolution": "Maximum Mental Stress +1 while retained; manually record adjusted cap. May stack once with Sālik!. No current-track refill.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
+      },
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
       }
     },
     {
@@ -6349,7 +6433,7 @@ window.INFINITY_DATA = {
       "primary": "Not applicable",
       "secondary": "Not applicable",
       "brief": "Suggested character trait from the Haqqislam Adolescent Event Table (roll 9).",
-      "effect": "HOLD — GM/source verification required. Existing character history and explicit acquisition grants are retained; do not apply an unverified ongoing bonus. Maximum HP −1; suffer +1d6 damage from a fictional contagion that already deals HP damage. Remove drawback only via GM-approved medical downtime; no Assets currency.",
+      "effect": "Maximum HP −1 while retained (manual cap); a fictional contagion already causing HP damage deals +1d6. Remove drawback only after GM-approved medical downtime.",
       "rarity": "Lifepath Event",
       "cost": "Granted by Lifepath",
       "restriction": "Haqqislam sourcebook career",
@@ -6360,11 +6444,18 @@ window.INFINITY_DATA = {
       "rulesClassification": "Custom House Rule",
       "rulesReview": "Existing expanded catalogue — not individually workbook-approved",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Drawback",
         "original": "Source event option: Reduce Vigour by 1 and add +1 Momentum to all Contagion damage. Reversing this costs 5+5§ Assets.",
         "proposed": "Maximum HP −1; suffer +1d6 damage from a fictional contagion that already deals HP damage. Remove drawback only via GM-approved medical downtime; no Assets currency.",
-        "locator": "Haqqislam p78 (catalogue locator); balancing proposal"
+        "locator": "Haqqislam p78 (catalogue locator); balancing proposal",
+        "resolution": "Maximum HP −1 while retained (manual cap); a fictional contagion already causing HP damage deals +1d6. Remove drawback only after GM-approved medical downtime.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
+      },
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
       }
     },
     {
@@ -6490,7 +6581,7 @@ window.INFINITY_DATA = {
       "primary": "Not applicable",
       "secondary": "Not applicable",
       "brief": "Your role in a Dog Nation protest gave you a reputation.",
-      "effect": "HOLD — GM/source verification required. Existing character history and explicit acquisition grants are retained; do not apply an unverified ongoing bonus. Gain 1 bonus Momentum on successful Command test to rally allies against a hostile threat, once per encounter. No automatic skill Rating bonus.",
+      "effect": "Once per encounter gain 1 bonus Momentum on successful Command to rally allies against a hostile threat.",
       "rarity": "Lifepath Event",
       "cost": "Granted by Lifepath",
       "restriction": "Ariadna sourcebook career",
@@ -6501,11 +6592,18 @@ window.INFINITY_DATA = {
       "rulesClassification": "Custom House Rule",
       "rulesReview": "Existing expanded catalogue — not individually workbook-approved",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Situational bonus",
         "original": "Source event grants 1 additional Momentum on Leadership tests.",
         "proposed": "Gain 1 bonus Momentum on successful Command test to rally allies against a hostile threat, once per encounter. No automatic skill Rating bonus.",
-        "locator": "Ariadna p68 (source absent); Leadership -> Command"
+        "locator": "Ariadna p68 (source absent); Leadership -> Command",
+        "resolution": "Once per encounter gain 1 bonus Momentum on successful Command to rally allies against a hostile threat.",
+        "sourceVerification": "Original not verified; custom conversion"
+      },
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
       }
     },
     {
@@ -6514,7 +6612,7 @@ window.INFINITY_DATA = {
       "primary": "Not applicable",
       "secondary": "Not applicable",
       "brief": "Stable Dog-Blooded phenotype: powerful, keen-scented and permanently adapted.",
-      "effect": "HOLD — GM/source verification required. Existing character history and explicit acquisition grants are retained; do not apply an unverified ongoing bonus. Host heritage only. Retain existing host modifiers and scent +2d20 Observation; verify max HP and named qualities against host implementation before changing. No duplicate Trait modifiers.",
+      "effect": "Host / Heritage only. Use existing Wulver modifiers and HP adjustment; +2d20 Observation by scent. No duplicate Trait bonuses.",
       "rarity": "Heritage",
       "cost": "Granted by Lifepath",
       "restriction": "Ariadna Dog-Blooded career",
@@ -6526,11 +6624,18 @@ window.INFINITY_DATA = {
       "rulesClassification": "Custom House Rule",
       "rulesReview": "Existing expanded catalogue — not individually workbook-approved",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "AGI +1, AWA +1, BRW +1, COO −1, PER −1, WIL −1; scent +2d20; +2 Vigour; Monstrous; Furious; Super-Jump; worn gear needs tailoring.",
         "proposed": "Host heritage only. Retain existing host modifiers and scent +2d20 Observation; verify max HP and named qualities against host implementation before changing. No duplicate Trait modifiers.",
-        "locator": "Repository expanded catalogue; current effect summarized; source not reverified"
+        "locator": "Repository expanded catalogue; current effect summarized; source not reverified",
+        "resolution": "Host / Heritage only. Use existing Wulver modifiers and HP adjustment; +2d20 Observation by scent. No duplicate Trait bonuses.",
+        "sourceVerification": "Original not verified; custom conversion"
+      },
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
       }
     },
     {
@@ -12125,23 +12230,30 @@ window.INFINITY_DATA = {
       "category": "Lhost",
       "subtype": "Lhost",
       "brief": "Source physical Lhost template; 4 Life Points",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Host selection only; use verified Chapter 6 body template and existing host-heritage UI. No separate inventory bonus.",
+      "mechanic": "Host body reference, not portable. Aditya i-Lhost is selected during GM-supervised resurrection or transfer; record body identity and use existing Host / Heritage rules. No separate inventory Rating, Armour or recovery grant.",
       "cost": "16+8§",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 72,
       "sourceRestriction": "5 (ALEPH 3)",
       "rarity": "",
       "weight": "",
-      "loadoutEligible": true,
+      "loadoutEligible": false,
       "loadoutConditional": true,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "ALEPH source: TARIFF T3; Maintenance 4; body statistics must use Chapter 6 template.",
         "proposed": "Host selection only; use verified Chapter 6 body template and existing host-heritage UI. No separate inventory bonus.",
-        "locator": "ALEPH • catalogue locator p72 (not individually reverified unless noted)"
+        "locator": "ALEPH • catalogue locator p72 (not individually reverified unless noted)",
+        "resolution": "Host body reference, not portable. Aditya i-Lhost is selected during GM-supervised resurrection or transfer; record body identity and use existing Host / Heritage rules. No separate inventory Rating, Armour or recovery grant.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Drug",
@@ -12168,7 +12280,7 @@ window.INFINITY_DATA = {
       "category": "Hacking Device",
       "subtype": "SHIELD-3",
       "brief": "Electronic countermeasure shield",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed once per encounter increase Difficulty of next sensor-assisted attack on protected linked remote by 1; exact source target/duration must be confirmed.",
+      "mechanic": "Standard Action: activate on one connected ally/remote within 60 ft. Until your next turn, hostile guided or sensor-assisted attacks against that target are D+2 (maximum D5); no effect on ordinary attacks or stacking with ECM.",
       "cost": "4+4§",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 73,
@@ -12178,13 +12290,20 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "loadoutConditional": false,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "ALEPH source: SHIELD-3; Supportware Long; ECM 4; T4.",
         "proposed": "Proposed once per encounter increase Difficulty of next sensor-assisted attack on protected linked remote by 1; exact source target/duration must be confirmed.",
-        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)"
+        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)",
+        "resolution": "Standard Action: activate on one connected ally/remote within 60 ft. Until your next turn, hostile guided or sensor-assisted attacks against that target are D+2 (maximum D5); no effect on ordinary attacks or stacking with ECM.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "rarity": "",
@@ -12259,7 +12378,7 @@ window.INFINITY_DATA = {
       "category": "Hacking Device",
       "subtype": "GADGET-3",
       "brief": "Gadget hacking program",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Program profile incomplete. Require verified target, Standard/Minor action and actual effect before enabling.",
+      "mechanic": "Standard Action Hacking D1 on controlled remote within device range. Success: +2d20 to its next Agility-, Brawn- or Coordination-based test this round; afterward lose 1 Structure. Once per remote per round; Tech D2 during downtime repairs normally.",
       "cost": "2+2§",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 73,
@@ -12269,19 +12388,26 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "loadoutConditional": false,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "ALEPH source: GADGET-3; T1.",
         "proposed": "Program profile incomplete. Require verified target, Standard/Minor action and actual effect before enabling.",
-        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)"
+        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)",
+        "resolution": "Standard Action Hacking D1 on controlled remote within device range. Success: +2d20 to its next Agility-, Brawn- or Coordination-based test this round; afterward lose 1 Structure. Once per remote per round; Tech D2 during downtime repairs normally.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Suite",
       "name": "Agora Suite",
       "brief": "Social and analytical communications suite",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed GM service to assist Analysis of public data once per encounter (+1d20); exact source function needs verification.",
+      "mechanic": "Staffed confidential negotiation facility, not portable. +2d20 Hacking to encrypt meeting data; once per round reduce incoming Firewall damage from intercept attempts by 2. No effect outside suite.",
       "rarity": "",
       "weight": "",
       "cost": "7+4§",
@@ -12294,13 +12420,20 @@ window.INFINITY_DATA = {
       "sourcePage": 73,
       "sourceRestriction": "3 (ALEPH 1)",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "ALEPH source: Comms; T4; maintenance 2.",
         "proposed": "Proposed GM service to assist Analysis of public data once per encounter (+1d20); exact source function needs verification.",
-        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)"
+        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)",
+        "resolution": "Staffed confidential negotiation facility, not portable. +2d20 Hacking to encrypt meeting data; once per round reduce incoming Firewall damage from intercept attempts by 2. No effect outside suite.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Geist Upgrade",
@@ -12441,7 +12574,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Alpenstock X",
       "brief": "Svalarheiman heritage climbing pole and fighting ice axe.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: CC, 5 ft, 4d6 damage, two hands. Counts as climbing kit: D−1 on climbing Acrobatics. Once per encounter +Xd20 Persuade with a Svalarheiman who recognizes the honour, if visibly displayed. No rank increase to damage.",
+      "mechanic": "Choose Rank I–III on acquisition; use configured climbing/heritage weapon profile.",
       "cost": "2+X§",
       "tariff": "T(X)",
       "category": "Weapon",
@@ -12450,21 +12583,48 @@ window.INFINITY_DATA = {
       "sourcePage": 68,
       "sourceRestriction": "2+X (Svalarheima 1+X)",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Rank I–III / heritage",
         "original": "Melee; 1+4§; Unbalanced; Heritage Weapon X (Svalarheimans), Improvised 1, Non-Hackable, Stun, Vicious 1. Also counts as a climbing kit.",
         "proposed": "CC, 5 ft, 4d6 damage, two hands. Counts as climbing kit: D−1 on climbing Acrobatics. Once per encounter +Xd20 Persuade with a Svalarheiman who recognizes the honour, if visibly displayed. No rank increase to damage.",
-        "locator": "PanOceania • 67–68"
+        "locator": "PanOceania • 67–68",
+        "resolution": "Choose Rank I–III on acquisition; use configured climbing/heritage weapon profile.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
       "v82RandomEligible": false,
       "attackSkill": "CC",
-      "alternateAttackSkill": "BS"
+      "alternateAttackSkill": "BS",
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      },
+      "v82Config": {
+        "kind": "rank",
+        "options": [
+          {
+            "value": "1",
+            "label": "Rank I",
+            "mechanic": "CC 5 ft, 4d6, two hands. D−1 Acrobatics climbing; once per encounter +1d20 Persuade with recognizing Svalarheiman when displayed. Spend 1 Momentum on hit to inflict Stunned; non-hackable."
+          },
+          {
+            "value": "2",
+            "label": "Rank II",
+            "mechanic": "CC 5 ft, 4d6, two hands. D−1 Acrobatics climbing; once per encounter +2d20 Persuade with recognizing Svalarheiman when displayed. Spend 1 Momentum on hit to inflict Stunned; non-hackable."
+          },
+          {
+            "value": "3",
+            "label": "Rank III",
+            "mechanic": "CC 5 ft, 4d6, two hands. D−1 Acrobatics climbing; once per encounter +3d20 Persuade with recognizing Svalarheiman when displayed. Spend 1 Momentum on hit to inflict Stunned; non-hackable."
+          }
+        ]
+      }
     },
     {
       "type": "Weapon",
       "name": "Americolt Eagle (BS)",
       "brief": "Massive USAriadnan hand-cannon built for Dogfaces and exceptionally strong shooters.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed 5d6 BS 30 ft, 2 hands if needed. Preserve Brawn threshold trade-off only after source available; no automatic damage formula change.",
+      "mechanic": "BS 30 ft, 5d6, two hands, ignore 1 Armour; spend 1 Momentum on hit to inflict Prone. Brawn 12 or less: attack D+1. Non-hackable.",
       "rarity": "Common",
       "weight": "Medium",
       "cost": "5+3§",
@@ -12476,20 +12636,27 @@ window.INFINITY_DATA = {
       "sourcePage": 62,
       "sourceRestriction": "1",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source profile: Range R/C; 2+5§ damage; Burst 1; Unbalanced; Piercing 1; Non-Hackable; Knockdown; Vicious 1. Brawn 12 or lower: Backlash 1 and +2 complication range.",
         "proposed": "Proposed 5d6 BS 30 ft, 2 hands if needed. Preserve Brawn threshold trade-off only after source available; no automatic damage formula change.",
-        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)"
+        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)",
+        "resolution": "BS 30 ft, 5d6, two hands, ignore 1 Armour; spend 1 Momentum on hit to inflict Prone. Brawn 12 or less: attack D+1. Non-hackable.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
       "v82RandomEligible": false,
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Augmentation",
       "name": "Amygdawire Augmentation",
       "brief": "Sourcebook Nomad cybernetic neural implant catalogue entry.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed D−1 Discipline to resist fear once per encounter while functioning; source-specific augmentation trade-offs need verification before release.",
+      "mechanic": "Requires neural hacking device. Minor Action toggle; active: +1d20 Infowar Hacking, but Firewall damage actually suffered also deals equal Mental Stress damage.",
       "rarity": "",
       "weight": "",
       "cost": "6+2§",
@@ -12501,13 +12668,20 @@ window.INFINITY_DATA = {
       "sourcePage": 77,
       "sourceRestriction": "5 (Praxis Black Labs 2)",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table: Source neural augmentation rules.",
         "proposed": "Proposed D−1 Discipline to resist fear once per encounter while functioning; source-specific augmentation trade-offs need verification before release.",
-        "locator": "Nomads • catalogue locator p77 (not individually reverified unless noted)"
+        "locator": "Nomads • catalogue locator p77 (not individually reverified unless noted)",
+        "resolution": "Requires neural hacking device. Minor Action toggle; active: +1d20 Infowar Hacking, but Firewall damage actually suffered also deals equal Mental Stress damage.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Suite",
@@ -12709,121 +12883,156 @@ window.INFINITY_DATA = {
       "type": "Tool",
       "name": "AnyRez (D0)",
       "brief": "Sourcebook Nomad service catalogue entry.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Facility/service only. Replacement host via approved GM downtime; record host heritage and defects separately. Do not treat as portable item or automatic resurrection. Verify D0 tier before release.",
+      "mechanic": "Prepaid black-market resurrection service, not portable. At death GM resolves Persuade D0 for coverage. Success arranges replacement during downtime; failure requires GM-recorded defect or debt before replacement. No combat revival or repeated track refill.",
       "rarity": "",
       "weight": "",
       "cost": "8+8§",
       "category": "Tool",
       "subtype": "Service",
-      "loadoutEligible": true,
+      "loadoutEligible": false,
       "loadoutConditional": false,
       "source": "Infinity RPG — Nomads Faction Book",
       "sourcePage": 79,
       "sourceRestriction": "3",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table: AnyRez Host Replacement service, D0 defects threshold.",
         "proposed": "Facility/service only. Replacement host via approved GM downtime; record host heritage and defects separately. Do not treat as portable item or automatic resurrection. Verify D0 tier before release.",
-        "locator": "Nomads • catalogue locator p79 (not individually reverified unless noted)"
+        "locator": "Nomads • catalogue locator p79 (not individually reverified unless noted)",
+        "resolution": "Prepaid black-market resurrection service, not portable. At death GM resolves Persuade D0 for coverage. Success arranges replacement during downtime; failure requires GM-recorded defect or debt before replacement. No combat revival or repeated track refill.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Tool",
       "name": "AnyRez (D1)",
       "brief": "Sourcebook Nomad service catalogue entry.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: As AnyRez D0, but proposed D1 host-integrity check during supervised transfer; failure requires GM-approved defect/recovery. Verify source tier mapping before release.",
+      "mechanic": "Prepaid black-market resurrection service, not portable. At death GM resolves Persuade D1 for coverage. Success arranges replacement during downtime; failure requires GM-recorded defect or debt before replacement. No combat revival or repeated track refill.",
       "rarity": "",
       "weight": "",
       "cost": "7+7§",
       "category": "Tool",
       "subtype": "Service",
-      "loadoutEligible": true,
+      "loadoutEligible": false,
       "loadoutConditional": false,
       "source": "Infinity RPG — Nomads Faction Book",
       "sourcePage": 79,
       "sourceRestriction": "3",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table: AnyRez Host Replacement service, D1 defects threshold.",
         "proposed": "As AnyRez D0, but proposed D1 host-integrity check during supervised transfer; failure requires GM-approved defect/recovery. Verify source tier mapping before release.",
-        "locator": "Nomads • catalogue locator p79 (not individually reverified unless noted)"
+        "locator": "Nomads • catalogue locator p79 (not individually reverified unless noted)",
+        "resolution": "Prepaid black-market resurrection service, not portable. At death GM resolves Persuade D1 for coverage. Success arranges replacement during downtime; failure requires GM-recorded defect or debt before replacement. No combat revival or repeated track refill.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Tool",
       "name": "AnyRez (D2)",
       "brief": "Sourcebook Nomad service catalogue entry.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: As AnyRez service, proposed D2 host-integrity check; no automatic revival. Verify cost/defect threshold before release.",
+      "mechanic": "Prepaid black-market resurrection service, not portable. At death GM resolves Persuade D2 for coverage. Success arranges replacement during downtime; failure requires GM-recorded defect or debt before replacement. No combat revival or repeated track refill.",
       "rarity": "",
       "weight": "",
       "cost": "6+6§",
       "category": "Tool",
       "subtype": "Service",
-      "loadoutEligible": true,
+      "loadoutEligible": false,
       "loadoutConditional": false,
       "source": "Infinity RPG — Nomads Faction Book",
       "sourcePage": 79,
       "sourceRestriction": "3",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table: AnyRez Host Replacement service, D2 defects threshold.",
         "proposed": "As AnyRez service, proposed D2 host-integrity check; no automatic revival. Verify cost/defect threshold before release.",
-        "locator": "Nomads • catalogue locator p79 (not individually reverified unless noted)"
+        "locator": "Nomads • catalogue locator p79 (not individually reverified unless noted)",
+        "resolution": "Prepaid black-market resurrection service, not portable. At death GM resolves Persuade D2 for coverage. Success arranges replacement during downtime; failure requires GM-recorded defect or debt before replacement. No combat revival or repeated track refill.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Tool",
       "name": "AnyRez (D3)",
       "brief": "Sourcebook Nomad service catalogue entry.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: As AnyRez service, proposed D3 host-integrity check; no automatic revival. Verify cost/defect threshold before release.",
+      "mechanic": "Prepaid black-market resurrection service, not portable. At death GM resolves Persuade D3 for coverage. Success arranges replacement during downtime; failure requires GM-recorded defect or debt before replacement. No combat revival or repeated track refill.",
       "rarity": "",
       "weight": "",
       "cost": "6+6§",
       "category": "Tool",
       "subtype": "Service",
-      "loadoutEligible": true,
+      "loadoutEligible": false,
       "loadoutConditional": false,
       "source": "Infinity RPG — Nomads Faction Book",
       "sourcePage": 79,
       "sourceRestriction": "2",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table: AnyRez Host Replacement service, D3 defects threshold.",
         "proposed": "As AnyRez service, proposed D3 host-integrity check; no automatic revival. Verify cost/defect threshold before release.",
-        "locator": "Nomads • catalogue locator p79 (not individually reverified unless noted)"
+        "locator": "Nomads • catalogue locator p79 (not individually reverified unless noted)",
+        "resolution": "Prepaid black-market resurrection service, not portable. At death GM resolves Persuade D3 for coverage. Success arranges replacement during downtime; failure requires GM-recorded defect or debt before replacement. No combat revival or repeated track refill.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Tool",
       "name": "AnyRez (D4)",
       "brief": "Sourcebook Nomad service catalogue entry.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: As AnyRez service, proposed D4 host-integrity check; no automatic revival. Verify cost/defect threshold before release.",
+      "mechanic": "Prepaid black-market resurrection service, not portable. At death GM resolves Persuade D4 for coverage. Success arranges replacement during downtime; failure requires GM-recorded defect or debt before replacement. No combat revival or repeated track refill.",
       "rarity": "",
       "weight": "",
       "cost": "6+6§",
       "category": "Tool",
       "subtype": "Service",
-      "loadoutEligible": true,
+      "loadoutEligible": false,
       "loadoutConditional": false,
       "source": "Infinity RPG — Nomads Faction Book",
       "sourcePage": 79,
       "sourceRestriction": "1",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table: AnyRez Host Replacement service, D4 defects threshold.",
         "proposed": "As AnyRez service, proposed D4 host-integrity check; no automatic revival. Verify cost/defect threshold before release.",
-        "locator": "Nomads • catalogue locator p79 (not individually reverified unless noted)"
+        "locator": "Nomads • catalogue locator p79 (not individually reverified unless noted)",
+        "resolution": "Prepaid black-market resurrection service, not portable. At death GM resolves Persuade D4 for coverage. Success arranges replacement during downtime; failure requires GM-recorded defect or debt before replacement. No combat revival or repeated track refill.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Armour",
@@ -12936,7 +13145,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Ariadnan HMG (BS)",
       "brief": "Ariadnan heavy machine gun commonly loaded with T2 ammunition.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed 6d6 BS long range, two hands/heavy; verify T2 and burst quality translation.",
+      "mechanic": "BS long range, 6d6, two hands or mounted; T2 ammunition ignores 2 Armour. Spend 1 Momentum on hit for 2d6 to one additional target within approved area.",
       "rarity": "Rare",
       "weight": "Heavy",
       "cost": "9+4§",
@@ -12948,14 +13157,21 @@ window.INFINITY_DATA = {
       "sourcePage": 62,
       "sourceRestriction": "3",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source profile: Range L; 2+6§ damage; Burst 3; Unwieldy; T2 ammunition; Spread 1; Unsubtle.",
         "proposed": "Proposed 6d6 BS long range, two hands/heavy; verify T2 and burst quality translation.",
-        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)"
+        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)",
+        "resolution": "BS long range, 6d6, two hands or mounted; T2 ammunition ignores 2 Armour. Spend 1 Momentum on hit for 2d6 to one additional target within approved area.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
       "v82RandomEligible": false,
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Vehicle",
@@ -14098,7 +14314,7 @@ window.INFINITY_DATA = {
       "type": "Drug",
       "name": "Baba/Yaga",
       "brief": "Blend of baba and yaga that induces a long fevered, immobilising vision-state.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Fictional downtime consumable; proposed Psychology D2 to recover 1d6 Mental Stress after supervised rest. Source unavailable; do not enable without duration/drawbacks review.",
+      "mechanic": "Fictional downtime consumable: once per long rest, supervised Psychology D2; success recover 1d6 Mental Stress. User cannot act during rest. No combat use.",
       "rarity": "Rare",
       "weight": "Light",
       "cost": "9+3§",
@@ -14110,13 +14326,20 @@ window.INFINITY_DATA = {
       "sourcePage": 63,
       "sourceRestriction": "3",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source effect: 1d20-hour trip; hourly Intelligence D0 can generate recovery benefits through Momentum; early waking inflicts nonlethal Terrifying damage. Source also defines addiction/withdrawal.",
         "proposed": "Fictional downtime consumable; proposed Psychology D2 to recover 1d6 Mental Stress after supervised rest. Source unavailable; do not enable without duration/drawbacks review.",
-        "locator": "Ariadna • catalogue locator p63 (source PDF unavailable)"
+        "locator": "Ariadna • catalogue locator p63 (source PDF unavailable)",
+        "resolution": "Fictional downtime consumable: once per long rest, supervised Psychology D2; success recover 1d6 Mental Stress. User cannot act during rest. No combat use.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Container",
@@ -14647,7 +14870,7 @@ window.INFINITY_DATA = {
       "category": "Explosive Device",
       "subtype": "Grenade",
       "brief": "Communications-linked incapacitation grenade",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed 5d6 fictional BS area damage using approved template; convert Stunned and hearing impairment after verifying source.",
+      "mechanic": "BS 30 ft, 5d6, single-use small area template. D−1 when throwing around suitable cover. Spend 1 Momentum on hit to inflict Stunned or Deafend, not both.",
       "cost": "7+2§",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 72,
@@ -14657,13 +14880,20 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "loadoutConditional": false,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "ALEPH source: Damage 2+5§; Deafening, Stun, Spread 1, Vicious 1.",
         "proposed": "Proposed 5d6 fictional BS area damage using approved template; convert Stunned and hearing impairment after verifying source.",
-        "locator": "ALEPH • catalogue locator p72 (not individually reverified unless noted)"
+        "locator": "ALEPH • catalogue locator p72 (not individually reverified unless noted)",
+        "resolution": "BS 30 ft, 5d6, single-use small area template. D−1 when throwing around suitable cover. Spend 1 Momentum on hit to inflict Stunned or Deafend, not both.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Grenade",
@@ -14690,23 +14920,30 @@ window.INFINITY_DATA = {
       "category": "Lhost",
       "subtype": "Lhost",
       "brief": "Source physical Lhost template; 3 Life Points",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Host selection only; use approved body template, not a portable equipment bonus.",
+      "mechanic": "Host body reference, not portable. Bodhisattva Lhost is selected during GM-supervised resurrection or transfer; record body identity and use existing Host / Heritage rules. No separate inventory Rating, Armour or recovery grant.",
       "cost": "13+10§",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 72,
       "sourceRestriction": "5 (ALEPH 3)",
       "rarity": "",
       "weight": "",
-      "loadoutEligible": true,
+      "loadoutEligible": false,
       "loadoutConditional": true,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "ALEPH source: TARIFF T2; Maintenance 4; body statistics must use Chapter 6 template.",
         "proposed": "Host selection only; use approved body template, not a portable equipment bonus.",
-        "locator": "ALEPH • catalogue locator p72 (not individually reverified unless noted)"
+        "locator": "ALEPH • catalogue locator p72 (not individually reverified unless noted)",
+        "resolution": "Host body reference, not portable. Bodhisattva Lhost is selected during GM-supervised resurrection or transfer; record body identity and use existing Host / Heritage rules. No separate inventory Rating, Armour or recovery grant.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "name": "Bond Suit (Heavy)",
@@ -15281,7 +15518,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Chest Mine (BS)",
       "brief": "Directional anti-personnel mine mounted on vehicles, TAGs or heavy armour.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed fictional one-use BS template attack, 5d6; hold for verified targeting and qualities.",
+      "mechanic": "BS 30 ft, 5d6, mounted, single-use small area template; ignore 1 Armour. Use only an approved game template.",
       "rarity": "Rare",
       "weight": "Medium",
       "cost": "6+3§ per 3",
@@ -15293,14 +15530,21 @@ window.INFINITY_DATA = {
       "sourcePage": 62,
       "sourceRestriction": "3",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source profile: Range R/C; 2+5§; Mounted; Disposable; Grievous; Area (Close); Piercing 1; Vicious 1; Unsubtle.",
         "proposed": "Proposed fictional one-use BS template attack, 5d6; hold for verified targeting and qualities.",
-        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)"
+        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)",
+        "resolution": "BS 30 ft, 5d6, mounted, single-use small area template; ignore 1 Armour. Use only an approved game template.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
       "v82RandomEligible": false,
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Tool",
@@ -15498,7 +15742,7 @@ window.INFINITY_DATA = {
       "type": "Hacking Program",
       "name": "CLAW-2 Black Widow",
       "brief": "Sourcebook Nomad claw 2 catalogue entry.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed Hacking attack deals 3d6 Firewall damage. Hold until Breach special effect confirmed and translated to Firewall/Wounds.",
+      "mechanic": "Hacking, device range, 3d6 Firewall. On hit spend 3 Momentum instead of damage to reset target Firewall and impose D+2 on connected actions for 2 rounds; each such action costs 1d6 Firewall. Tech or Hacking D2 Standard Action removes effect.",
       "rarity": "",
       "weight": "",
       "cost": "4+3§",
@@ -15510,13 +15754,20 @@ window.INFINITY_DATA = {
       "sourcePage": 79,
       "sourceRestriction": "3 (Nomads 2, Tunguska 1)",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table: Damage 1+3§; Breach Effect per source program entry.",
         "proposed": "Proposed Hacking attack deals 3d6 Firewall damage. Hold until Breach special effect confirmed and translated to Firewall/Wounds.",
-        "locator": "Nomads • catalogue locator p79 (not individually reverified unless noted)"
+        "locator": "Nomads • catalogue locator p79 (not individually reverified unless noted)",
+        "resolution": "Hacking, device range, 3d6 Firewall. On hit spend 3 Momentum instead of damage to reset target Firewall and impose D+2 on connected actions for 2 rounds; each such action costs 1d6 Firewall. Tech or Hacking D2 Standard Action removes effect.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Program",
@@ -15618,7 +15869,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Cobra Baton (CC)",
       "brief": "Collapsible security baton favoured by discreet agencies and private security.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed CC 5 ft, 4d6; on hit spend 1 Momentum to inflict Stunned or Prone, not both. Verify source.",
+      "mechanic": "CC 5 ft, 4d6, one hand. Spend 1 Momentum on hit to inflict Stunned or Prone, not both.",
       "rarity": "Uncommon",
       "weight": "Light",
       "cost": "5+2§",
@@ -15630,14 +15881,21 @@ window.INFINITY_DATA = {
       "sourcePage": 62,
       "sourceRestriction": "2",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source profile: Melee; 1+4§; 1H; Knockdown; Stun; Subtle 2; Vicious 1.",
         "proposed": "Proposed CC 5 ft, 4d6; on hit spend 1 Momentum to inflict Stunned or Prone, not both. Verify source.",
-        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)"
+        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)",
+        "resolution": "CC 5 ft, 4d6, one hand. Spend 1 Momentum on hit to inflict Stunned or Prone, not both.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
       "v82RandomEligible": false,
-      "attackSkill": "CC"
+      "attackSkill": "CC",
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Drug",
@@ -16123,9 +16381,9 @@ window.INFINITY_DATA = {
       "type": "Armour",
       "name": "Crane Armour",
       "brief": "Personalised armour issued to Xiān Hè (Crane) Imperial Agents, combining protection with judicial recording and network links.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed Heavy Armour 15; list integrated nanopulser, visor, recorder and sensor as separate approved functions, no duplicated gear bonus. Source unavailable.",
+      "mechanic": "Heavy Armour 15. Integrated Nanopulser, X-Visor, recorder, beacon and one sensor selected on acquisition use existing gear rules; no duplicate bonuses or extra slots.",
       "rarity": "Very Rare",
-      "weight": "Medium",
+      "weight": "Heavy",
       "cost": "11+2§; T1; Maintenance 2",
       "category": "Armour",
       "subtype": "Armour",
@@ -16133,15 +16391,22 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
       "sourcePage": 81,
-      "armourAutomation": false,
+      "armourAutomation": true,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source profile: Armour Soak Head 3 / Torso 4 / Arms 2 / Legs 2; BTS 6; Kinematika. Incorporates a nanopulser, X-Visor, recorder, locational beacon, and selected sensor suite. Restriction 4 (Imperial 3; Crane Rank 1).",
         "proposed": "Proposed Heavy Armour 15; list integrated nanopulser, visor, recorder and sensor as separate approved functions, no duplicated gear bonus. Source unavailable.",
-        "locator": "Yu Jing • catalogue locator p81 (source PDF unavailable)"
+        "locator": "Yu Jing • catalogue locator p81 (source PDF unavailable)",
+        "resolution": "Heavy Armour 15. Integrated Nanopulser, X-Visor, recorder, beacon and one sensor selected on acquisition use existing gear rules; no duplicate bonuses or extra slots.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Armour",
@@ -16417,7 +16682,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "D.E.P. (BS)",
       "brief": "Cheap disposable anti-armour launcher widely used by Ariadnan irregulars.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed 5d6 BS long range, two hands, single shot; Tech D1 Standard Action to reload when allowed. Source needed for quality conversion.",
+      "mechanic": "BS long range, 5d6, two hands, one loaded shot; ignore 2 Armour against vehicles/objects. Reload by Standard Action Tech D1 with spare reload.",
       "rarity": "Uncommon",
       "weight": "Medium",
       "cost": "5+1§",
@@ -16429,14 +16694,21 @@ window.INFINITY_DATA = {
       "sourcePage": 62,
       "sourceRestriction": "2",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source profile: Range L; 2+5§; Burst 1; 2H; Munition; Needle; Unsubtle. One Reload; reloading after firing requires disassembly and a Tech D1 Standard Action.",
         "proposed": "Proposed 5d6 BS long range, two hands, single shot; Tech D1 Standard Action to reload when allowed. Source needed for quality conversion.",
-        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)"
+        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)",
+        "resolution": "BS long range, 5d6, two hands, one loaded shot; ignore 2 Armour against vehicles/objects. Reload by Standard Action Tech D1 with spare reload.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
       "v82RandomEligible": false,
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Weapon",
@@ -16636,7 +16908,7 @@ window.INFINITY_DATA = {
       "type": "Clothing",
       "name": "Dog-Bowl Jersey X",
       "brief": "Team jersey worn over Dog-Bowl armour; quality/authenticity is rated X.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Non-hackable; D−1 on Lifestyle to establish genuine Dog-Bowl affiliation when worn openly. +Xd20 on that test instead of D−1 if GM confirms team recognition. Counts as clothing, no pooled Armour unless separately equipped armour.",
+      "mechanic": "Choose Rank I–III for affiliation benefit; no Armour.",
       "rarity": "Common",
       "weight": "Light",
       "cost": "3X + X§",
@@ -16648,13 +16920,40 @@ window.INFINITY_DATA = {
       "sourcePage": 63,
       "sourceRestriction": "1",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Rank I–III / apparel",
         "original": "Source tool entry: Non-Hackable and Armoured 2 X; rating X determines source cost/tariff.",
         "proposed": "Non-hackable; D−1 on Lifestyle to establish genuine Dog-Bowl affiliation when worn openly. +Xd20 on that test instead of D−1 if GM confirms team recognition. Counts as clothing, no pooled Armour unless separately equipped armour.",
-        "locator": "Ariadna • 63 (unverified)"
+        "locator": "Ariadna • 63 (unverified)",
+        "resolution": "Choose Rank I–III for affiliation benefit; no Armour.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      },
+      "v82Config": {
+        "kind": "rank",
+        "options": [
+          {
+            "value": "1",
+            "label": "Rank I",
+            "mechanic": "Non-hackable clothing; once per encounter +1d20 Lifestyle for genuine recognized Dog-Bowl affiliation. No pooled Armour."
+          },
+          {
+            "value": "2",
+            "label": "Rank II",
+            "mechanic": "Non-hackable clothing; once per encounter +2d20 Lifestyle for genuine recognized Dog-Bowl affiliation. No pooled Armour."
+          },
+          {
+            "value": "3",
+            "label": "Rank III",
+            "mechanic": "Non-hackable clothing; once per encounter +3d20 Lifestyle for genuine recognized Dog-Bowl affiliation. No pooled Armour."
+          }
+        ]
+      }
     },
     {
       "type": "Weapon",
@@ -16721,7 +17020,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Dueling Bracers (CC)",
       "brief": "Caledonian reinforced bracers used to enhance unarmed duelling.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed +1d6 to unarmed CC damage while worn; once per round spend 1 Momentum to reroll a failed defensive CC die. Verify source; no full Armour pool.",
+      "mechanic": "Worn bracers add +1d6 to unarmed CC hits. Once per round spend 1 Momentum to reroll one failed defensive CC die. No pooled Armour.",
       "rarity": "Rare",
       "weight": "Light",
       "cost": "8+2§ per pair",
@@ -16733,14 +17032,22 @@ window.INFINITY_DATA = {
       "sourcePage": 62,
       "sourceRestriction": "3",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source profile: add 1+1§, Parry 1 and Vicious 1 to unarmed damage; source armour table also gives local arm protection.",
         "proposed": "Proposed +1d6 to unarmed CC damage while worn; once per round spend 1 Momentum to reroll a failed defensive CC die. Verify source; no full Armour pool.",
-        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)"
+        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)",
+        "resolution": "Worn bracers add +1d6 to unarmed CC hits. Once per round spend 1 Momentum to reroll one failed defensive CC die. No pooled Armour.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
       "v82RandomEligible": false,
-      "attackSkill": "CC"
+      "attackSkill": "CC",
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      },
+      "armourAutomation": false
     },
     {
       "type": "Weapon",
@@ -16763,7 +17070,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "E/Mauler Deployable",
       "brief": "Hackable Ariadnan E/M mine used against electronics and powered systems.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Fictional single-use deployable E/M hazard; proposed 5d6 Firewall damage only to eligible targets on successful game attack. Verify source profile.",
+      "mechanic": "Fictional single-use game deployable. Standard Action deploy; when triggered, eligible electronic target Hacking D2 or 5d6 Firewall damage. No HP damage to ordinary biological targets.",
       "rarity": "Rare",
       "weight": "Light",
       "cost": "4500",
@@ -16775,20 +17082,27 @@ window.INFINITY_DATA = {
       "sourcePage": 62,
       "sourceRestriction": "2 (Ariadna 1)",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source profile: 2+5§; 1H; Breaker; Comms; Disposable; E/M; Indiscriminate (Close); Piercing 2; Unsubtle 2.",
         "proposed": "Fictional single-use deployable E/M hazard; proposed 5d6 Firewall damage only to eligible targets on successful game attack. Verify source profile.",
-        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)"
+        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)",
+        "resolution": "Fictional single-use game deployable. Standard Action deploy; when triggered, eligible electronic target Hacking D2 or 5d6 Firewall damage. No HP damage to ordinary biological targets.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
       "v82RandomEligible": false,
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Weapon",
       "name": "E/Mauler, Non-Hackable (BS)",
       "brief": "Simplified non-networked Ariadnan E/M mine resistant to hacking.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: As deployable fictional E/M game item; non-hackable. Verify source to distinguish model, attack skill and exact damage.",
+      "mechanic": "BS 30 ft, one-use small area template; eligible electronic targets suffer 5d6 Firewall on hit. No HP damage to ordinary biological targets; non-hackable.",
       "rarity": "Uncommon",
       "weight": "Light",
       "cost": "5+3§",
@@ -16800,20 +17114,27 @@ window.INFINITY_DATA = {
       "sourcePage": 62,
       "sourceRestriction": "2",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source profile: 2+5§; 1H; Breaker; Disposable; E/M; Indiscriminate (Close); Piercing 2; Non-Hackable; Unsubtle 3.",
         "proposed": "As deployable fictional E/M game item; non-hackable. Verify source to distinguish model, attack skill and exact damage.",
-        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)"
+        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)",
+        "resolution": "BS 30 ft, one-use small area template; eligible electronic targets suffer 5d6 Firewall on hit. No HP damage to ordinary biological targets; non-hackable.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
       "v82RandomEligible": false,
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Ammunition",
       "name": "Eagle Ammunition",
       "brief": "Special high-penetration ammunition for the Americolt Eagle.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed compatible ammo ignores 3 Armour on successful attack, detectable/noisy. Source unavailable; confirm before enabling.",
+      "mechanic": "Compatible weapon only: ignore 3 Armour on hit; attack readily detectable. No stacking special ammo.",
       "rarity": "Rare",
       "weight": "Light",
       "cost": "4+1§",
@@ -16825,13 +17146,20 @@ window.INFINITY_DATA = {
       "sourcePage": 61,
       "sourceRestriction": "3",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source profile: Piercing 3 and Unsubtle.",
         "proposed": "Proposed compatible ammo ignores 3 Armour on successful attack, detectable/noisy. Source unavailable; confirm before enabling.",
-        "locator": "Ariadna • catalogue locator p61 (source PDF unavailable)"
+        "locator": "Ariadna • catalogue locator p61 (source PDF unavailable)",
+        "resolution": "Compatible weapon only: ignore 3 Armour on hit; attack readily detectable. No stacking special ammo.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Countermeasure",
@@ -17498,7 +17826,7 @@ window.INFINITY_DATA = {
       "type": "Remote",
       "name": "Fanous Remote",
       "brief": "Fast Haqqislamite utility remote.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Remote workshop, explicitly link approved integrated profiles; verify tracks and movement before release. Not a personal item bonus.",
+      "mechanic": "Remote workshop/reference. Fast scout/repeater; use existing Electric Pulse, Flash Pulse and Sniffer profiles when fitted. GM records remote tracks and controller. No personal bonus.",
       "rarity": "",
       "weight": "",
       "cost": "9+3§",
@@ -17510,13 +17838,20 @@ window.INFINITY_DATA = {
       "sourcePage": 73,
       "sourceRestriction": "2 (Haqqislam 1)",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source profile includes electric pulse, flash pulse, hardened repeater, sniffer and Road Runner capabilities.",
         "proposed": "Remote workshop, explicitly link approved integrated profiles; verify tracks and movement before release. Not a personal item bonus.",
-        "locator": "Haqqislam • catalogue locator p73 (not individually reverified unless noted)"
+        "locator": "Haqqislam • catalogue locator p73 (not individually reverified unless noted)",
+        "resolution": "Remote workshop/reference. Fast scout/repeater; use existing Electric Pulse, Flash Pulse and Sniffer profiles when fitted. GM records remote tracks and controller. No personal bonus.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Poison",
@@ -17739,7 +18074,7 @@ window.INFINITY_DATA = {
       "category": "Weapon",
       "subtype": "Ranged Weapon",
       "brief": "Incendiary area launcher",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed 5d6 fictional BS profile; confirm range/template and smoke effect before enabling.",
+      "mechanic": "BS long range, 5d6, two hands, medium area template. Spend 1 Momentum on hit to inflict Burned; smoke obscures area 2 rounds. Two loaded shots; Tech D1 Standard Action reload.",
       "cost": "8+2§",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 73,
@@ -17749,14 +18084,21 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "loadoutConditional": false,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "ALEPH source: Range L; Damage 2+5§; Area Medium, Smoke 2.",
         "proposed": "Proposed 5d6 fictional BS profile; confirm range/template and smoke effect before enabling.",
-        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)"
+        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)",
+        "resolution": "BS long range, 5d6, two hands, medium area template. Spend 1 Momentum on hit to inflict Burned; smoke obscures area 2 rounds. Two loaded shots; Tech D1 Standard Action reload.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
       "v82RandomEligible": false,
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Weapon",
@@ -17837,7 +18179,7 @@ window.INFINITY_DATA = {
       "category": "Hacking Device",
       "subtype": "UPGRADE-X",
       "brief": "Run one program as a Minor Action",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Require source-defined configuration and supported programs; no invented generic dice increase.",
+      "mechanic": "Record one supported program and one other sacrificed non-IC program slot. Prepare in one hour, Tech D2. Use prepared program once as Minor Action, +1d20 and +2d6 if damaging. Sacrificed slot unavailable while prepared; reprepare before reuse.",
       "cost": "4+3§",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 73,
@@ -17847,13 +18189,20 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "loadoutConditional": false,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "ALEPH source: UPGRADE-X; T1.",
         "proposed": "Require source-defined configuration and supported programs; no invented generic dice increase.",
-        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)"
+        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)",
+        "resolution": "Record one supported program and one other sacrificed non-IC program slot. Prepare in one hour, Tech D2. Use prepared program once as Minor Action, +1d20 and +2d6 if damaging. Sacrificed slot unavailable while prepared; reprepare before reuse.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Tool",
@@ -18213,7 +18562,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Fulgor Rifle (BS)",
       "brief": "Sourcebook Nomad ranged weapon catalogue entry.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed 5d6 BS, 60 ft maximum, 2 hands; distinct rifle and flame modes require verification and conditions conversion before release.",
+      "mechanic": "BS 60 ft, 5d6, two hands. Choose rifle or integrated Light Flamethrower (4d6, small template, existing Burned rule) per attack. Tech D0 to swap/repair secondary attachment with parts.",
       "rarity": "",
       "weight": "",
       "cost": "7+3§",
@@ -18225,14 +18574,21 @@ window.INFINITY_DATA = {
       "sourcePage": 78,
       "sourceRestriction": "3 (Nomads 1)",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table: C/M 1+5§, 2H, Burst 2/1, Standard; Expert 1, Multi Light Mod, Vicious 1.",
         "proposed": "Proposed 5d6 BS, 60 ft maximum, 2 hands; distinct rifle and flame modes require verification and conditions conversion before release.",
-        "locator": "Nomads • catalogue locator p78 (not individually reverified unless noted)"
+        "locator": "Nomads • catalogue locator p78 (not individually reverified unless noted)",
+        "resolution": "BS 60 ft, 5d6, two hands. Choose rifle or integrated Light Flamethrower (4d6, small template, existing Burned rule) per attack. Tech D0 to swap/repair secondary attachment with parts.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
       "v82RandomEligible": false,
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "rarity": "",
@@ -18258,7 +18614,7 @@ window.INFINITY_DATA = {
       "type": "Signal Gear",
       "name": "Fusebox",
       "brief": "Ariadnan communications/signal tool used in the field.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed +1d20 Tech to repair or protect an electrical circuit with functioning tool; source unavailable.",
+      "mechanic": "+1d20 Tech to establish, repair or isolate an electrical circuit using this connected tool; no permanent Rating.",
       "rarity": "Common",
       "weight": "Light",
       "cost": "4+1§",
@@ -18270,13 +18626,20 @@ window.INFINITY_DATA = {
       "sourcePage": 63,
       "sourceRestriction": "1",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table quality: Comms.",
         "proposed": "Proposed +1d20 Tech to repair or protect an electrical circuit with functioning tool; source unavailable.",
-        "locator": "Ariadna • catalogue locator p63 (source PDF unavailable)"
+        "locator": "Ariadna • catalogue locator p63 (source PDF unavailable)",
+        "resolution": "+1d20 Tech to establish, repair or isolate an electrical circuit using this connected tool; no permanent Rating.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Program",
@@ -18332,7 +18695,7 @@ window.INFINITY_DATA = {
       "type": "Tool",
       "name": "Garn Grub",
       "brief": "Sourcebook Nomad resource catalogue entry.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed one-use nourishment; D−1 Resistance against fatigue due to lack of food on next eligible test. Confirm source effects and duration first.",
+      "mechanic": "Fictional one-use zero-g ration: after exposure ends, remove one Fatigued condition caused specifically by space sickness. No HP recovery.",
       "rarity": "",
       "weight": "",
       "cost": "2+1§",
@@ -18344,13 +18707,20 @@ window.INFINITY_DATA = {
       "sourcePage": 79,
       "sourceRestriction": "1 (Nomads 0)",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table: Source survival/consumable item.",
         "proposed": "Proposed one-use nourishment; D−1 Resistance against fatigue due to lack of food on next eligible test. Confirm source effects and duration first.",
-        "locator": "Nomads • catalogue locator p79 (not individually reverified unless noted)"
+        "locator": "Nomads • catalogue locator p79 (not individually reverified unless noted)",
+        "resolution": "Fictional one-use zero-g ration: after exposure ends, remove one Fatigued condition caused specifically by space sickness. No HP recovery.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Weapon",
@@ -18502,13 +18872,13 @@ window.INFINITY_DATA = {
       "type": "Geist",
       "name": "GemmaGeist",
       "brief": "Specialised communications geist",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Geist service only; proposed configured +1d20 one relevant Analysis/Lifestyle test per encounter with connected assistance; verify source before release.",
+      "mechanic": "Geist service. Each request takes 1d20 rounds to receive response. Once per encounter +1d20 on relevant Analysis or Lifestyle with assistance. Trace attempts through service D+1 except Bureau Toth.",
       "rarity": "",
       "weight": "",
       "cost": "2+2§",
       "category": "Geist",
       "subtype": "Geist Tool",
-      "loadoutEligible": true,
+      "loadoutEligible": false,
       "loadoutConditional": false,
       "loadoutNote": "Conditional asset; may require faction, career, scenario, or GM approval.",
       "legacyMechanic": "Reduce Difficulty by 1 for one Education, Lifestyle, or Persuade information-management test per session.",
@@ -18516,13 +18886,20 @@ window.INFINITY_DATA = {
       "sourcePage": 73,
       "sourceRestriction": "2",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "ALEPH source: Comms; T2; maintenance 2.",
         "proposed": "Geist service only; proposed configured +1d20 one relevant Analysis/Lifestyle test per encounter with connected assistance; verify source before release.",
-        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)"
+        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)",
+        "resolution": "Geist service. Each request takes 1d20 rounds to receive response. Once per encounter +1d20 on relevant Analysis or Lifestyle with assistance. Trace attempts through service D+1 except Bureau Toth.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Augmentation",
@@ -18587,7 +18964,7 @@ window.INFINITY_DATA = {
       "type": "Resource",
       "name": "Glavar Powder",
       "brief": "Sourcebook Nomad drug catalogue entry.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Fictional downtime consumable: GM-supervised Psychology D2; success recover 1d6 Mental Stress. While active D+2 unrelated tests. Confirm duration/addiction treatment; do not add real-world dosage information.",
+      "mechanic": "Fictional downtime consumable: supervised Psychology D2; success recover 1d6 Mental Stress. Until next rest unrelated tests D+2. Once per long rest.",
       "rarity": "",
       "weight": "",
       "cost": "6+3§",
@@ -18599,13 +18976,20 @@ window.INFINITY_DATA = {
       "sourcePage": 78,
       "sourceRestriction": "3 (Haqqislam 2, Nomads 1)",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table: Source drug, p. 78.",
         "proposed": "Fictional downtime consumable: GM-supervised Psychology D2; success recover 1d6 Mental Stress. While active D+2 unrelated tests. Confirm duration/addiction treatment; do not add real-world dosage information.",
-        "locator": "Nomads • catalogue locator p78 (not individually reverified unless noted)"
+        "locator": "Nomads • catalogue locator p78 (not individually reverified unless noted)",
+        "resolution": "Fictional downtime consumable: supervised Psychology D2; success recover 1d6 Mental Stress. Until next rest unrelated tests D+2. Once per long rest.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Tool",
@@ -18856,7 +19240,7 @@ window.INFINITY_DATA = {
       "type": "Ammunition",
       "name": "H-12 Ammo",
       "brief": "Special ammunition used by H-12 weapons.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Keep ammo-specific modifier unassigned until exact weapon/mode profile is verified. Do not apply a universal damage bonus.",
+      "mechanic": "Compatible H-12 weapon only: spend 1 Momentum on hit for +1d6; Brawn 12 or less attack D+1. No stacking special ammo.",
       "rarity": "Uncommon",
       "weight": "Light",
       "cost": "4+1§",
@@ -18868,19 +19252,26 @@ window.INFINITY_DATA = {
       "sourcePage": 61,
       "sourceRestriction": "2",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source profile includes Backlash and Grievous; exact Backlash depends on weapon/mode.",
         "proposed": "Keep ammo-specific modifier unassigned until exact weapon/mode profile is verified. Do not apply a universal damage bonus.",
-        "locator": "Ariadna • catalogue locator p61 (source PDF unavailable)"
+        "locator": "Ariadna • catalogue locator p61 (source PDF unavailable)",
+        "resolution": "Compatible H-12 weapon only: spend 1 Momentum on hit for +1d6; Brawn 12 or less attack D+1. No stacking special ammo.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Weapon",
       "name": "H-12 Pistol (BS)",
       "brief": "Heavy pistol using specialised H-12 ammunition.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed 5d6 BS 60 ft, verify hand requirement and backlash rules first.",
+      "mechanic": "BS 60 ft, 5d6, two hands; H-12 Ammo effect applies. Spend 1 Momentum on hit to inflict Prone instead of ammo damage bonus.",
       "rarity": "Very Rare",
       "weight": "Medium",
       "cost": "6+3§",
@@ -18892,14 +19283,21 @@ window.INFINITY_DATA = {
       "sourcePage": 62,
       "sourceRestriction": "4",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source profile: Range C/M; 2+5§; Burst 1; 2H; H-12 ammunition; Salvo (Knockdown).",
         "proposed": "Proposed 5d6 BS 60 ft, verify hand requirement and backlash rules first.",
-        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)"
+        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)",
+        "resolution": "BS 60 ft, 5d6, two hands; H-12 Ammo effect applies. Spend 1 Momentum on hit to inflict Prone instead of ammo damage bonus.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
       "v82RandomEligible": false,
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Hacking Device",
@@ -19639,7 +20037,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Heavy Shotgun (BS)",
       "brief": "Powerful close-range shotgun firing normal shells or AP slugs.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed 6d6 BS 30 ft, two hands; verify shell and AP slug profiles; no stacked ammo effects.",
+      "mechanic": "BS 30 ft, 6d6, two hands/mounted. Normal shells small area or AP slugs ignore 3 Armour; choose one mode. Spend 1 Momentum on hit to inflict Prone.",
       "rarity": "Rare",
       "weight": "Heavy",
       "cost": "9+1§",
@@ -19651,14 +20049,21 @@ window.INFINITY_DATA = {
       "sourcePage": 62,
       "sourceRestriction": "3",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source profile: Range C; 2+6§; Burst 1; 2H/Mounted; Normal Shells or AP Slugs; Knockdown.",
         "proposed": "Proposed 6d6 BS 30 ft, two hands; verify shell and AP slug profiles; no stacked ammo effects.",
-        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)"
+        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)",
+        "resolution": "BS 30 ft, 6d6, two hands/mounted. Normal shells small area or AP slugs ignore 3 Armour; choose one mode. Spend 1 Momentum on hit to inflict Prone.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
       "v82RandomEligible": false,
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Weapon",
@@ -19800,7 +20205,7 @@ window.INFINITY_DATA = {
       "type": "Ammunition",
       "name": "Hopak Ammunition",
       "brief": "Special ammunition mode for the Uragan MRL.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Require source before assigning distinct mode and damage; remain unselectable as standalone weapon.",
+      "mechanic": "Uragan MRL mode only: 5d6 small area; spend 1 Momentum on hit to inflict Pinned down. Not standalone weapon.",
       "rarity": "Rare",
       "weight": "Light",
       "cost": "Special",
@@ -19812,13 +20217,20 @@ window.INFINITY_DATA = {
       "sourcePage": 62,
       "sourceRestriction": "3",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Retained as a specialised Uragan reload from the sourcebook; consult the source profile for its full mode effect.",
         "proposed": "Require source before assigning distinct mode and damage; remain unselectable as standalone weapon.",
-        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)"
+        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)",
+        "resolution": "Uragan MRL mode only: 5d6 small area; spend 1 Momentum on hit to inflict Pinned down. Not standalone weapon.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "name": "Hovercraft",
@@ -20144,7 +20556,7 @@ window.INFINITY_DATA = {
       "category": "Hacking Device",
       "subtype": "UPGRADE",
       "brief": "Hosts AI at cost of one program rating",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Record installed program modification; determine whether rating is a benefit or drawback from source before conversion. No automatic skill reduction.",
+      "mechanic": "Installed modification: host one approved AI locally; designate one non-IC program slot unavailable while hosting. Once per encounter +2d20 on device test assisted by active AI. No independent turn or permanent Rating.",
       "cost": "",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 73,
@@ -20154,13 +20566,20 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "loadoutConditional": false,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "ALEPH source: UPGRADE; no listed cost; host AI; −1 to one program rating.",
         "proposed": "Record installed program modification; determine whether rating is a benefit or drawback from source before conversion. No automatic skill reduction.",
-        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)"
+        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)",
+        "resolution": "Installed modification: host one approved AI locally; designate one non-IC program slot unavailable while hosting. Once per encounter +2d20 on device test assisted by active AI. No independent turn or permanent Rating.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Tool",
@@ -20490,7 +20909,7 @@ window.INFINITY_DATA = {
       "type": "Armour",
       "name": "Iron Turtle Suit",
       "brief": "A formal smart-material suit that transforms into a spiked sealed protective shell.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed Heavy Armour 15; active suit +2d6 unarmed, requires Minor Action activate; integrated oxygen, no extra armour pool. Verify source.",
+      "mechanic": "Heavy Armour 15, integrated oxygen. Minor Action activate: +2d6 unarmed damage, D+1 Agility/Awareness/Coordination tests, movement halved. Minor Action deactivate. No extra Armour.",
       "rarity": "Rare",
       "weight": "Heavy",
       "cost": "11+3§; T2; Maintenance 3",
@@ -20500,21 +20919,28 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
       "sourcePage": 81,
-      "armourAutomation": false,
+      "armourAutomation": true,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source profile: Armour Soak 3 all locations; BTS 3; Heavy Armour, Hidden Armour 1, Locational Beacon; 2 Oxygen Loads. Activating is a Minor Action; while active unarmed attacks gain +2§, Piercing 1, Vicious 1, but Agility/Awareness/Coordination tests are +1 Difficulty and the wearer is Hindered. Restriction 3 (Yu Jing 2).",
         "proposed": "Proposed Heavy Armour 15; active suit +2d6 unarmed, requires Minor Action activate; integrated oxygen, no extra armour pool. Verify source.",
-        "locator": "Yu Jing • catalogue locator p81 (source PDF unavailable)"
+        "locator": "Yu Jing • catalogue locator p81 (source PDF unavailable)",
+        "resolution": "Heavy Armour 15, integrated oxygen. Minor Action activate: +2d6 unarmed damage, D+1 Agility/Awareness/Coordination tests, movement halved. Minor Action deactivate. No extra Armour.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Armour",
       "name": "J-Tabby Socks",
       "brief": "Sourcebook Nomad protective wear catalogue entry.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed +1d20 Acrobatics to maintain footing on suitable surfaces; verify actual footwear effect before release.",
+      "mechanic": "Footwear, no pooled Armour. +1d20 Acrobatics to maintain grip on compatible surfaces.",
       "rarity": "",
       "weight": "",
       "cost": "3+3§",
@@ -20527,13 +20953,21 @@ window.INFINITY_DATA = {
       "sourceRestriction": "2 (Nomads 1)",
       "sourceProfile": "Listed in Nomads Armour Table, p. 77; use source-specific effects.",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table: Source armour table; see special footwear effects.",
         "proposed": "Proposed +1d20 Acrobatics to maintain footing on suitable surfaces; verify actual footwear effect before release.",
-        "locator": "Nomads • catalogue locator p77 (not individually reverified unless noted)"
+        "locator": "Nomads • catalogue locator p77 (not individually reverified unless noted)",
+        "resolution": "Footwear, no pooled Armour. +1d20 Acrobatics to maintain grip on compatible surfaces.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      },
+      "armourAutomation": false
     },
     {
       "type": "Vehicle",
@@ -20590,7 +21024,7 @@ window.INFINITY_DATA = {
       "type": "Remote",
       "name": "Karkata Remote",
       "brief": "ALEPH Karkata field-support remote",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Remote workshop only, not portable bonus. Source p67–68 confirms remote use; require full profile and pilot mechanics.",
+      "mechanic": "Remote workshop/reference only. Pilot-operated agile remote; use GM-recorded remote profile and approved integrated tools/weapons. No personal bonus.",
       "rarity": "",
       "weight": "",
       "cost": "10+3§",
@@ -20604,19 +21038,26 @@ window.INFINITY_DATA = {
       "sourcePage": 73,
       "sourceRestriction": "3 (ALEPH 2)",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "ALEPH source: T2; Maintenance 2.",
         "proposed": "Remote workshop only, not portable bonus. Source p67–68 confirms remote use; require full profile and pilot mechanics.",
-        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)"
+        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)",
+        "resolution": "Remote workshop/reference only. Pilot-operated agile remote; use GM-recorded remote profile and approved integrated tools/weapons. No personal bonus.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Ammunition",
       "name": "Katyusha Ammunition",
       "brief": "Special ammunition mode for the Uragan MRL.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Require source before assigning distinct mode and damage; remain unselectable as standalone weapon.",
+      "mechanic": "Uragan MRL mode only: medium area template, 4d6 instead of base profile. No standalone attack.",
       "rarity": "Rare",
       "weight": "Light",
       "cost": "Special",
@@ -20628,13 +21069,20 @@ window.INFINITY_DATA = {
       "sourcePage": 62,
       "sourceRestriction": "3",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Retained as a specialised Uragan reload from the sourcebook; consult the source profile for its full mode effect.",
         "proposed": "Require source before assigning distinct mode and damage; remain unselectable as standalone weapon.",
-        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)"
+        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)",
+        "resolution": "Uragan MRL mode only: medium area template, 4d6 instead of base profile. No standalone attack.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Armour",
@@ -20657,7 +21105,7 @@ window.INFINITY_DATA = {
       "type": "Augmentation",
       "name": "Khat/un Augmentation X",
       "brief": "Sourcebook Nomad silk full-body catalogue entry.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: At installation select X=1–3 main skill groups. At end of session, spending 5 earned Momentum to improve a related subskill costs 1 fewer Momentum once per session (4 instead of 5). Pick one unrelated group whose advancement costs 6 Momentum instead. No immediate Rating bonus. GM tracks monthly maintenance; unavailable if missed.",
+      "mechanic": "Choose 1–3 favored main skill groups and one different penalized group. Once per session favored subskill advance costs 4 earned Momentum instead of 5; penalized group costs 6. Monthly maintenance; inactive if missed. No automatic Rating gain.",
       "rarity": "",
       "weight": "",
       "cost": "10+X§",
@@ -20669,13 +21117,24 @@ window.INFINITY_DATA = {
       "sourcePage": 77,
       "sourceRestriction": "X+1 (Nomads 2)",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Configurable development / approval required",
         "original": "Source table: Source full-body augmentation (variable X).",
         "proposed": "At installation select X=1–3 main skill groups. At end of session, spending 5 earned Momentum to improve a related subskill costs 1 fewer Momentum once per session (4 instead of 5). Pick one unrelated group whose advancement costs 6 Momentum instead. No immediate Rating bonus. GM tracks monthly maintenance; unavailable if missed.",
-        "locator": "Nomads • 71"
+        "locator": "Nomads • 71",
+        "resolution": "Choose 1–3 favored main skill groups and one different penalized group. Once per session favored subskill advance costs 4 earned Momentum instead of 5; penalized group costs 6. Monthly maintenance; inactive if missed. No automatic Rating gain.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      },
+      "v82Config": {
+        "kind": "custom",
+        "prompt": "Record 1–3 favored main skill groups and one different penalized group."
+      }
     },
     {
       "type": "Clothing",
@@ -20698,7 +21157,7 @@ window.INFINITY_DATA = {
       "category": "Hacking Device",
       "subtype": "SHIELD-2",
       "brief": "Protective supportware",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Require verified defensive program effect, target and duration; no generic shield bonus assigned.",
+      "mechanic": "Standard Action protect connected system within 60 ft until next turn. Reaction to hostile command imposing Controlled (Hack): spend normal Reaction Momentum and win opposed Hacking to cancel command/condition, not its damage.",
       "cost": "4+2§",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 73,
@@ -20708,19 +21167,26 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "loadoutConditional": false,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "ALEPH source: SHIELD-2; Supportware Long; T2.",
         "proposed": "Require verified defensive program effect, target and duration; no generic shield bonus assigned.",
-        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)"
+        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)",
+        "resolution": "Standard Action protect connected system within 60 ft until next turn. Reaction to hostile command imposing Controlled (Hack): spend normal Reaction Momentum and win opposed Hacking to cancel command/condition, not its damage.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Ammunition",
       "name": "Ki-rin Ammo X",
       "brief": "Licensed nonlethal tracking ammunition used in Shentang's regulated Ki-rin hunts.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: On successful hit with compatible training/tracking weapon, target carries a detectable tracking tag for X months or until tag removed (Tech or Medicine D2). Nonlethal, no HP damage; tracking requires compatible sensor access.",
+      "mechanic": "Choose Rank I–III for tracking duration; compatible weapon only.",
       "rarity": "Variable",
       "weight": "Light",
       "cost": "3+X§ (Reload); T(X)",
@@ -20732,13 +21198,40 @@ window.INFINITY_DATA = {
       "sourcePage": 81,
       "sourceProfile": "Source table: Ki-rin X (Ammo Type).",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Rank I–III / ammunition",
         "original": "A damaging hit painlessly tags the target for X months; official tracking sensors can follow the tag. Nonlethal; target becomes Marked for X months. Restriction X.",
         "proposed": "On successful hit with compatible training/tracking weapon, target carries a detectable tracking tag for X months or until tag removed (Tech or Medicine D2). Nonlethal, no HP damage; tracking requires compatible sensor access.",
-        "locator": "Yu Jing • 81 (unverified)"
+        "locator": "Yu Jing • 81 (unverified)",
+        "resolution": "Choose Rank I–III for tracking duration; compatible weapon only.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      },
+      "v82Config": {
+        "kind": "rank",
+        "options": [
+          {
+            "value": "1",
+            "label": "Rank I",
+            "mechanic": "Compatible tracking ammunition; hit tags target for 1 month(s) or until Medicine/Tech D2 removes tag. No HP damage; compatible scanner required."
+          },
+          {
+            "value": "2",
+            "label": "Rank II",
+            "mechanic": "Compatible tracking ammunition; hit tags target for 2 month(s) or until Medicine/Tech D2 removes tag. No HP damage; compatible scanner required."
+          },
+          {
+            "value": "3",
+            "label": "Rank III",
+            "mechanic": "Compatible tracking ammunition; hit tags target for 3 month(s) or until Medicine/Tech D2 removes tag. No HP damage; compatible scanner required."
+          }
+        ]
+      }
     },
     {
       "type": "Weapon",
@@ -20963,7 +21456,7 @@ window.INFINITY_DATA = {
       "type": "Armour",
       "name": "Krab Gauntlet, VaNk",
       "brief": "Sourcebook Nomad gauntlet catalogue entry.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Integrated fictional launcher uses approved Panzerfaust weapon profile; no separate full armour pool. Confirm ammunition and action rules first.",
+      "mechanic": "Integrated Panzerfaust (6d6, two loaded shots, existing Anti-Material rule). +1d20 long-range BS with it. Tech D1 Standard Action reload; Brawn below 12 causes D+1 Agility tests while worn. No pooled Armour.",
       "rarity": "",
       "weight": "",
       "cost": "9+2§",
@@ -20975,13 +21468,21 @@ window.INFINITY_DATA = {
       "sourcePage": 77,
       "sourceRestriction": "3 (Nomads 2)",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table: Arm soak 3; BTS 1; heavy armour and Panzerfaust.",
         "proposed": "Integrated fictional launcher uses approved Panzerfaust weapon profile; no separate full armour pool. Confirm ammunition and action rules first.",
-        "locator": "Nomads • catalogue locator p77 (not individually reverified unless noted)"
+        "locator": "Nomads • catalogue locator p77 (not individually reverified unless noted)",
+        "resolution": "Integrated Panzerfaust (6d6, two loaded shots, existing Anti-Material rule). +1d20 long-range BS with it. Tech D1 Standard Action reload; Brawn below 12 causes D+1 Agility tests while worn. No pooled Armour.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      },
+      "armourAutomation": false
     },
     {
       "type": "Weapon",
@@ -21051,7 +21552,7 @@ window.INFINITY_DATA = {
       "category": "Augmentation",
       "subtype": "Biograft Implant",
       "brief": "Implant with lethal biochemical contingency",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Verify exact biological function and compatibility; no automatic enhancement proposed until source checked.",
+      "mechanic": "GM-controlled Cube 2.0 anti-compromise safeguard. When compromised, GM may isolate Cube from network/backups; record consequence narratively. No automatic injury, death or combat bonus.",
       "cost": "+§",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 72,
@@ -21061,13 +21562,20 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "loadoutConditional": false,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "ALEPH source: Aug; biograft implant.",
         "proposed": "Verify exact biological function and compatibility; no automatic enhancement proposed until source checked.",
-        "locator": "ALEPH • catalogue locator p72 (not individually reverified unless noted)"
+        "locator": "ALEPH • catalogue locator p72 (not individually reverified unless noted)",
+        "resolution": "GM-controlled Cube 2.0 anti-compromise safeguard. When compromised, GM may isolate Cube from network/backups; record consequence narratively. No automatic injury, death or combat bonus.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Facility",
@@ -21344,9 +21852,9 @@ window.INFINITY_DATA = {
       "type": "Armour",
       "name": "Lizard Suit",
       "brief": "Sourcebook Nomad combat armour catalogue entry.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed Light Armour (5). Verify any source-specific protective/mobility qualities before release; pooled Armour replaces location soak.",
+      "mechanic": "Light Armour 5. Integrated holdout pistol and knife use existing profiles if recorded; no extra slots/attacks. Incoming Firewall damage +1 while relying on suit filters.",
       "rarity": "",
-      "weight": "",
+      "weight": "Light",
       "cost": "7+3§",
       "category": "Armour",
       "subtype": "Combat Armour",
@@ -21356,13 +21864,21 @@ window.INFINITY_DATA = {
       "sourcePage": 77,
       "sourceRestriction": "3 (Nomads 2)",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table: Soak Head 2, Torso 2, Arms 1, Legs 1.",
         "proposed": "Proposed Light Armour (5). Verify any source-specific protective/mobility qualities before release; pooled Armour replaces location soak.",
-        "locator": "Nomads • catalogue locator p77 (not individually reverified unless noted)"
+        "locator": "Nomads • catalogue locator p77 (not individually reverified unless noted)",
+        "resolution": "Light Armour 5. Integrated holdout pistol and knife use existing profiles if recorded; no extra slots/attacks. Incoming Firewall damage +1 while relying on suit filters.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      },
+      "armourAutomation": true
     },
     {
       "type": "Beacon",
@@ -21440,7 +21956,7 @@ window.INFINITY_DATA = {
       "type": "Clothing",
       "name": "Long Jehans",
       "brief": "Long Ariadnan garment with concealed protective construction.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed concealed Light Armour 5 only if full outfit qualifies; otherwise clothing with D+1 to discover integrated protection. Verify source and prevent double armour.",
+      "mechanic": "Concealed clothing: D+1 to find small item hidden in lining. No full Armour pool or extra slot.",
       "rarity": "Common",
       "weight": "Light",
       "cost": "4+2§",
@@ -21452,19 +21968,27 @@ window.INFINITY_DATA = {
       "sourcePage": 63,
       "sourceRestriction": "1",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source tool entry: Hidden Armour 1.",
         "proposed": "Proposed concealed Light Armour 5 only if full outfit qualifies; otherwise clothing with D+1 to discover integrated protection. Verify source and prevent double armour.",
-        "locator": "Ariadna • catalogue locator p63 (source PDF unavailable)"
+        "locator": "Ariadna • catalogue locator p63 (source PDF unavailable)",
+        "resolution": "Concealed clothing: D+1 to find small item hidden in lining. No full Armour pool or extra slot.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      },
+      "armourAutomation": false
     },
     {
       "type": "Recorder",
       "name": "Loudcast Box X",
       "brief": "A dissident recording device that sends an old-tech high-power radio livestream across several kilometres.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Choose rank X=1–3 at manufacture, set range 3 km and duration Xd20 rounds. Record or transmit accessible material to compatible receivers; D−1 Tech to establish broadcast. Not a general Hacking bonus.",
+      "mechanic": "Choose Rank I–III for broadcast duration.",
       "rarity": "Variable",
       "weight": "Light",
       "cost": "X+1§",
@@ -21475,13 +21999,40 @@ window.INFINITY_DATA = {
       "source": "Infinity RPG — Yu Jing Faction Book",
       "sourcePage": 82,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Configurable / broadcast",
         "original": "Recorder X. Broadcasts to everyone within 3 km and lasts Xd20 rounds, where X is the maker's Tech Expertise. Crafting requires a Part and Tech D2 (D1 if previously built). Restriction X+1 (Dissident 1).",
         "proposed": "Choose rank X=1–3 at manufacture, set range 3 km and duration Xd20 rounds. Record or transmit accessible material to compatible receivers; D−1 Tech to establish broadcast. Not a general Hacking bonus.",
-        "locator": "Yu Jing • 82 (unverified)"
+        "locator": "Yu Jing • 82 (unverified)",
+        "resolution": "Choose Rank I–III for broadcast duration.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      },
+      "v82Config": {
+        "kind": "rank",
+        "options": [
+          {
+            "value": "1",
+            "label": "Rank I",
+            "mechanic": "Tech D1 establish public broadcast within 3 km; duration 1d20 rounds. Record/transmit accessible material. No general Hacking bonus."
+          },
+          {
+            "value": "2",
+            "label": "Rank II",
+            "mechanic": "Tech D1 establish public broadcast within 3 km; duration 2d20 rounds. Record/transmit accessible material. No general Hacking bonus."
+          },
+          {
+            "value": "3",
+            "label": "Rank III",
+            "mechanic": "Tech D1 establish public broadcast within 3 km; duration 3d20 rounds. Record/transmit accessible material. No general Hacking bonus."
+          }
+        ]
+      }
     },
     {
       "type": "Armour",
@@ -21525,7 +22076,7 @@ window.INFINITY_DATA = {
       "type": "Vehicle Module",
       "name": "Lunar Dragon Module X",
       "brief": "A 12-metre modular passenger and hospitality section for a lunar dragon vehicle.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Choose approved module purpose (passenger, medical, workshop, storage). Passenger module capacity recorded 1–40 by GM; medical or workshop module grants +1d20 relevant Medicine or Tech while operating inside. Record module cost/capacity in vehicle workshop, not loadout.",
+      "mechanic": "Garage only; choose purpose. Passenger capacity 1–40 recorded; medical/workshop +1d20 relevant Medicine/Tech inside; storage no numerical bonus.",
       "rarity": "Variable",
       "weight": "Heavy",
       "cost": "10+X§; T(X)",
@@ -21536,21 +22087,32 @@ window.INFINITY_DATA = {
       "source": "Infinity RPG — Yu Jing Faction Book",
       "sourcePage": 83,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Configuration / vehicle workshop",
         "original": "Scale 3, Speed 2, Strength 10(+1), Armour 2, BTS 4, Impact 2+4§. Capacity 1–40 depending on selected amenities; modular architecture accepts facilities, weapons, armour, booths, stages, and other upgrades. Restriction X+1 (Yu Jing X).",
         "proposed": "Choose approved module purpose (passenger, medical, workshop, storage). Passenger module capacity recorded 1–40 by GM; medical or workshop module grants +1d20 relevant Medicine or Tech while operating inside. Record module cost/capacity in vehicle workshop, not loadout.",
-        "locator": "Yu Jing • 83 (unverified)"
+        "locator": "Yu Jing • 83 (unverified)",
+        "resolution": "Garage only; choose purpose. Passenger capacity 1–40 recorded; medical/workshop +1d20 relevant Medicine/Tech inside; storage no numerical bonus.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      },
+      "v82Config": {
+        "kind": "custom",
+        "prompt": "Record passenger (capacity 1–40), medical, workshop or storage module and garage assignment."
+      }
     },
     {
       "type": "Armour",
       "name": "MaiSa Armour",
       "brief": "Sourcebook Nomad combat armour catalogue entry.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed Light Armour (5), integrated approved Jump Pack and Grip Pads effects (no stacking). Confirm flight and item eligibility from source.",
+      "mechanic": "Light Armour 5; integrated grip pads and jump pack. +1d20 and 1 bonus Momentum on successful Pilot in freefall or Extraplanetary in zero-g if Agility 12+. No duplicate mobility bonus.",
       "rarity": "",
-      "weight": "",
+      "weight": "Light",
       "cost": "7+3§",
       "category": "Armour",
       "subtype": "Combat Armour",
@@ -21560,13 +22122,21 @@ window.INFINITY_DATA = {
       "sourcePage": 77,
       "sourceRestriction": "3 (Nomads 1)",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table: Soak 1/2/2/1; BTS 2; Combat Jump Pack, Grip Pads.",
         "proposed": "Proposed Light Armour (5), integrated approved Jump Pack and Grip Pads effects (no stacking). Confirm flight and item eligibility from source.",
-        "locator": "Nomads • catalogue locator p77 (not individually reverified unless noted)"
+        "locator": "Nomads • catalogue locator p77 (not individually reverified unless noted)",
+        "resolution": "Light Armour 5; integrated grip pads and jump pack. +1d20 and 1 bonus Momentum on successful Pilot in freefall or Extraplanetary in zero-g if Agility 12+. No duplicate mobility bonus.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      },
+      "armourAutomation": true
     },
     {
       "rarity": "",
@@ -21881,7 +22451,7 @@ window.INFINITY_DATA = {
       "type": "Resource",
       "name": "Mess",
       "brief": "Sourcebook Nomad drug catalogue entry.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Fictional consumable; retain unavailable pending source-specific effects, duration and drawbacks. Do not invent a stimulant benefit.",
+      "mechanic": "Fictional one-use downtime consumable: recover 1d6 Mental Stress; until next long rest +1d20 Observation and D+2 on other Intelligence-based tests. No repeat use.",
       "rarity": "",
       "weight": "",
       "cost": "3+1§",
@@ -21893,19 +22463,26 @@ window.INFINITY_DATA = {
       "sourcePage": 78,
       "sourceRestriction": "3 (Nomads 1)",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table: Source drug, p. 78.",
         "proposed": "Fictional consumable; retain unavailable pending source-specific effects, duration and drawbacks. Do not invent a stimulant benefit.",
-        "locator": "Nomads • catalogue locator p78 (not individually reverified unless noted)"
+        "locator": "Nomads • catalogue locator p78 (not individually reverified unless noted)",
+        "resolution": "Fictional one-use downtime consumable: recover 1d6 Mental Stress; until next long rest +1d20 Observation and D+2 on other Intelligence-based tests. No repeat use.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Weapon",
       "name": "Mgomo Tube (BS)",
       "brief": "Sourcebook Nomad ranged weapon catalogue entry.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed 5d6 BS 60 ft maximum, two hands, one use. Stun on successful hit for 1 Momentum only if confirmed in source conversion.",
+      "mechanic": "BS 60 ft, 5d6, two hands, single use; spend 1 Momentum on hit to inflict Restrained or Stunned, not both.",
       "rarity": "",
       "weight": "",
       "cost": "4+2§",
@@ -21917,14 +22494,21 @@ window.INFINITY_DATA = {
       "sourcePage": 78,
       "sourceRestriction": "3 (Nomads 2, Corregidor 1)",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table: C/M 1+5§, 2H, Burst 1, GOO ammo; Disposable, Stun.",
         "proposed": "Proposed 5d6 BS 60 ft maximum, two hands, one use. Stun on successful hit for 1 Momentum only if confirmed in source conversion.",
-        "locator": "Nomads • catalogue locator p78 (not individually reverified unless noted)"
+        "locator": "Nomads • catalogue locator p78 (not individually reverified unless noted)",
+        "resolution": "BS 60 ft, 5d6, two hands, single use; spend 1 Momentum on hit to inflict Restrained or Stunned, not both.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
       "v82RandomEligible": false,
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Utility",
@@ -21982,7 +22566,7 @@ window.INFINITY_DATA = {
       "type": "Vehicle",
       "name": "Mílù Hovercycle X",
       "brief": "An amphibious motorcycle-style hovercraft popular around Penglai's coastlines.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Choose X=1–3 chassis size in garage. Amphibious vehicle; passengers ignore movement-related test penalty while cruising; evasive Pilot tests D+1. Preserve existing source profile as GM reference; vehicle speed, Structure and impact need verified garage profile before use.",
+      "mechanic": "Garage vehicle only; choose chassis Rank I–III; use configured profile.",
       "rarity": "Variable",
       "weight": "Heavy",
       "cost": "9+X§; T2",
@@ -21993,13 +22577,40 @@ window.INFINITY_DATA = {
       "source": "Infinity RPG — Yu Jing Faction Book",
       "sourcePage": 83,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Vehicle configuration",
         "original": "Scale X−1, Speed 2, Strength 8+X, Armour 2, BTS 2, Impact 1+2X§. Smooth Ride removes Hasty Piloting Difficulty penalties for passengers but makes Evasive Action Reactions +1 Difficulty. Restriction X (Yu Jing 1).",
         "proposed": "Choose X=1–3 chassis size in garage. Amphibious vehicle; passengers ignore movement-related test penalty while cruising; evasive Pilot tests D+1. Preserve existing source profile as GM reference; vehicle speed, Structure and impact need verified garage profile before use.",
-        "locator": "Yu Jing • 83 (unverified)"
+        "locator": "Yu Jing • 83 (unverified)",
+        "resolution": "Garage vehicle only; choose chassis Rank I–III; use configured profile.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      },
+      "v82Config": {
+        "kind": "rank",
+        "options": [
+          {
+            "value": "1",
+            "label": "Rank I",
+            "mechanic": "Garage chassis rank 1; amphibious, one rider/passenger, movement 60 ft, Structure 9, Armour 5, Firewall 8. Passengers ignore cruising movement penalty; evasive Pilot D+1."
+          },
+          {
+            "value": "2",
+            "label": "Rank II",
+            "mechanic": "Garage chassis rank 2; amphibious, one rider/passenger, movement 60 ft, Structure 10, Armour 5, Firewall 8. Passengers ignore cruising movement penalty; evasive Pilot D+1."
+          },
+          {
+            "value": "3",
+            "label": "Rank III",
+            "mechanic": "Garage chassis rank 3; amphibious, one rider/passenger, movement 60 ft, Structure 11, Armour 5, Firewall 8. Passengers ignore cruising movement penalty; evasive Pilot D+1."
+          }
+        ]
+      }
     },
     {
       "type": "Weapon",
@@ -22037,7 +22648,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Mk12 Rifle (BS)",
       "brief": "Ariadnan rifle capable of using H-12 ammunition.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed 5d6 BS 60 ft, two hands; verify H-12 and Salvo conditions before release.",
+      "mechanic": "BS 60 ft, 5d6, two hands. H-12 Ammo applies; spend 1 Momentum on hit to inflict Prone instead of ammo damage bonus.",
       "rarity": "Rare",
       "weight": "Medium",
       "cost": "7+3§",
@@ -22049,18 +22660,25 @@ window.INFINITY_DATA = {
       "sourcePage": 62,
       "sourceRestriction": "3",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source profile: Range M; 2+5§; Burst 3; 2H; H-12 ammunition; Salvo (Knockdown).",
         "proposed": "Proposed 5d6 BS 60 ft, two hands; verify H-12 and Salvo conditions before release.",
-        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)"
+        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)",
+        "resolution": "BS 60 ft, 5d6, two hands. H-12 Ammo applies; spend 1 Momentum on hit to inflict Prone instead of ammo damage bonus.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
       "v82RandomEligible": false,
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "rarity": "",
-      "weight": "",
+      "weight": "Heavy",
       "loadoutConditional": false,
       "source": "Infinity RPG — PanOceania Faction Book",
       "sourceFile": "MUH050224 Infinity RPG - PanOceania Faction Book.pdf",
@@ -22068,7 +22686,7 @@ window.INFINITY_DATA = {
       "type": "Armour",
       "name": "Mobility Armour",
       "brief": "Omnia Research combat armour for highly trained Father-Knights.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed Heavy Armour 15; preserve mobility eligibility pending exact source check, no automatic skill grants or self-repair invented.",
+      "mechanic": "Heavy Armour 15. D+2 Acrobatics unless Agility 13+, Brawn 12+ and three Acrobatics Talents. Tech D1 during rest repairs damaged Armour normally; no automatic recovery.",
       "cost": "10+3§",
       "tariff": "T3 (no tariff for Military Orders)",
       "maintenance": "3",
@@ -22077,15 +22695,22 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "sourcePage": 71,
       "sourceRestriction": "4 (PanOceania 3, Military Orders 2)",
-      "armourAutomation": false,
+      "armourAutomation": true,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source profile: Armour Soak Head 3 / Torso 4 / Arms 2 / Legs 3; BTS 3; Exoskeleton 1, Kinematika, Self-Repairing. If the wearer lacks at least three Acrobatics Talents, Agility 13+, and Brawn 12+, Acrobatics tests suffer +3 Complication Range.",
         "proposed": "Proposed Heavy Armour 15; preserve mobility eligibility pending exact source check, no automatic skill grants or self-repair invented.",
-        "locator": "PanOceania • catalogue locator p71 (not individually reverified unless noted)"
+        "locator": "PanOceania • catalogue locator p71 (not individually reverified unless noted)",
+        "resolution": "Heavy Armour 15. D+2 Acrobatics unless Agility 13+, Brawn 12+ and three Acrobatics Talents. Tech D1 during rest repairs damaged Armour normally; no automatic recovery.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Weapon",
@@ -22123,7 +22748,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Molotok (BS)",
       "brief": "Mid-range AP automatic weapon with a high rate of fire.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed 5d6 BS 60 ft, two hands; verify AP and spread qualities before release.",
+      "mechanic": "BS 60 ft, 5d6, two hands, ignore 2 Armour. Spend 1 Momentum on hit for 2d6 to one additional target in approved small area.",
       "rarity": "Uncommon",
       "weight": "Medium",
       "cost": "7+2§",
@@ -22135,14 +22760,21 @@ window.INFINITY_DATA = {
       "sourcePage": 62,
       "sourceRestriction": "2",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source profile: Range M; 1+5§; Burst 3; 2H; AP; Spread 2; Unsubtle.",
         "proposed": "Proposed 5d6 BS 60 ft, two hands; verify AP and spread qualities before release.",
-        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)"
+        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)",
+        "resolution": "BS 60 ft, 5d6, two hands, ignore 2 Armour. Spend 1 Momentum on hit for 2d6 to one additional target in approved small area.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
       "v82RandomEligible": false,
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Weapon",
@@ -22240,7 +22872,7 @@ window.INFINITY_DATA = {
       "category": "Tool",
       "subtype": "Fabrication Tool",
       "brief": "Sophotect personalised rapid fabrication kit",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Facility or service only until source function and configuration are verified; no personal equipment bonus.",
+      "mechanic": "Portable fabrication kit. Once per encounter 2 bonus Momentum on successful Medicine or Tech using active tools. Parts required for fabrication; Tech D4 removes security lock. No extra revival or slots.",
       "cost": "20",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 73,
@@ -22250,13 +22882,20 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "loadoutConditional": false,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "ALEPH source: Comms.",
         "proposed": "Facility or service only until source function and configuration are verified; no personal equipment bonus.",
-        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)"
+        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)",
+        "resolution": "Portable fabrication kit. Once per encounter 2 bonus Momentum on successful Medicine or Tech using active tools. Parts required for fabrication; Tech D4 removes security lock. No extra revival or slots.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Credential",
@@ -22511,7 +23150,7 @@ window.INFINITY_DATA = {
       "category": "Augmentation",
       "subtype": "Silk Implant",
       "brief": "Substrate for concurrent distributed consciousness",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed +1d20 Analysis once per encounter when coordinating multiple linked data streams; no extra action. Confirm source mechanics first.",
+      "mechanic": "Cube 2.0 posthuman adaptation. After GM-recorded installation/acclimation, D−2 Discipline to resist resurrection dysmorphia; ignore sheut-shredding narrative hazard. No extra action or recovery.",
       "cost": "7+6§",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 72,
@@ -22521,13 +23160,20 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "loadoutConditional": false,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "ALEPH source: Aug, Comms, Neural.",
         "proposed": "Proposed +1d20 Analysis once per encounter when coordinating multiple linked data streams; no extra action. Confirm source mechanics first.",
-        "locator": "ALEPH • catalogue locator p72 (not individually reverified unless noted)"
+        "locator": "ALEPH • catalogue locator p72 (not individually reverified unless noted)",
+        "resolution": "Cube 2.0 posthuman adaptation. After GM-recorded installation/acclimation, D−2 Discipline to resist resurrection dysmorphia; ignore sheut-shredding narrative hazard. No extra action or recovery.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Augmentation",
@@ -22639,7 +23285,7 @@ window.INFINITY_DATA = {
       "type": "Tool",
       "name": "Naught (1 day’s dose)",
       "brief": "Sourcebook Nomad resource catalogue entry.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed fictional one-day protective service: reduce Firewall damage by 1 once per encounter; verify source naught effects and incompatibilities before release.",
+      "mechanic": "Fictional daily service: once per encounter reduce incoming Firewall damage by 1 (minimum 0). No stacking with monthly subscription.",
       "rarity": "",
       "weight": "",
       "cost": "1+3§",
@@ -22651,19 +23297,26 @@ window.INFINITY_DATA = {
       "sourcePage": 79,
       "sourceRestriction": "2 (Illicit 0, Nomads 1)",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table: Comms; per-day Naught service.",
         "proposed": "Proposed fictional one-day protective service: reduce Firewall damage by 1 once per encounter; verify source naught effects and incompatibilities before release.",
-        "locator": "Nomads • catalogue locator p79 (not individually reverified unless noted)"
+        "locator": "Nomads • catalogue locator p79 (not individually reverified unless noted)",
+        "resolution": "Fictional daily service: once per encounter reduce incoming Firewall damage by 1 (minimum 0). No stacking with monthly subscription.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Tool",
       "name": "Naughties (1 month)",
       "brief": "Sourcebook Nomad resource catalogue entry.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: As daily Naught while one-month service active; no stacking with daily dose. Source effects/maintenance must be reconciled first.",
+      "mechanic": "Fictional monthly service: while active once per encounter reduce incoming Firewall damage by 1. No stacking with daily Naught.",
       "rarity": "",
       "weight": "",
       "cost": "1+6§",
@@ -22675,13 +23328,20 @@ window.INFINITY_DATA = {
       "sourcePage": 79,
       "sourceRestriction": "3 (Illicit 1, Nomads 1)",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table: Comms; source monthly service.",
         "proposed": "As daily Naught while one-month service active; no stacking with daily dose. Source effects/maintenance must be reconciled first.",
-        "locator": "Nomads • catalogue locator p79 (not individually reverified unless noted)"
+        "locator": "Nomads • catalogue locator p79 (not individually reverified unless noted)",
+        "resolution": "Fictional monthly service: while active once per encounter reduce incoming Firewall damage by 1. No stacking with daily Naught.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Suite",
@@ -22897,7 +23557,7 @@ window.INFINITY_DATA = {
       "type": "Augmentation",
       "name": "Neurocinetics Augmentation",
       "brief": "Sourcebook Nomad cybernetic full-body catalogue entry.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed +1d20 on a permitted defensive Reaction once per round; normal Momentum cost. Confirm exact source effect and trade-offs first.",
+      "mechanic": "Minor Action toggle. While active once per round reduce Warfare Reaction Momentum cost by 1 (minimum 0); suffer 1d6 HP after using reduction. No extra action or free Talent.",
       "rarity": "",
       "weight": "",
       "cost": "8+2§",
@@ -22909,13 +23569,20 @@ window.INFINITY_DATA = {
       "sourcePage": 77,
       "sourceRestriction": "4 (Nomads 2)",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table: Source enhanced neural-motor augmentation.",
         "proposed": "Proposed +1d20 on a permitted defensive Reaction once per round; normal Momentum cost. Confirm exact source effect and trade-offs first.",
-        "locator": "Nomads • catalogue locator p77 (not individually reverified unless noted)"
+        "locator": "Nomads • catalogue locator p77 (not individually reverified unless noted)",
+        "resolution": "Minor Action toggle. While active once per round reduce Warfare Reaction Momentum cost by 1 (minimum 0); suffer 1d6 HP after using reduction. No extra action or free Talent.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Drug",
@@ -23014,7 +23681,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Nomad Spear X (CC)",
       "brief": "Sourcebook Nomad melee weapon catalogue entry.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: CC reach 10 ft, 4d6 damage, two hands. Choose X=0–3 distinct mods at purchase: throw (BS 30 ft), armour-piercing (ignore 2 Armour), stun (spend 1 Momentum on hit), tether (Athletics D1 retrieve thrown spear), toxic (spend 1 Momentum to inflict Poisoned). Mod effects do not stack duplicates.",
+      "mechanic": "CC 10 ft, 4d6, two hands; thrown BS 30 ft. Choose 0–3 distinct mods: concealed (D+1 detection), guided (D−1 BS marked target), piercing (ignore 2 Armour), tether (Athletics D1 retrieve), toxic (spend 1 Momentum inflict Poisoned).",
       "rarity": "",
       "weight": "",
       "cost": "3+2X§",
@@ -23026,14 +23693,26 @@ window.INFINITY_DATA = {
       "sourcePage": 78,
       "sourceRestriction": "X−1",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Configurable weapon, X modifications",
         "original": "Source table: Melee 1+4§, 2H; Extended Reach, Vicious 1, variable added features.",
         "proposed": "CC reach 10 ft, 4d6 damage, two hands. Choose X=0–3 distinct mods at purchase: throw (BS 30 ft), armour-piercing (ignore 2 Armour), stun (spend 1 Momentum on hit), tether (Athletics D1 retrieve thrown spear), toxic (spend 1 Momentum to inflict Poisoned). Mod effects do not stack duplicates.",
-        "locator": "Nomads • 73"
+        "locator": "Nomads • 73",
+        "resolution": "CC 10 ft, 4d6, two hands; thrown BS 30 ft. Choose 0–3 distinct mods: concealed (D+1 detection), guided (D−1 BS marked target), piercing (ignore 2 Armour), tether (Athletics D1 retrieve), toxic (spend 1 Momentum inflict Poisoned).",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
       "v82RandomEligible": false,
-      "attackSkill": "CC"
+      "attackSkill": "CC",
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      },
+      "v82Config": {
+        "kind": "custom",
+        "prompt": "Record 0–3 distinct mods: concealed, guided, piercing, tether, toxic."
+      },
+      "alternateAttackSkill": "BS"
     },
     {
       "type": "AR Program",
@@ -23057,7 +23736,7 @@ window.INFINITY_DATA = {
       "category": "Hacking Device",
       "subtype": "UPGRADE",
       "brief": "Close supportware program",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Verify program target and suppression effect; no generic Firewall protection until confirmed.",
+      "mechanic": "Standard Action activate: neural-linked targets within 60 ft make Discipline D2 or suffer Blinded for 2 rounds in affected quantronic environment. Allies not exempt.",
       "cost": "11+3§",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 73,
@@ -23067,13 +23746,20 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "loadoutConditional": false,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "ALEPH source: UPGRADE; Supportware Close; T3.",
         "proposed": "Verify program target and suppression effect; no generic Firewall protection until confirmed.",
-        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)"
+        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)",
+        "resolution": "Standard Action activate: neural-linked targets within 60 ft make Discipline D2 or suffer Blinded for 2 rounds in affected quantronic environment. Allies not exempt.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Countermeasure",
@@ -23182,7 +23868,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Ojotnik (BS)",
       "brief": "Powerful Rodinan hunting and marksman rifle.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed 6d6 BS 60 ft, two hands; verify weapon-specific qualities before release.",
+      "mechanic": "BS 60 ft, 6d6, two hands, ignore 2 Armour; non-hackable.",
       "rarity": "Legendary",
       "weight": "Heavy",
       "cost": "10+3§",
@@ -23194,14 +23880,21 @@ window.INFINITY_DATA = {
       "sourcePage": 62,
       "sourceRestriction": "5",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source profile: Range M; 1+6§; Burst 2; Unwieldy; AP; Unforgiving 3.",
         "proposed": "Proposed 6d6 BS 60 ft, two hands; verify weapon-specific qualities before release.",
-        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)"
+        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)",
+        "resolution": "BS 60 ft, 6d6, two hands, ignore 2 Armour; non-hackable.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
       "v82RandomEligible": false,
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Vehicle",
@@ -23223,7 +23916,7 @@ window.INFINITY_DATA = {
       "type": "Resource",
       "name": "Old Steely",
       "brief": "Sourcebook Nomad drug catalogue entry.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Do not assign a numerical benefit before verifying source effect, duration and drawback. Narrative item unavailable for routine purchase pending review.",
+      "mechanic": "Fictional consumable once per long rest: +2d20 Awareness or Willpower tests for one scene; at scene end suffer 2d6 Mental Stress.",
       "rarity": "",
       "weight": "",
       "cost": "2+2§",
@@ -23235,13 +23928,20 @@ window.INFINITY_DATA = {
       "sourcePage": 78,
       "sourceRestriction": "2 (Nomads 1)",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table: Source drug, p. 78.",
         "proposed": "Do not assign a numerical benefit before verifying source effect, duration and drawback. Narrative item unavailable for routine purchase pending review.",
-        "locator": "Nomads • catalogue locator p78 (not individually reverified unless noted)"
+        "locator": "Nomads • catalogue locator p78 (not individually reverified unless noted)",
+        "resolution": "Fictional consumable once per long rest: +2d20 Awareness or Willpower tests for one scene; at scene end suffer 2d6 Mental Stress.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Camouflage",
@@ -23380,7 +24080,7 @@ window.INFINITY_DATA = {
       "type": "Ammunition",
       "name": "Palad Khik Ammo",
       "brief": "Jopok/Yu Jing heavy grenade and mounted-weapon ammunition type.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Compatible fictional ammo, proposed 4d6 on success using approved game template; verify range and special effect.",
+      "mechanic": "Compatible launcher only: successful BS attack uses small area template and 4d6 instead of base profile. Single use.",
       "rarity": "",
       "weight": "Light",
       "cost": "2 + cost of Reload",
@@ -23393,13 +24093,20 @@ window.INFINITY_DATA = {
       "sourceRestriction": "3 (Jopok 1, Yu Jing 2)",
       "sourceProfile": "Source table name: Palad Khik (Ammo Type).",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table profile: Range C, M, or L depending on weapon; 2+4§; Burst 1; 2H or Mounted; Heavy/Grenades; Disposable, Indiscriminate (Close), Munition, Speculative Fire.",
         "proposed": "Compatible fictional ammo, proposed 4d6 on success using approved game template; verify range and special effect.",
-        "locator": "Yu Jing • catalogue locator p82 (source PDF unavailable)"
+        "locator": "Yu Jing • catalogue locator p82 (source PDF unavailable)",
+        "resolution": "Compatible launcher only: successful BS attack uses small area template and 4d6 instead of base profile. Single use.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Weapon",
@@ -23476,7 +24183,7 @@ window.INFINITY_DATA = {
       "type": "Companion",
       "name": "Pet X (tiny/small/large)",
       "brief": "Ariadnan companion animal, rated by size and rarity.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Select tiny, small or large and one role (scout, tracker, companion). Once per encounter +1d20 relevant Observation, Survival or Animal Handling when trained pet assists within 30 ft. GM assigns movement/HP; no independent attack profile unless separately approved.",
+      "mechanic": "Choose size and role. Once per encounter +1d20 Observation (scout), Survival (tracker) or Animal Handling (companion) when assisting within 30 ft. GM records pet tracks; no independent attack.",
       "rarity": "Common",
       "weight": "Light",
       "cost": "Rating-based",
@@ -23488,13 +24195,24 @@ window.INFINITY_DATA = {
       "sourcePage": 63,
       "sourceRestriction": "1",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Size configuration",
         "original": "Source item supports tiny, small and large pets with rating-based cost and Maintenance; animal statistics are handled by the GM.",
         "proposed": "Select tiny, small or large and one role (scout, tracker, companion). Once per encounter +1d20 relevant Observation, Survival or Animal Handling when trained pet assists within 30 ft. GM assigns movement/HP; no independent attack profile unless separately approved.",
-        "locator": "Ariadna • 63 (unverified)"
+        "locator": "Ariadna • 63 (unverified)",
+        "resolution": "Choose size and role. Once per encounter +1d20 Observation (scout), Survival (tracker) or Animal Handling (companion) when assisting within 30 ft. GM records pet tracks; no independent attack.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      },
+      "v82Config": {
+        "kind": "custom",
+        "prompt": "Record tiny/small/large and scout/tracker/companion role."
+      }
     },
     {
       "type": "Tool",
@@ -23797,7 +24515,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Portable Autocannon (BS)",
       "brief": "Rodinan man-portable heavy weapon designed for Apex ammunition.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed 6d6 BS long range, heavy two-hand/mounted; non-hackable. Verify Apex ammo and requirements.",
+      "mechanic": "BS long range, 6d6, mounted or two hands; ignore 3 Armour against vehicles/objects; non-hackable.",
       "rarity": "Rare",
       "weight": "Heavy",
       "cost": "9+4§",
@@ -23809,14 +24527,21 @@ window.INFINITY_DATA = {
       "sourcePage": 62,
       "sourceRestriction": "3",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source profile: Range L; 1+6§; Burst 2; Unwieldy; Apex ammunition; Non-Hackable.",
         "proposed": "Proposed 6d6 BS long range, heavy two-hand/mounted; non-hackable. Verify Apex ammo and requirements.",
-        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)"
+        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)",
+        "resolution": "BS long range, 6d6, mounted or two hands; ignore 3 Armour against vehicles/objects; non-hackable.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
       "v82RandomEligible": false,
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Tool",
@@ -24014,23 +24739,30 @@ window.INFINITY_DATA = {
       "category": "Lhost",
       "subtype": "Lhost",
       "brief": "Source physical Lhost template; 3 Life Points",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Use existing ALEPH proxy host setup only; reconcile body template before release.",
+      "mechanic": "Host body reference, not portable. Proxy Mk.1 i-Lhost is selected during GM-supervised resurrection or transfer; record body identity and use existing Host / Heritage rules. No separate inventory Rating, Armour or recovery grant.",
       "cost": "12+7§",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 72,
       "sourceRestriction": "4 (ALEPH 3)",
       "rarity": "",
       "weight": "",
-      "loadoutEligible": true,
+      "loadoutEligible": false,
       "loadoutConditional": true,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "ALEPH source: TARIFF T2; Maintenance 1; body statistics must use Chapter 6 template.",
         "proposed": "Use existing ALEPH proxy host setup only; reconcile body template before release.",
-        "locator": "ALEPH • catalogue locator p72 (not individually reverified unless noted)"
+        "locator": "ALEPH • catalogue locator p72 (not individually reverified unless noted)",
+        "resolution": "Host body reference, not portable. Proxy Mk.1 i-Lhost is selected during GM-supervised resurrection or transfer; record body identity and use existing Host / Heritage rules. No separate inventory Rating, Armour or recovery grant.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "name": "Proxy Mk.2 i-Lhost",
@@ -24038,23 +24770,30 @@ window.INFINITY_DATA = {
       "category": "Lhost",
       "subtype": "Lhost",
       "brief": "Source physical Lhost template; 3 Life Points",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Host setup only; verify profile and compatibility, no extra skill grants.",
+      "mechanic": "Host body reference, not portable. Proxy Mk.2 i-Lhost is selected during GM-supervised resurrection or transfer; record body identity and use existing Host / Heritage rules. No separate inventory Rating, Armour or recovery grant.",
       "cost": "12+7§",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 72,
       "sourceRestriction": "5 (ALEPH 3)",
       "rarity": "",
       "weight": "",
-      "loadoutEligible": true,
+      "loadoutEligible": false,
       "loadoutConditional": true,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "ALEPH source: TARIFF T3; Maintenance 2; body statistics must use Chapter 6 template.",
         "proposed": "Host setup only; verify profile and compatibility, no extra skill grants.",
-        "locator": "ALEPH • catalogue locator p72 (not individually reverified unless noted)"
+        "locator": "ALEPH • catalogue locator p72 (not individually reverified unless noted)",
+        "resolution": "Host body reference, not portable. Proxy Mk.2 i-Lhost is selected during GM-supervised resurrection or transfer; record body identity and use existing Host / Heritage rules. No separate inventory Rating, Armour or recovery grant.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "name": "Proxy Mk.3 i-Lhost",
@@ -24062,23 +24801,30 @@ window.INFINITY_DATA = {
       "category": "Lhost",
       "subtype": "Lhost",
       "brief": "Source physical Lhost template; 3 Life Points",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Host setup only; verify profile and compatibility, no extra skill grants.",
+      "mechanic": "Host body reference, not portable. Proxy Mk.3 i-Lhost is selected during GM-supervised resurrection or transfer; record body identity and use existing Host / Heritage rules. No separate inventory Rating, Armour or recovery grant.",
       "cost": "11+8§",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 72,
       "sourceRestriction": "5 (ALEPH 3)",
       "rarity": "",
       "weight": "",
-      "loadoutEligible": true,
+      "loadoutEligible": false,
       "loadoutConditional": true,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "ALEPH source: TARIFF T2; Maintenance 3; body statistics must use Chapter 6 template.",
         "proposed": "Host setup only; verify profile and compatibility, no extra skill grants.",
-        "locator": "ALEPH • catalogue locator p72 (not individually reverified unless noted)"
+        "locator": "ALEPH • catalogue locator p72 (not individually reverified unless noted)",
+        "resolution": "Host body reference, not portable. Proxy Mk.3 i-Lhost is selected during GM-supervised resurrection or transfer; record body identity and use existing Host / Heritage rules. No separate inventory Rating, Armour or recovery grant.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "name": "Proxy Mk.4 i-Lhost",
@@ -24086,23 +24832,30 @@ window.INFINITY_DATA = {
       "category": "Lhost",
       "subtype": "Lhost",
       "brief": "Source physical Lhost template; 3 Life Points",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Host setup only; verify profile and compatibility, no extra skill grants.",
+      "mechanic": "Host body reference, not portable. Proxy Mk.4 i-Lhost is selected during GM-supervised resurrection or transfer; record body identity and use existing Host / Heritage rules. No separate inventory Rating, Armour or recovery grant.",
       "cost": "12+8§",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 72,
       "sourceRestriction": "5 (ALEPH 3)",
       "rarity": "",
       "weight": "",
-      "loadoutEligible": true,
+      "loadoutEligible": false,
       "loadoutConditional": true,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "ALEPH source: TARIFF T2; Maintenance 3; body statistics must use Chapter 6 template.",
         "proposed": "Host setup only; verify profile and compatibility, no extra skill grants.",
-        "locator": "ALEPH • catalogue locator p72 (not individually reverified unless noted)"
+        "locator": "ALEPH • catalogue locator p72 (not individually reverified unless noted)",
+        "resolution": "Host body reference, not portable. Proxy Mk.4 i-Lhost is selected during GM-supervised resurrection or transfer; record body identity and use existing Host / Heritage rules. No separate inventory Rating, Armour or recovery grant.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "name": "Proxy Mk.5 i-Lhost",
@@ -24110,23 +24863,30 @@ window.INFINITY_DATA = {
       "category": "Lhost",
       "subtype": "Lhost",
       "brief": "Source physical Lhost template; 3 Life Points",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Host setup only; verify profile and compatibility, no extra skill grants.",
+      "mechanic": "Host body reference, not portable. Proxy Mk.5 i-Lhost is selected during GM-supervised resurrection or transfer; record body identity and use existing Host / Heritage rules. No separate inventory Rating, Armour or recovery grant.",
       "cost": "12+8§",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 72,
       "sourceRestriction": "4 (ALEPH 3)",
       "rarity": "",
       "weight": "",
-      "loadoutEligible": true,
+      "loadoutEligible": false,
       "loadoutConditional": true,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "ALEPH source: TARIFF T2; Maintenance 2; body statistics must use Chapter 6 template.",
         "proposed": "Host setup only; verify profile and compatibility, no extra skill grants.",
-        "locator": "ALEPH • catalogue locator p72 (not individually reverified unless noted)"
+        "locator": "ALEPH • catalogue locator p72 (not individually reverified unless noted)",
+        "resolution": "Host body reference, not portable. Proxy Mk.5 i-Lhost is selected during GM-supervised resurrection or transfer; record body identity and use existing Host / Heritage rules. No separate inventory Rating, Armour or recovery grant.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Suite",
@@ -24726,7 +25486,7 @@ window.INFINITY_DATA = {
       "type": "Vehicle",
       "name": "Rippa Board X",
       "brief": "Varunan submersible aquatic sled/surfboard with scalable performance.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Aquatic sled, 1 rider; +Xd20 Acrobatics on stunts, +(X−1)d20 Pilot around obstacles, no stack. Record speed/Structure trade-off in workshop after vehicle-stat review; not personal loadout.",
+      "mechanic": "Garage only; choose Rank I–III and configured tracks. No personal Armour.",
       "cost": "6+X§",
       "tariff": "T(X)",
       "category": "Other Item",
@@ -24735,13 +25495,40 @@ window.INFINITY_DATA = {
       "sourcePage": 73,
       "sourceRestriction": "X",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Rank I–III / garage",
         "original": "Exposed (+2§ Cover), Submersible, Watercraft. Scale 0; Speed X+1; Brawn 9; Structure 7-X; Firewall 5; Armour 1; BTS X; Passenger 1; Impact 1+3§ Knockdown; no Hard Points. Gear 2 Oxygen Loads, Recorder, Locational Beacon. Grants X bonus Momentum to Acrobatics stunts and X-1 bonus Momentum to Piloting around obstacles; Agility below 9+X suffers +X Complication Range.",
         "proposed": "Aquatic sled, 1 rider; +Xd20 Acrobatics on stunts, +(X−1)d20 Pilot around obstacles, no stack. Record speed/Structure trade-off in workshop after vehicle-stat review; not personal loadout.",
-        "locator": "PanOceania • 73"
+        "locator": "PanOceania • 73",
+        "resolution": "Garage only; choose Rank I–III and configured tracks. No personal Armour.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      },
+      "v82Config": {
+        "kind": "rank",
+        "options": [
+          {
+            "value": "1",
+            "label": "Rank I",
+            "mechanic": "Garage aquatic sled, one rider, movement 45 ft, Structure 6, Firewall 5, Armour 5. +1d20 Acrobatics stunts; +0d20 Pilot obstacles. Agility below 10: D+1 on those tests."
+          },
+          {
+            "value": "2",
+            "label": "Rank II",
+            "mechanic": "Garage aquatic sled, one rider, movement 60 ft, Structure 5, Firewall 5, Armour 5. +2d20 Acrobatics stunts; +1d20 Pilot obstacles. Agility below 11: D+1 on those tests."
+          },
+          {
+            "value": "3",
+            "label": "Rank III",
+            "mechanic": "Garage aquatic sled, one rider, movement 75 ft, Structure 4, Firewall 5, Armour 5. +3d20 Acrobatics stunts; +2d20 Pilot obstacles. Agility below 12: D+1 on those tests."
+          }
+        ]
+      }
     },
     {
       "type": "Mobility Gear",
@@ -24769,7 +25556,7 @@ window.INFINITY_DATA = {
       "type": "Container",
       "name": "Rucksack X",
       "brief": "Rugged Ariadnan pack with upgraded communications/location features at higher ratings.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: All ranks carry ordinary gear; II and III include a Locational Beacon. Rank III allows reroll one failed Survival d20 once per encounter when retrieving packed survival gear. No automatic extra equipment slots.",
+      "mechanic": "Choose Rank I–III; no extra slots.",
       "rarity": "Common",
       "weight": "Medium",
       "cost": "6 + X§",
@@ -24781,19 +25568,46 @@ window.INFINITY_DATA = {
       "sourcePage": 63,
       "sourceRestriction": "1",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Rank I–III",
         "original": "Source table: Comms; rating 2–3 includes a Locational Beacon. Cost 6+X§.",
         "proposed": "All ranks carry ordinary gear; II and III include a Locational Beacon. Rank III allows reroll one failed Survival d20 once per encounter when retrieving packed survival gear. No automatic extra equipment slots.",
-        "locator": "Ariadna • 63 (unverified)"
+        "locator": "Ariadna • 63 (unverified)",
+        "resolution": "Choose Rank I–III; no extra slots.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      },
+      "v82Config": {
+        "kind": "rank",
+        "options": [
+          {
+            "value": "1",
+            "label": "Rank I",
+            "mechanic": "Ordinary gear within normal slots."
+          },
+          {
+            "value": "2",
+            "label": "Rank II",
+            "mechanic": "Ordinary gear within normal slots. Includes locational beacon."
+          },
+          {
+            "value": "3",
+            "label": "Rank III",
+            "mechanic": "Ordinary gear within normal slots. Includes locational beacon. Once per encounter reroll one failed Survival die retrieving packed survival gear."
+          }
+        ]
+      }
     },
     {
       "type": "Remote",
       "name": "Rui Shi Remote",
       "brief": "A fast Yu Jing hunter-killer remote with advanced optics, repeater support, and integrated Spitfire.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Remote workshop profile; preserve tracks as recorded, require verified movement/weapon and control rules. No portable item bonus.",
+      "mechanic": "Remote workshop/reference. Structure 12, Firewall 10, Resolve 8, Armour 0; repeater and Spitfire use existing profiles; control required.",
       "rarity": "Very Rare",
       "weight": "Heavy",
       "cost": "12+4§; T2; Maintenance 4",
@@ -24804,13 +25618,20 @@ window.INFINITY_DATA = {
       "source": "Infinity RPG — Yu Jing Faction Book",
       "sourcePage": 82,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source profile: Firewall 10, Resolve 8, Structure 12, Armour 0. Carries a high-grade repeater and Spitfire; gains improved Security/Morale when actively controlled and can move to Long range rapidly. Restriction 4 (Yu Jing 3).",
         "proposed": "Remote workshop profile; preserve tracks as recorded, require verified movement/weapon and control rules. No portable item bonus.",
-        "locator": "Yu Jing • catalogue locator p82 (source PDF unavailable)"
+        "locator": "Yu Jing • catalogue locator p82 (source PDF unavailable)",
+        "resolution": "Remote workshop/reference. Structure 12, Firewall 10, Resolve 8, Armour 0; repeater and Spitfire use existing profiles; control required.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Augmentation",
@@ -25167,7 +25988,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Sgian Dubh (CC)",
       "brief": "Compact Caledonian Teseum blade worn as a discreet fighting knife.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed CC 5 ft, 3d6 one hand; D+2 to discover while concealed, non-hackable; verify other qualities.",
+      "mechanic": "CC 5 ft, 3d6, one hand; D+2 to discover while concealed, non-hackable.",
       "rarity": "Uncommon",
       "weight": "Light",
       "cost": "3+1§",
@@ -25179,14 +26000,21 @@ window.INFINITY_DATA = {
       "sourcePage": 62,
       "sourceRestriction": "2",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source profile: Melee; 1+3§; 1H; Concealed 2; Non-Hackable; Subtle 2; Unforgiving 1.",
         "proposed": "Proposed CC 5 ft, 3d6 one hand; D+2 to discover while concealed, non-hackable; verify other qualities.",
-        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)"
+        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)",
+        "resolution": "CC 5 ft, 3d6, one hand; D+2 to discover while concealed, non-hackable.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
       "v82RandomEligible": false,
-      "attackSkill": "CC"
+      "attackSkill": "CC",
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Kit",
@@ -25468,29 +26296,36 @@ window.INFINITY_DATA = {
       "category": "Lhost",
       "subtype": "Lhost",
       "brief": "Source physical Lhost template; 3 Life Points",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Host selection only; require verified Chapter 6 profile, not portable item.",
+      "mechanic": "Host body reference, not portable. Skaði Lhost is selected during GM-supervised resurrection or transfer; record body identity and use existing Host / Heritage rules. No separate inventory Rating, Armour or recovery grant.",
       "cost": "11+6§",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 72,
       "sourceRestriction": "3",
       "rarity": "",
       "weight": "",
-      "loadoutEligible": true,
+      "loadoutEligible": false,
       "loadoutConditional": true,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "ALEPH source: TARIFF T1; Maintenance 1; body statistics must use Chapter 6 template.",
         "proposed": "Host selection only; require verified Chapter 6 profile, not portable item.",
-        "locator": "ALEPH • catalogue locator p72 (not individually reverified unless noted)"
+        "locator": "ALEPH • catalogue locator p72 (not individually reverified unless noted)",
+        "resolution": "Host body reference, not portable. Skaði Lhost is selected during GM-supervised resurrection or transfer; record body identity and use existing Host / Heritage rules. No separate inventory Rating, Armour or recovery grant.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Augmentation",
       "name": "Skeletal Reinforcement X",
       "brief": "A full-body cybernetic reinforcement that laces the skeleton with high-strength smart materials.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed +X permanent Brawn subject to sheet maximum and child-skill propagation. Unarmed attacks gain +Xd6 damage; no separate Armour pool. Surgical installation required; mutually exclusive with incompatible full-body augments.",
+      "mechanic": "Choose Rank I–III at surgery; Brawn increase propagates to subskills; highest Brawn augmentation only.",
       "rarity": "Variable",
       "weight": "Medium",
       "cost": "8+X§; T1; Maintenance 1",
@@ -25501,19 +26336,46 @@ window.INFINITY_DATA = {
       "source": "Infinity RPG — Yu Jing Faction Book",
       "sourcePage": 81,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Rank I–III / augmentation",
         "original": "Adds +X Brawn, Internal Armour Soak 1 to all locations, and +X§ damage to unarmed strikes. Detectable by Observation D3, Close Combat D2, or Medicine D1. Restriction X.",
         "proposed": "Proposed +X permanent Brawn subject to sheet maximum and child-skill propagation. Unarmed attacks gain +Xd6 damage; no separate Armour pool. Surgical installation required; mutually exclusive with incompatible full-body augments.",
-        "locator": "Yu Jing • 81 (unverified)"
+        "locator": "Yu Jing • 81 (unverified)",
+        "resolution": "Choose Rank I–III at surgery; Brawn increase propagates to subskills; highest Brawn augmentation only.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      },
+      "v82Config": {
+        "kind": "rank",
+        "options": [
+          {
+            "value": "1",
+            "label": "Rank I",
+            "mechanic": "Surgical installation: +1 Brawn and corresponding subskill Ratings, subject to main Rating cap; +1d6 unarmed damage. No pooled Armour; highest Brawn augmentation only."
+          },
+          {
+            "value": "2",
+            "label": "Rank II",
+            "mechanic": "Surgical installation: +2 Brawn and corresponding subskill Ratings, subject to main Rating cap; +2d6 unarmed damage. No pooled Armour; highest Brawn augmentation only."
+          },
+          {
+            "value": "3",
+            "label": "Rank III",
+            "mechanic": "Surgical installation: +3 Brawn and corresponding subskill Ratings, subject to main Rating cap; +3d6 unarmed damage. No pooled Armour; highest Brawn augmentation only."
+          }
+        ]
+      }
     },
     {
       "type": "Weapon",
       "name": "Slag-cannon (BS)",
       "brief": "Sourcebook Nomad ranged weapon catalogue entry.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed 5d6 BS, long range, two hands; armour penetration and fire effects require source-to-house-rule conversion first.",
+      "mechanic": "BS long range in vacuum, 30 ft in atmosphere; 5d6, two hands, ignore 2 Armour; spend 1 Momentum on hit to inflict Burned. Tech D1 Standard Action reload with resource.",
       "rarity": "",
       "weight": "",
       "cost": "2+5§",
@@ -25525,14 +26387,21 @@ window.INFINITY_DATA = {
       "sourcePage": 78,
       "sourceRestriction": "2 (Nomads 1)",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table: C/M/L/E 2+5§, 2H; Anti-Materiel 1, Improvised 1, Incendiary 2, Piercing 2.",
         "proposed": "Proposed 5d6 BS, long range, two hands; armour penetration and fire effects require source-to-house-rule conversion first.",
-        "locator": "Nomads • catalogue locator p78 (not individually reverified unless noted)"
+        "locator": "Nomads • catalogue locator p78 (not individually reverified unless noted)",
+        "resolution": "BS long range in vacuum, 30 ft in atmosphere; 5d6, two hands, ignore 2 Armour; spend 1 Momentum on hit to inflict Burned. Tech D1 Standard Action reload with resource.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
       "v82RandomEligible": false,
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Resource",
@@ -25561,7 +26430,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Slammer (Ammo Type) (CC)",
       "brief": "Sourcebook Nomad melee weapon catalogue entry.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed CC 5 ft, 4d6 one-hand weapon; select approved ammunition mode; hold until mode-specific qualities and single-use limitation verified.",
+      "mechanic": "CC 5 ft, 4d6, one hand, disposable. Choose Normal (no extra effect), AP (ignore 2 Armour), or T2 (+1d6); no area or nonlethal ammo.",
       "rarity": "",
       "weight": "",
       "cost": "1+Reload cost",
@@ -25573,14 +26442,21 @@ window.INFINITY_DATA = {
       "sourcePage": 78,
       "sourceRestriction": "3 (Illicit 1, Nomads 2)",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table: Melee 1+4§, 1H; Disposable, Improvised 1, Subtle 1, Unforgiving 1; ammunition-dependent qualities.",
         "proposed": "Proposed CC 5 ft, 4d6 one-hand weapon; select approved ammunition mode; hold until mode-specific qualities and single-use limitation verified.",
-        "locator": "Nomads • catalogue locator p78 (not individually reverified unless noted)"
+        "locator": "Nomads • catalogue locator p78 (not individually reverified unless noted)",
+        "resolution": "CC 5 ft, 4d6, one hand, disposable. Choose Normal (no extra effect), AP (ignore 2 Armour), or T2 (+1d6); no area or nonlethal ammo.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
       "v82RandomEligible": false,
-      "attackSkill": "CC"
+      "attackSkill": "CC",
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Charge",
@@ -25625,7 +26501,7 @@ window.INFINITY_DATA = {
       "category": "Weapon",
       "subtype": "Ranged Weapon",
       "brief": "Smart-guided grenade launcher",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed 5d6 fictional BS 60 ft max, guided mode; convert Unforgiving and area effects before release.",
+      "mechanic": "BS 60 ft, 5d6, small area template; active Comms required. D−1 when guided by allied marker; no dumb mode.",
       "cost": "8+2§",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 73,
@@ -25635,14 +26511,21 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "loadoutConditional": false,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "ALEPH source: Range M; Damage 2+5§; Guided, Speculative Fire, Unforgiving 1.",
         "proposed": "Proposed 5d6 fictional BS 60 ft max, guided mode; convert Unforgiving and area effects before release.",
-        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)"
+        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)",
+        "resolution": "BS 60 ft, 5d6, small area template; active Comms required. D−1 when guided by allied marker; no dumb mode.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
       "v82RandomEligible": false,
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Weapon",
@@ -25670,7 +26553,7 @@ window.INFINITY_DATA = {
       "category": "Weapon",
       "subtype": "Ranged Weapon",
       "brief": "Smart-integrated MULTI sidearm",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed 4d6 BS 30 ft, one hand; select approved ammo mode; confirm quality conversions.",
+      "mechanic": "BS 30 ft, 4d6, one hand; Normal, AP (ignore 2 Armour), or Nonlethal (Mental Stress instead of HP). +1d20 with active integrated guidance; one mode.",
       "cost": "5+2§",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 73,
@@ -25680,14 +26563,21 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "loadoutConditional": false,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "ALEPH source: Range R/C; Damage 1+4§; Expert 1, Light MULTI, Vicious 1.",
         "proposed": "Proposed 4d6 BS 30 ft, one hand; select approved ammo mode; confirm quality conversions.",
-        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)"
+        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)",
+        "resolution": "BS 30 ft, 4d6, one hand; Normal, AP (ignore 2 Armour), or Nonlethal (Mental Stress instead of HP). +1d20 with active integrated guidance; one mode.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
       "v82RandomEligible": false,
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Weapon",
@@ -25715,7 +26605,7 @@ window.INFINITY_DATA = {
       "category": "Weapon",
       "subtype": "Ranged Weapon",
       "brief": "Smart-integrated long-range MULTI rifle",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed 6d6 BS long range, two hands; guided/quality mechanics require review.",
+      "mechanic": "BS long range, 6d6, two hands; Normal, AP (ignore 2 Armour), or Anti-Material (ignore 3 Armour against vehicle/object). D−1 against target marked by allied guidance.",
       "cost": "9+2§",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 73,
@@ -25725,14 +26615,21 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "loadoutConditional": false,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "ALEPH source: Range L; Damage 1+6§; Guided, Expert 1, Unforgiving 2.",
         "proposed": "Proposed 6d6 BS long range, two hands; guided/quality mechanics require review.",
-        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)"
+        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)",
+        "resolution": "BS long range, 6d6, two hands; Normal, AP (ignore 2 Armour), or Anti-Material (ignore 3 Armour against vehicle/object). D−1 against target marked by allied guidance.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
       "v82RandomEligible": false,
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Weapon",
@@ -26024,7 +26921,7 @@ window.INFINITY_DATA = {
       "category": "Hacking Device",
       "subtype": "CLAW-3",
       "brief": "Anti-Geist program",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Program targets connected Geists only. Confirm exact attack damage and special effect before enabling.",
+      "mechanic": "Standard Action Hacking D2 against connected Geist: isolate until owner succeeds on Hacking D2 or encounter ends. No assistance while isolated; no HP/Firewall damage.",
       "cost": "2+2§",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 73,
@@ -26034,13 +26931,20 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "loadoutConditional": false,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "ALEPH source: CLAW-3, Targets Geists; T4.",
         "proposed": "Program targets connected Geists only. Confirm exact attack damage and special effect before enabling.",
-        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)"
+        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)",
+        "resolution": "Standard Action Hacking D2 against connected Geist: isolate until owner succeeds on Hacking D2 or encounter ends. No assistance while isolated; no HP/Firewall damage.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Weapon",
@@ -26097,9 +27001,9 @@ window.INFINITY_DATA = {
       "type": "Armour",
       "name": "Spektr Armour",
       "brief": "Sourcebook Nomad combat armour catalogue entry.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed Light Armour 5 with functioning TO camouflage enabling approved Cammo - TO Trait when acquired; no automatic Trait purchase or regeneration. Verify repair mechanics.",
+      "mechanic": "Light Armour 5. Functioning camouflage D−2 Stealth against visual/thermal surveillance. Tech D1 during rest repairs normally. No free Trait or repeated Armour refill.",
       "rarity": "",
-      "weight": "",
+      "weight": "Light",
       "cost": "9+6§",
       "category": "Armour",
       "subtype": "Combat Armour",
@@ -26109,13 +27013,21 @@ window.INFINITY_DATA = {
       "sourcePage": 77,
       "sourceRestriction": "5 (Nomads 4, Tunguska 3)",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table: Soak 1/1/1/1, BTS 3; Concealed 2, Self-Repairing, TO Camo.",
         "proposed": "Proposed Light Armour 5 with functioning TO camouflage enabling approved Cammo - TO Trait when acquired; no automatic Trait purchase or regeneration. Verify repair mechanics.",
-        "locator": "Nomads • catalogue locator p77 (not individually reverified unless noted)"
+        "locator": "Nomads • catalogue locator p77 (not individually reverified unless noted)",
+        "resolution": "Light Armour 5. Functioning camouflage D−2 Stealth against visual/thermal surveillance. Tech D1 during rest repairs normally. No free Trait or repeated Armour refill.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      },
+      "armourAutomation": true
     },
     {
       "rarity": "",
@@ -26226,49 +27138,63 @@ window.INFINITY_DATA = {
       "type": "Remote",
       "name": "Sputnik, Lunokhod",
       "brief": "Sourcebook Nomad remote catalogue entry.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Move to vehicle/remote workshop; require approved Structure, Firewall, movement and integrated weapon profiles before operational use.",
+      "mechanic": "Remote workshop/reference. Assault/route-clearance remote with approved Electric Pulse, Heavy Shotgun and Heavy Flamethrower profiles. GM records tracks/controller; no personal bonus.",
       "rarity": "",
       "weight": "",
       "cost": "10+3§",
       "category": "Remote",
       "subtype": "Remote",
-      "loadoutEligible": true,
+      "loadoutEligible": false,
       "loadoutConditional": false,
       "source": "Infinity RPG — Nomads Faction Book",
       "sourcePage": 78,
       "sourceRestriction": "4 (Nomads 2)",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table: Nomad combat-support Remote; see source Remote profile.",
         "proposed": "Move to vehicle/remote workshop; require approved Structure, Firewall, movement and integrated weapon profiles before operational use.",
-        "locator": "Nomads • catalogue locator p78 (not individually reverified unless noted)"
+        "locator": "Nomads • catalogue locator p78 (not individually reverified unless noted)",
+        "resolution": "Remote workshop/reference. Assault/route-clearance remote with approved Electric Pulse, Heavy Shotgun and Heavy Flamethrower profiles. GM records tracks/controller; no personal bonus.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Remote",
       "name": "Sputnik, Tsyklon",
       "brief": "Sourcebook Nomad remote catalogue entry.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Remote workshop only; require verified Structure, Firewall, repeater and compatible weapon profiles. No automatic extra attacks.",
+      "mechanic": "Remote workshop/reference. Mobile repeater/precision platform; use approved fitted weapon profile, GM-recorded tracks and remote control. No extra attacks.",
       "rarity": "",
       "weight": "",
       "cost": "10+2§",
       "category": "Remote",
       "subtype": "Remote",
-      "loadoutEligible": true,
+      "loadoutEligible": false,
       "loadoutConditional": false,
       "source": "Infinity RPG — Nomads Faction Book",
       "sourcePage": 78,
       "sourceRestriction": "4 (Nomads 2)",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table: Nomad repeater/suppression Remote; see source Remote profile.",
         "proposed": "Remote workshop only; require verified Structure, Firewall, repeater and compatible weapon profiles. No automatic extra attacks.",
-        "locator": "Nomads • catalogue locator p78 (not individually reverified unless noted)"
+        "locator": "Nomads • catalogue locator p78 (not individually reverified unless noted)",
+        "resolution": "Remote workshop/reference. Mobile repeater/precision platform; use approved fitted weapon profile, GM-recorded tracks and remote control. No extra attacks.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "rarity": "",
@@ -26408,7 +27334,7 @@ window.INFINITY_DATA = {
       "type": "Armour",
       "name": "Strides",
       "brief": "Restricted skeletal exoskeletons used for rapid transport and extra muscle.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed separate mobility gear, no additive armour pool; verify Brawn and movement before converting to fixed feet and main-skill bonus.",
+      "mechanic": "Mobility exoskeleton, no pooled Armour. +1d20 Athletics lifting/moving heavy loads; once per round move extra 15 ft as Minor Action while powered. No permanent Brawn grant.",
       "cost": "6+2§",
       "tariff": "T2",
       "maintenance": "2",
@@ -26419,13 +27345,20 @@ window.INFINITY_DATA = {
       "sourceRestriction": "3 (PanOceania 1)",
       "armourAutomation": false,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source profile: Armour Soak Head 0 / Torso 0 / Arms 1 / Legs 2; BTS 1; Exoskeleton 1, Heavy Armour. Grants Superhuman Brawn 1 and lets the wearer move to a zone within Long range as a Minor Action.",
         "proposed": "Proposed separate mobility gear, no additive armour pool; verify Brawn and movement before converting to fixed feet and main-skill bonus.",
-        "locator": "PanOceania • catalogue locator p75 (not individually reverified unless noted)"
+        "locator": "PanOceania • catalogue locator p75 (not individually reverified unless noted)",
+        "resolution": "Mobility exoskeleton, no pooled Armour. +1d20 Athletics lifting/moving heavy loads; once per round move extra 15 ft as Minor Action while powered. No permanent Brawn grant.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "name": "Striptape",
@@ -26909,7 +27842,7 @@ window.INFINITY_DATA = {
       "type": "Hacking Program",
       "name": "SWORD-1 Fritz",
       "brief": "Sourcebook Nomad sword 1 catalogue entry.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed 4d6 Firewall damage on successful Hacking attack; confirm source nonlethal/alternate effects before release.",
+      "mechanic": "Hacking, device range, 4d6 Firewall against neural target. Spend 1 Momentum on hit to inflict Stunned or Blinded for one round. No HP damage.",
       "rarity": "",
       "weight": "",
       "cost": "3+4§",
@@ -26921,19 +27854,26 @@ window.INFINITY_DATA = {
       "sourcePage": 79,
       "sourceRestriction": "3 (Nomads 2, Tunguska 1)",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table: Damage 1+4§; Nonlethal, Piercing 1, Vicious 1; added effects per source.",
         "proposed": "Proposed 4d6 Firewall damage on successful Hacking attack; confirm source nonlethal/alternate effects before release.",
-        "locator": "Nomads • catalogue locator p79 (not individually reverified unless noted)"
+        "locator": "Nomads • catalogue locator p79 (not individually reverified unless noted)",
+        "resolution": "Hacking, device range, 4d6 Firewall against neural target. Spend 1 Momentum on hit to inflict Stunned or Blinded for one round. No HP damage.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Program",
       "name": "SWORD-1 Horrorshow X",
       "brief": "An Otaku Brain Blast variant that synchronises disturbing sensory material with adrenaline dumps.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: On successful Hacking attack against neural-linked target, deal (3+X)d6 Firewall damage. Spend 2 Momentum instead to deal same Mental Stress damage, not both. Target must use neural equipment.",
+      "mechanic": "Choose Rank I–III; neural-linked target only.",
       "rarity": "Variable",
       "weight": "Light",
       "cost": "4+X§; T(X)",
@@ -26944,13 +27884,40 @@ window.INFINITY_DATA = {
       "source": "Infinity RPG — Yu Jing Faction Book",
       "sourcePage": 82,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Rank I–III / program",
         "original": "Damage X+3§; Piercing 1, Vicious 1. Neural targets only. For 2 Momentum, deal mental damage with Terrifying X and Grievous instead of quantronic damage; bonus damage uses Personality. Restriction X (Otaku X−1).",
         "proposed": "On successful Hacking attack against neural-linked target, deal (3+X)d6 Firewall damage. Spend 2 Momentum instead to deal same Mental Stress damage, not both. Target must use neural equipment.",
-        "locator": "Yu Jing • 82 (unverified)"
+        "locator": "Yu Jing • 82 (unverified)",
+        "resolution": "Choose Rank I–III; neural-linked target only.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      },
+      "v82Config": {
+        "kind": "rank",
+        "options": [
+          {
+            "value": "1",
+            "label": "Rank I",
+            "mechanic": "Hacking neural-linked target: 4d6 Firewall. Spend 2 Momentum instead to deal same Mental Stress damage, not both."
+          },
+          {
+            "value": "2",
+            "label": "Rank II",
+            "mechanic": "Hacking neural-linked target: 5d6 Firewall. Spend 2 Momentum instead to deal same Mental Stress damage, not both."
+          },
+          {
+            "value": "3",
+            "label": "Rank III",
+            "mechanic": "Hacking neural-linked target: 6d6 Firewall. Spend 2 Momentum instead to deal same Mental Stress damage, not both."
+          }
+        ]
+      }
     },
     {
       "type": "Program",
@@ -27024,7 +27991,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "T2 Boarding Shotgun (BS)",
       "brief": "Ariadnan boarding shotgun using normal shells or T2 slugs.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed BS 30 ft, 5d6, two hands; verify T2 mode effect before release.",
+      "mechanic": "BS 30 ft, 5d6, two hands. Normal shells small area or T2 slugs ignore 2 Armour and +1d6 against one target. Choose one; spend 1 Momentum on hit to inflict Prone.",
       "rarity": "Rare",
       "weight": "Medium",
       "cost": "8+1§",
@@ -27036,14 +28003,21 @@ window.INFINITY_DATA = {
       "sourcePage": 62,
       "sourceRestriction": "3",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source profile: Range C; 1+5§; Burst 1; 2H; Normal Shells/T2 Slugs; Knockdown; Medium MULTI.",
         "proposed": "Proposed BS 30 ft, 5d6, two hands; verify T2 mode effect before release.",
-        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)"
+        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)",
+        "resolution": "BS 30 ft, 5d6, two hands. Normal shells small area or T2 slugs ignore 2 Armour and +1d6 against one target. Choose one; spend 1 Momentum on hit to inflict Prone.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
       "v82RandomEligible": false,
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Ammunition",
@@ -27101,7 +28075,7 @@ window.INFINITY_DATA = {
       "type": "Load-Bearing Gear",
       "name": "Tactical Webbing",
       "brief": "Non-networked military webbing for ammunition and field equipment.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed non-hackable carrying rig; once per encounter draw one stored item as Free Action instead of Minor Action. No extra slots. Verify source.",
+      "mechanic": "Non-hackable carrying rig: once per encounter draw one stored item as Free Action instead of Minor Action; no extra slots.",
       "rarity": "Common",
       "weight": "Light",
       "cost": "5+1§",
@@ -27113,13 +28087,20 @@ window.INFINITY_DATA = {
       "sourcePage": 63,
       "sourceRestriction": "1",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table quality: Non-Hackable.",
         "proposed": "Proposed non-hackable carrying rig; once per encounter draw one stored item as Free Action instead of Minor Action. No extra slots. Verify source.",
-        "locator": "Ariadna • catalogue locator p63 (source PDF unavailable)"
+        "locator": "Ariadna • catalogue locator p63 (source PDF unavailable)",
+        "resolution": "Non-hackable carrying rig: once per encounter draw one stored item as Free Action instead of Minor Action; no extra slots.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Poison",
@@ -27143,7 +28124,7 @@ window.INFINITY_DATA = {
       "category": "Explosive Device",
       "subtype": "Grenade",
       "brief": "Communications-linked smoke grenade",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed 3d6 fictional BS area attack, smoke condition via approved template if verified; confirm source actual purpose before release.",
+      "mechanic": "BS 30 ft, single-use small template, 3d6 nonlethal Mental Stress on hit. Smoke obscures area one round; local distress alert. No HP damage.",
       "cost": "5+1§",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 72,
@@ -27153,13 +28134,20 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "loadoutConditional": false,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "ALEPH source: Damage 1+3§; Smoke 1; T1.",
         "proposed": "Proposed 3d6 fictional BS area attack, smoke condition via approved template if verified; confirm source actual purpose before release.",
-        "locator": "ALEPH • catalogue locator p72 (not individually reverified unless noted)"
+        "locator": "ALEPH • catalogue locator p72 (not individually reverified unless noted)",
+        "resolution": "BS 30 ft, single-use small template, 3d6 nonlethal Mental Stress on hit. Smoke obscures area one round; local distress alert. No HP damage.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Grenade",
@@ -27201,7 +28189,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Teseum Claws (CC)",
       "brief": "Teseum fighting claws used by Antipodes.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed CC 5 ft, 3d6, ignore 2 Armour; Antipode-only. Verify source and compatibility.",
+      "mechanic": "CC 5 ft, 3d6, one hand, ignore 2 Armour. Antipode only.",
       "rarity": "Legendary",
       "weight": "Light",
       "cost": "Special",
@@ -27213,14 +28201,21 @@ window.INFINITY_DATA = {
       "sourcePage": 62,
       "sourceRestriction": "5",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source profile: Melee; 1+3§; 1H; Piercing 2; Subtle 1; Vicious 2. Antipodes only.",
         "proposed": "Proposed CC 5 ft, 3d6, ignore 2 Armour; Antipode-only. Verify source and compatibility.",
-        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)"
+        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)",
+        "resolution": "CC 5 ft, 3d6, one hand, ignore 2 Armour. Antipode only.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
       "v82RandomEligible": false,
-      "attackSkill": "CC"
+      "attackSkill": "CC",
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Weapon",
@@ -27266,7 +28261,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Teseum Hatchet (CC)",
       "brief": "Compact Teseum axe that combines armour penetration with a throwable profile.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed CC 5 ft or thrown BS 30 ft, 3d6, ignore 2 Armour; verify source.",
+      "mechanic": "CC 5 ft or thrown BS 30 ft, 3d6, one hand, ignore 2 Armour; non-hackable.",
       "rarity": "Rare",
       "weight": "Light",
       "cost": "4+2§",
@@ -27278,14 +28273,22 @@ window.INFINITY_DATA = {
       "sourcePage": 62,
       "sourceRestriction": "3",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source profile: Melee; 1+3§; 1H; Grievous; Non-Hackable; Piercing 2; Subtle 1; Thrown; Vicious 1.",
         "proposed": "Proposed CC 5 ft or thrown BS 30 ft, 3d6, ignore 2 Armour; verify source.",
-        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)"
+        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)",
+        "resolution": "CC 5 ft or thrown BS 30 ft, 3d6, one hand, ignore 2 Armour; non-hackable.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
       "v82RandomEligible": false,
-      "attackSkill": "CC"
+      "attackSkill": "CC",
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      },
+      "alternateAttackSkill": "BS"
     },
     {
       "type": "Weapon",
@@ -27308,7 +28311,7 @@ window.INFINITY_DATA = {
       "type": "Armour",
       "name": "TF Coat",
       "brief": "A reinforced Tokkō-fuku-style coat associated with bōsōzoku racers and later JSA motorcycle officers.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed Light Armour 5; D+1 to discover small item in coat, +1 Momentum on successful Command in appropriate recognized context once/encounter. Source unavailable.",
+      "mechanic": "Light Armour 5; D+1 to discover small concealed item. Once per encounter 1 bonus Momentum on successful Command with recognizing motorcycle unit.",
       "rarity": "Rare",
       "weight": "Light",
       "cost": "9+3§; T4; Maintenance 1",
@@ -27318,15 +28321,22 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
       "sourcePage": 81,
-      "armourAutomation": false,
+      "armourAutomation": true,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source profile: Head 0 / Torso 2 / Arms 2 / Legs 1; BTS 2; Hidden Armour 1. Broad pockets increase Difficulty to find concealed one-handed items by 1; gain +1 Momentum on Command tests with bōsōzoku/motorcycle units; Close Combat actions ignore Hasty/Flat Out penalties. Restriction 3 (Bōsōzoku 1, JSA 2, Yu Jing 4).",
         "proposed": "Proposed Light Armour 5; D+1 to discover small item in coat, +1 Momentum on successful Command in appropriate recognized context once/encounter. Source unavailable.",
-        "locator": "Yu Jing • catalogue locator p81 (source PDF unavailable)"
+        "locator": "Yu Jing • catalogue locator p81 (source PDF unavailable)",
+        "resolution": "Light Armour 5; D+1 to discover small concealed item. Once per encounter 1 bonus Momentum on successful Command with recognizing motorcycle unit.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Medical Facility",
@@ -27682,7 +28692,7 @@ window.INFINITY_DATA = {
       "type": "Resource",
       "name": "Toque-Farra Spines",
       "brief": "Sourcebook Nomad drug catalogue entry.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Fictional consumable; no bonus until source effect, duration and drawbacks verified.",
+      "mechanic": "Fictional single-use consumable. One scene +1d20 Observation by hearing; D+1 other sensory tests. Suffer 2d6 HP when used. No stacking.",
       "rarity": "",
       "weight": "",
       "cost": "1+3§",
@@ -27694,13 +28704,20 @@ window.INFINITY_DATA = {
       "sourcePage": 78,
       "sourceRestriction": "4 (Corregidor 1, Illicit 1, Nomads 2)",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table: Source drug, p. 78.",
         "proposed": "Fictional consumable; no bonus until source effect, duration and drawbacks verified.",
-        "locator": "Nomads • catalogue locator p78 (not individually reverified unless noted)"
+        "locator": "Nomads • catalogue locator p78 (not individually reverified unless noted)",
+        "resolution": "Fictional single-use consumable. One scene +1d20 Observation by hearing; D+1 other sensory tests. Suffer 2d6 HP when used. No stacking.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Utility",
@@ -27737,7 +28754,7 @@ window.INFINITY_DATA = {
       "type": "Sensor",
       "name": "Tracking Collar",
       "brief": "Field collar used to monitor or track animals/creatures.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed linked collar and scanner: D−1 Observation to locate registered wearer within sensor range; source unavailable.",
+      "mechanic": "Linked collar/scanner: D−1 Observation to locate registered wearer within 60 ft and sensor coverage; disabled link gives no benefit.",
       "rarity": "Common",
       "weight": "Light",
       "cost": "4+1§",
@@ -27749,13 +28766,20 @@ window.INFINITY_DATA = {
       "sourcePage": 63,
       "sourceRestriction": "1",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table quality: Comms.",
         "proposed": "Proposed linked collar and scanner: D−1 Observation to locate registered wearer within sensor range; source unavailable.",
-        "locator": "Ariadna • catalogue locator p63 (source PDF unavailable)"
+        "locator": "Ariadna • catalogue locator p63 (source PDF unavailable)",
+        "resolution": "Linked collar/scanner: D−1 Observation to locate registered wearer within 60 ft and sensor coverage; disabled link gives no benefit.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Vehicle",
@@ -27793,7 +28817,7 @@ window.INFINITY_DATA = {
       "type": "Remote Control",
       "name": "Traktor Mul Control Device",
       "brief": "Control interface for a Traktor Mul remote.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Enables remote control of compatible Traktor Mul; require verified remote profile and Pilot rules; no blanket skill bonus.",
+      "mechanic": "Standard Action use Pilot or Hacking to command compatible linked Traktor Mul within device range. No extra action or Rating.",
       "rarity": "Common",
       "weight": "Light",
       "cost": "4+2§",
@@ -27805,13 +28829,20 @@ window.INFINITY_DATA = {
       "sourcePage": 63,
       "sourceRestriction": "1",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table quality: Comms.",
         "proposed": "Enables remote control of compatible Traktor Mul; require verified remote profile and Pilot rules; no blanket skill bonus.",
-        "locator": "Ariadna • catalogue locator p63 (source PDF unavailable)"
+        "locator": "Ariadna • catalogue locator p63 (source PDF unavailable)",
+        "resolution": "Standard Action use Pilot or Hacking to command compatible linked Traktor Mul within device range. No extra action or Rating.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "AutoMediKit",
@@ -28007,7 +29038,7 @@ window.INFINITY_DATA = {
       "type": "Hacking Program",
       "name": "UPGRADE Fadeware",
       "brief": "Sourcebook Nomad upgrade catalogue entry.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed +1d20 Hacking to conceal own digital trail while installed; source duration/activation must be verified before release.",
+      "mechanic": "While installed, withdraw/disconnect from quantronic link as Minor Action. D+1 hostile Hacking specifically to maintain link/trap user. No generic Hacking bonus.",
       "rarity": "",
       "weight": "",
       "cost": "4+4§",
@@ -28019,13 +29050,20 @@ window.INFINITY_DATA = {
       "sourcePage": 79,
       "sourceRestriction": "4 (Nomads 2, Tunguska 1)",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table: Personal supportware; stealth/countermeasures per source.",
         "proposed": "Proposed +1d20 Hacking to conceal own digital trail while installed; source duration/activation must be verified before release.",
-        "locator": "Nomads • catalogue locator p79 (not individually reverified unless noted)"
+        "locator": "Nomads • catalogue locator p79 (not individually reverified unless noted)",
+        "resolution": "While installed, withdraw/disconnect from quantronic link as Minor Action. D+1 hostile Hacking specifically to maintain link/trap user. No generic Hacking bonus.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Hacking Upgrade",
@@ -28111,7 +29149,7 @@ window.INFINITY_DATA = {
       "type": "Hacking Program",
       "name": "UPGRADE Solifugae",
       "brief": "Sourcebook Nomad upgrade catalogue entry.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Do not release until actual supportware action, duration and target confirmed. No arbitrary universal Hacking bonus.",
+      "mechanic": "Standard Action Hacking D1: extend quantronic Observation range by 30 ft or one network segment until Firewall condition or disconnect; secured nodes still block access.",
       "rarity": "",
       "weight": "",
       "cost": "4+4§",
@@ -28123,19 +29161,26 @@ window.INFINITY_DATA = {
       "sourcePage": 79,
       "sourceRestriction": "4 (Nomads 2)",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source table: Personal supportware; see source description.",
         "proposed": "Do not release until actual supportware action, duration and target confirmed. No arbitrary universal Hacking bonus.",
-        "locator": "Nomads • catalogue locator p79 (not individually reverified unless noted)"
+        "locator": "Nomads • catalogue locator p79 (not individually reverified unless noted)",
+        "resolution": "Standard Action Hacking D1: extend quantronic Observation range by 30 ft or one network segment until Firewall condition or disconnect; secured nodes still block access.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Weapon",
       "name": "Uragan MRL (BS)",
       "brief": "Rodinan multiple-rocket launcher supporting normal, Hopak and Katyusha ammunition.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed mounted fictional BS 60 ft, 5d6 base, one approved mode at a time; source needed for Hopak/Katyusha modes.",
+      "mechanic": "BS 60 ft, mounted, Normal 5d6 or Hopak/Katyusha Ammo profile if loaded. One mode; non-hackable.",
       "rarity": "Rare",
       "weight": "Heavy",
       "cost": "9+3§",
@@ -28147,20 +29192,27 @@ window.INFINITY_DATA = {
       "sourcePage": 62,
       "sourceRestriction": "3",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source profile: Range M; 1+5§; Burst 3; Mounted; Normal/Hopak/Katyusha ammunition; Non-Hackable; Unsubtle.",
         "proposed": "Proposed mounted fictional BS 60 ft, 5d6 base, one approved mode at a time; source needed for Hopak/Katyusha modes.",
-        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)"
+        "locator": "Ariadna • catalogue locator p62 (source PDF unavailable)",
+        "resolution": "BS 60 ft, mounted, Normal 5d6 or Hopak/Katyusha Ammo profile if loaded. One mode; non-hackable.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
       "v82RandomEligible": false,
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Tool",
       "name": "USAriadnan Entrenching Tool, Custom X",
       "brief": "Customised USAriadnan entrenching tool upgraded with exotic materials.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: D−X Athletics or Tech to dig/fortify in suitable soil; if improvised CC weapon, 3d6 damage, ignore X Armour. Once per encounter generate X Heat to reroll one failed d20 on a relevant tool test; cannot cancel natural 20 automatically.",
+      "mechanic": "Choose Rank I–III for digging, improvised CC and Heat Reroll.",
       "rarity": "Common",
       "weight": "Medium",
       "cost": "(2+X) + (2+X)§",
@@ -28172,13 +29224,40 @@ window.INFINITY_DATA = {
       "sourcePage": 63,
       "sourceRestriction": "1",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Rank I–III / tool",
         "original": "Rating X adds Armoured X and Piercing X and reduces improvised-weapon complication range by X; source also permits cancelling the first X complications for X Heat each.",
         "proposed": "D−X Athletics or Tech to dig/fortify in suitable soil; if improvised CC weapon, 3d6 damage, ignore X Armour. Once per encounter generate X Heat to reroll one failed d20 on a relevant tool test; cannot cancel natural 20 automatically.",
-        "locator": "Ariadna • 63 (unverified)"
+        "locator": "Ariadna • 63 (unverified)",
+        "resolution": "Choose Rank I–III for digging, improvised CC and Heat Reroll.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      },
+      "v82Config": {
+        "kind": "rank",
+        "options": [
+          {
+            "value": "1",
+            "label": "Rank I",
+            "mechanic": "D−1 Athletics or Tech for digging/fortification. Improvised CC 5 ft, 3d6, ignore 1 Armour. Once per encounter generate 1 Heat to reroll one failed tool-test die."
+          },
+          {
+            "value": "2",
+            "label": "Rank II",
+            "mechanic": "D−2 Athletics or Tech for digging/fortification. Improvised CC 5 ft, 3d6, ignore 2 Armour. Once per encounter generate 2 Heat to reroll one failed tool-test die."
+          },
+          {
+            "value": "3",
+            "label": "Rank III",
+            "mechanic": "D−3 Athletics or Tech for digging/fortification. Improvised CC 5 ft, 3d6, ignore 3 Armour. Once per encounter generate 3 Heat to reroll one failed tool-test die."
+          }
+        ]
+      }
     },
     {
       "type": "Environment Suit",
@@ -28275,7 +29354,7 @@ window.INFINITY_DATA = {
       "type": "Reference",
       "name": "Vertexpert Journal",
       "brief": "Specialised technical journal",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Proposed +1d20 Education on a defined relevant research topic once per encounter with access; verify source function first.",
+      "mechanic": "Subscription to one academic topic: once per session +1d20 Education or Science on topic if relevant specialist Talent owned. Record topic.",
       "rarity": "",
       "weight": "",
       "cost": "5+1§",
@@ -28288,19 +29367,26 @@ window.INFINITY_DATA = {
       "sourcePage": 73,
       "sourceRestriction": "1",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "ALEPH source: Comms; T1; maintenance 1.",
         "proposed": "Proposed +1d20 Education on a defined relevant research topic once per encounter with access; verify source function first.",
-        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)"
+        "locator": "ALEPH • catalogue locator p73 (not individually reverified unless noted)",
+        "resolution": "Subscription to one academic topic: once per session +1d20 Education or Science on topic if relevant specialist Talent owned. Record topic.",
+        "sourceVerification": "Source-informed adaptation; not a verbatim source rule"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — source-informed",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Explosive",
       "name": "Vigour Poison Charge X",
       "brief": "Disposable charge dispersing Vigour Poison.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Fictional in-game toxin: use as single-use equipment, Standard Action. Target within GM-defined small area makes Resistance DX; on failure take Xd6 HP damage and Poisoned (use existing condition; Medic/Doctor removes it). No real-world formulation or deployment details.",
+      "mechanic": "Choose Rank I–III for fictional game hazard; single use.",
       "rarity": "",
       "weight": "Light",
       "cost": "4X+X§",
@@ -28312,19 +29398,46 @@ window.INFINITY_DATA = {
       "sourcePage": 81,
       "sourceRestriction": "5 (Dissident 4)",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Rank I–III / consumable",
         "original": "Source table profile: Damage X§; 1H; Comms, Disposable. Use the Vigour Poison X source rules for the poison effect.",
         "proposed": "Fictional in-game toxin: use as single-use equipment, Standard Action. Target within GM-defined small area makes Resistance DX; on failure take Xd6 HP damage and Poisoned (use existing condition; Medic/Doctor removes it). No real-world formulation or deployment details.",
-        "locator": "Yu Jing • 81 (unverified)"
+        "locator": "Yu Jing • 81 (unverified)",
+        "resolution": "Choose Rank I–III for fictional game hazard; single use.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      },
+      "v82Config": {
+        "kind": "rank",
+        "options": [
+          {
+            "value": "1",
+            "label": "Rank I",
+            "mechanic": "Fictional single-use game hazard, Standard Action. Eligible targets in approved small area Resistance D1; failure 1d6 HP and Poisoned. No permanent track loss."
+          },
+          {
+            "value": "2",
+            "label": "Rank II",
+            "mechanic": "Fictional single-use game hazard, Standard Action. Eligible targets in approved small area Resistance D2; failure 2d6 HP and Poisoned. No permanent track loss."
+          },
+          {
+            "value": "3",
+            "label": "Rank III",
+            "mechanic": "Fictional single-use game hazard, Standard Action. Eligible targets in approved small area Resistance D3; failure 3d6 HP and Poisoned. No permanent track loss."
+          }
+        ]
+      }
     },
     {
       "type": "Weapon",
       "name": "Vigour Poison Charge X (BS)",
       "brief": "A prohibited aerosol charge that disperses Vigour Poison through a zone and can spread to adjacent zones.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Use same abstract fictional hazard mechanic as Vigour Poison Charge X; BS test to place effect in GM-defined small area, then Resistance DX. On failure Xd6 HP and Poisoned (existing condition rules). One use. Shared canonical item, not duplicate charge.",
+      "mechanic": "Choose Rank I–III for fictional game hazard; single use shared with equipment variant.",
       "rarity": "Legendary",
       "weight": "Light",
       "cost": "4X+X§; T3",
@@ -28339,20 +29452,47 @@ window.INFINITY_DATA = {
         "note": "No exact item acquisition-table entry verified in the supplied Corebook. Player's Guide PDF not supplied; other sourcebook or custom rules may apply."
       },
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Rank I–III / weapon alias",
         "original": "Damage X§; 1H; Comms, Disposable. Fills its zone with Vigour Poison X and spreads for X rounds; protective equipment or BTS 5+ can prevent exposure. Restriction 5 (Dissident 4).",
         "proposed": "Use same abstract fictional hazard mechanic as Vigour Poison Charge X; BS test to place effect in GM-defined small area, then Resistance DX. On failure Xd6 HP and Poisoned (existing condition rules). One use. Shared canonical item, not duplicate charge.",
-        "locator": "Custom / Yu Jing link • 81 (unverified)"
+        "locator": "Custom / Yu Jing link • 81 (unverified)",
+        "resolution": "Choose Rank I–III for fictional game hazard; single use shared with equipment variant.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
       "v82RandomEligible": false,
-      "attackSkill": "BS"
+      "attackSkill": "BS",
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      },
+      "v82Config": {
+        "kind": "rank",
+        "options": [
+          {
+            "value": "1",
+            "label": "Rank I",
+            "mechanic": "Fictional single-use game hazard, BS 30 ft to place approved small template. Eligible target Resistance D1; failure 1d6 HP and Poisoned. Same charge as equipment variant."
+          },
+          {
+            "value": "2",
+            "label": "Rank II",
+            "mechanic": "Fictional single-use game hazard, BS 30 ft to place approved small template. Eligible target Resistance D2; failure 2d6 HP and Poisoned. Same charge as equipment variant."
+          },
+          {
+            "value": "3",
+            "label": "Rank III",
+            "mechanic": "Fictional single-use game hazard, BS 30 ft to place approved small template. Eligible target Resistance D3; failure 3d6 HP and Poisoned. Same charge as equipment variant."
+          }
+        ]
+      }
     },
     {
       "type": "Contagion",
       "name": "Vigour Poison X",
       "brief": "A highly illegal radiomimetic aerosol poison known by several street names in Yu Jing and Japan.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: GM-only fictional hazard: Resistance DX, failure deals Xd6 HP and Poisoned; use the existing Poisoned condition; Medic/Doctor removes it. No permanent attribute damage by default. Not selectable personal loadout.",
+      "mechanic": "GM-only fictional hazard; choose Rank I–III.",
       "rarity": "Very Rare",
       "weight": "Light",
       "cost": "1+5§; T3",
@@ -28363,13 +29503,40 @@ window.INFINITY_DATA = {
       "source": "Infinity RPG — Yu Jing Faction Book",
       "sourcePage": 81,
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Rank I–III / restricted hazard",
         "original": "Inhaled, Instant 2, Vector X. Source effect: X§ permanent Vigour damage to children/adolescents and X§ physical damage to adults. Restriction 4 (Yu Jing 5).",
         "proposed": "GM-only fictional hazard: Resistance DX, failure deals Xd6 HP and Poisoned; use the existing Poisoned condition; Medic/Doctor removes it. No permanent attribute damage by default. Not selectable personal loadout.",
-        "locator": "Yu Jing • 81 (unverified)"
+        "locator": "Yu Jing • 81 (unverified)",
+        "resolution": "GM-only fictional hazard; choose Rank I–III.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      },
+      "v82Config": {
+        "kind": "rank",
+        "options": [
+          {
+            "value": "1",
+            "label": "Rank I",
+            "mechanic": "GM-only fictional hazard: Resistance D1; failure 1d6 HP and Poisoned. Existing condition removal; no permanent loss."
+          },
+          {
+            "value": "2",
+            "label": "Rank II",
+            "mechanic": "GM-only fictional hazard: Resistance D2; failure 2d6 HP and Poisoned. Existing condition removal; no permanent loss."
+          },
+          {
+            "value": "3",
+            "label": "Rank III",
+            "mechanic": "GM-only fictional hazard: Resistance D3; failure 3d6 HP and Poisoned. Existing condition removal; no permanent loss."
+          }
+        ]
+      }
     },
     {
       "type": "Weapon",
@@ -28677,7 +29844,7 @@ window.INFINITY_DATA = {
       "type": "Drug",
       "name": "Yaga",
       "brief": "Antipode entheogenic fungus used in Blood Tree rituals.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Fictional downtime item; proposed 1d6 Mental Stress recovery after successful supervised Psychology D2. Verify source duration and drawbacks; no real-world dosage details.",
+      "mechanic": "Fictional downtime consumable: supervised Psychology D2, success recover 1d6 Mental Stress after long rest. No combat use.",
       "rarity": "Uncommon",
       "weight": "Light",
       "cost": "5+5§",
@@ -28689,13 +29856,20 @@ window.INFINITY_DATA = {
       "sourcePage": 63,
       "sourceRestriction": "2",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source effect: 1d20 hours of hallucination/relaxation followed by equal deep sleep; heals Resolve over time and can heal Metanoia. Source also defines addiction/withdrawal.",
         "proposed": "Fictional downtime item; proposed 1d6 Mental Stress recovery after successful supervised Psychology D2. Verify source duration and drawbacks; no real-world dosage details.",
-        "locator": "Ariadna • catalogue locator p63 (source PDF unavailable)"
+        "locator": "Ariadna • catalogue locator p63 (source PDF unavailable)",
+        "resolution": "Fictional downtime consumable: supervised Psychology D2, success recover 1d6 Mental Stress after long rest. No combat use.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Armour",
@@ -28768,7 +29942,7 @@ window.INFINITY_DATA = {
       "type": "Remote",
       "name": "Yáozao Remote",
       "brief": "A small chameleon-coated humanoid support remote with precision hands and built-in medical/technical tools.",
-      "mechanic": "HOLD — source/profile verification required; no approved new mechanical bonus. GM reference only: Remote workshop; proposed +1d20 Tech or Medicine when functioning and assisting, no duplicated operator benefit. Verify source profile.",
+      "mechanic": "Remote workshop/reference. Structure 12, Firewall 10, Resolve 8, Armour 0; functioning remote assists Tech or Medicine +1d20 once per encounter via operator control.",
       "rarity": "Variable",
       "weight": "Medium",
       "cost": "Special",
@@ -28778,13 +29952,20 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
       "v82Review": {
-        "status": "Hold — GM/source verification",
+        "status": "Reconciled — custom house rule",
         "action": "Hold",
         "original": "Source profile: Firewall 10, Resolve 8, Structure 12, Armour 0. Built-in tools negate the remote-control Complication Range penalty on Tech and Medicine; Scurry improves stealthy movement. Includes chameleonwear, MediKit, and Powered Multitool.",
         "proposed": "Remote workshop; proposed +1d20 Tech or Medicine when functioning and assisting, no duplicated operator benefit. Verify source profile.",
-        "locator": "Yu Jing • page not recorded (source PDF unavailable)"
+        "locator": "Yu Jing • page not recorded (source PDF unavailable)",
+        "resolution": "Remote workshop/reference. Structure 12, Firewall 10, Resolve 8, Armour 0; functioning remote assists Tech or Medicine +1d20 once per encounter via operator control.",
+        "sourceVerification": "Original not verified; custom conversion"
       },
-      "v82RandomEligible": false
+      "v82RandomEligible": false,
+      "v821Review": {
+        "classification": "Custom House Rule — original supplement unavailable",
+        "priorStatus": "Hold",
+        "manual": true
+      }
     },
     {
       "type": "Armour",
@@ -45103,6 +46284,13 @@ window.INFINITY_DATA = {
     "configurableEntries": 29,
     "variants": 57,
     "approvalSource": "V82_Approval_Catalogue.xlsx; all recommendations approved; verification holds preserved"
+  },
+  "v821Reconciliation": {
+    "resolved": 128,
+    "sourceUnavailable": 59,
+    "sourceInformed": 69,
+    "mechanicalStatus": "Custom conversions defined; contextual effects adjudicated by GM; automated feature verification pending",
+    "originalApproval": "V82 fixture retained; V82.1 overlay supersedes Hold rows only"
   }
 };
 window.DATA = window.INFINITY_DATA;
