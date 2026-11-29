@@ -12524,7 +12524,7 @@ window.INFINITY_DATA = {
       "type": "AR Program",
       "name": "al-Masjid AR",
       "brief": "Prayer and social-presence AR program that transforms the user’s surroundings into mosque imagery as prescribed prayer times approach.",
-      "mechanic": "Primarily narrative/AR utility; the source describes prayer cues, remote participation and subtle communication rather than a standalone test modifier.",
+      "mechanic": "Narrative AR utility for prayer reminders, remote participation and subtle communication; no numerical bonus.",
       "rarity": "",
       "weight": "",
       "cost": "",
@@ -12534,7 +12534,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 65,
-      "sourceRestriction": ""
+      "sourceRestriction": "",
+      "v821LegacyReview": {
+        "original": "Primarily narrative/AR utility; the source describes prayer cues, remote participation and subtle communication rather than a standalone test modifier.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Countermeasure",
@@ -13199,7 +13203,7 @@ window.INFINITY_DATA = {
       "type": "Vehicle",
       "name": "Ariadnan Utility Vehicle (AUV)",
       "brief": "Ariadnan vehicle reference from the supplement.",
-      "mechanic": "Scale 2; Speed 2; Brawn 14 (+2); Structure 24; Armour 4; Firewall 4; up to 6 passengers.",
+      "mechanic": "Vehicle reference: Ariadnan Utility Vehicle (AUV). Use dedicated workshop/host profile when available; otherwise GM records appropriate operating profile before use. Not personal equipment; no personal bonus.",
       "rarity": "Common",
       "weight": "Heavy",
       "cost": "10+1§",
@@ -13209,7 +13213,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Ariadna Supplement (Updated)",
       "sourcePage": 52,
-      "sourceRestriction": "1"
+      "sourceRestriction": "1",
+      "v821LegacyReview": {
+        "original": "Scale 2; Speed 2; Brawn 14 (+2); Structure 24; Armour 4; Firewall 4; up to 6 passengers.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Armour",
@@ -13277,7 +13285,7 @@ window.INFINITY_DATA = {
       "type": "Armour",
       "name": "Armour - Buffalo Powered",
       "brief": "USAriadnan heavy powered armour used by the Blackjack programme; rugged enough to remain functional after severe damage.",
-      "mechanic": "Custom Armour: 15. Source qualities: Exoskeleton 3, Heavy Armour, Non-Hackable, Self-Repairing. Source loadout includes Chest Mines ×2, Heavy Pistol, Teseum Chopper and heavy-weapon options.",
+      "mechanic": "Heavy Armour 15. Powered exoskeleton: +2d20 Athletics lifting heavy loads. Non-hackable; Tech D2 during rest to repair. Integrated weapons use existing profiles and normal slots.",
       "rarity": "Legendary",
       "weight": "Heavy",
       "cost": "12+23§",
@@ -13287,13 +13295,18 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Ariadna Supplement (Updated)",
       "sourcePage": 61,
-      "sourceRestriction": "5"
+      "sourceRestriction": "5",
+      "v821LegacyReview": {
+        "original": "Custom Armour: 15. Source qualities: Exoskeleton 3, Heavy Armour, Non-Hackable, Self-Repairing. Source loadout includes Chest Mines ×2, Heavy Pistol, Teseum Chopper and heavy-weapon options.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "armourAutomation": true
     },
     {
       "type": "Armour",
       "name": "Armour - Cherkesska",
       "brief": "Rodinan Teseum-heavy combat uniform with integrated bandolier and Teseum knife.",
-      "mechanic": "Custom Armour: 15. Source armour H2/T4/A3/L3; BTS 1; Bandolier; Teseum Knife; Non-Hackable; +1 Difficulty to Tech tests to alter it.",
+      "mechanic": "Heavy Armour 15; integrated bandolier and Teseum Knife use existing rules. Non-hackable; D+1 Tech to alter armour.",
       "rarity": "Rare",
       "weight": "Heavy",
       "cost": "13+3§",
@@ -13303,7 +13316,12 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Ariadna Supplement (Updated)",
       "sourcePage": 61,
-      "sourceRestriction": "3"
+      "sourceRestriction": "3",
+      "v821LegacyReview": {
+        "original": "Custom Armour: 15. Source armour H2/T4/A3/L3; BTS 1; Bandolier; Teseum Knife; Non-Hackable; +1 Difficulty to Tech tests to alter it.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "armourAutomation": true
     },
     {
       "type": "Armour",
@@ -13436,7 +13454,7 @@ window.INFINITY_DATA = {
       "type": "Armour",
       "name": "Armour - Dog-Bowl",
       "brief": "Teseum-reinforced sports protection made for the violence of Dog-Bowl.",
-      "mechanic": "Custom Armour: 5. Source armour H2/T2/A1/L1; BTS 0; Non-Hackable.",
+      "mechanic": "Light Armour 5; non-hackable. No additional Armour pool.",
       "rarity": "Uncommon",
       "weight": "Light",
       "cost": "8+3§",
@@ -13447,7 +13465,12 @@ window.INFINITY_DATA = {
       "source": "Infinity RPG — Ariadna Supplement (Updated)",
       "sourcePage": 61,
       "sourceRestriction": "2",
-      "dogfaceCompatible": true
+      "dogfaceCompatible": true,
+      "v821LegacyReview": {
+        "original": "Custom Armour: 5. Source armour H2/T2/A1/L1; BTS 0; Non-Hackable.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "armourAutomation": true
     },
     {
       "type": "Armour",
@@ -13599,7 +13622,7 @@ window.INFINITY_DATA = {
       "type": "Armour",
       "name": "Armour - Métros",
       "brief": "Discreet Merovingian protective clothing designed as hidden armour.",
-      "mechanic": "Custom Armour: 5. Source armour H0/T2/A1/L1; BTS 0; Hidden Armour 1.",
+      "mechanic": "Light Armour 5; D+1 Observation to detect protection under clothing.",
       "rarity": "Uncommon",
       "weight": "Light",
       "cost": "7+1§",
@@ -13609,7 +13632,12 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Ariadna Supplement (Updated)",
       "sourcePage": 61,
-      "sourceRestriction": "2"
+      "sourceRestriction": "2",
+      "v821LegacyReview": {
+        "original": "Custom Armour: 5. Source armour H0/T2/A1/L1; BTS 0; Hidden Armour 1.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "armourAutomation": true
     },
     {
       "type": "Armour",
@@ -13677,7 +13705,7 @@ window.INFINITY_DATA = {
       "type": "Armour",
       "name": "Armour - Mormaer",
       "brief": "Heavy Caledonian Teseum armour associated with elite clan warriors.",
-      "mechanic": "Custom Armour: 15. Source armour H3/T4/A3/L3; BTS 1; Non-Hackable; source grants +2 Morale in Caledonia.",
+      "mechanic": "Heavy Armour 15, non-hackable. Once per encounter reduce incoming Mental Stress damage by 2 while in Caledonia.",
       "rarity": "Very Rare",
       "weight": "Heavy",
       "cost": "14+4§",
@@ -13687,7 +13715,12 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Ariadna Supplement (Updated)",
       "sourcePage": 61,
-      "sourceRestriction": "4"
+      "sourceRestriction": "4",
+      "v821LegacyReview": {
+        "original": "Custom Armour: 15. Source armour H3/T4/A3/L3; BTS 1; Non-Hackable; source grants +2 Morale in Caledonia.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "armourAutomation": true
     },
     {
       "type": "Armour",
@@ -13914,7 +13947,7 @@ window.INFINITY_DATA = {
       "type": "Armour",
       "name": "Armour - USARF Fighting Uniform",
       "brief": "USAriadnan field uniform designed for practical protection and stealth.",
-      "mechanic": "Custom Armour: 5. Source armour H1/T2/A1/L1; BTS 0; Non-Hackable; enhances Stealth.",
+      "mechanic": "Light Armour 5; non-hackable. D−1 Stealth in matching terrain.",
       "rarity": "Uncommon",
       "weight": "Light",
       "cost": "7+2§",
@@ -13924,13 +13957,18 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Ariadna Supplement (Updated)",
       "sourcePage": 61,
-      "sourceRestriction": "2"
+      "sourceRestriction": "2",
+      "v821LegacyReview": {
+        "original": "Custom Armour: 5. Source armour H1/T2/A1/L1; BTS 0; Non-Hackable; enhances Stealth.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "armourAutomation": true
     },
     {
       "type": "Vehicle",
       "name": "Arroaz Skimmer",
       "brief": "Ariadnan vehicle reference from the supplement.",
-      "mechanic": "Scale 2; Speed 4; Brawn 14 (+3); Structure 18; Armour 3; BTS 1; up to 4 passengers; enclosed hover watercraft.",
+      "mechanic": "Vehicle reference: Arroaz Skimmer. Use dedicated workshop/host profile when available; otherwise GM records appropriate operating profile before use. Not personal equipment; no personal bonus.",
       "rarity": "Rare",
       "weight": "Heavy",
       "cost": "12+4§",
@@ -13940,7 +13978,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Ariadna Supplement (Updated)",
       "sourcePage": 52,
-      "sourceRestriction": "3"
+      "sourceRestriction": "3",
+      "v821LegacyReview": {
+        "original": "Scale 2; Speed 4; Brawn 14 (+3); Structure 18; Armour 3; BTS 1; up to 4 passengers; enclosed hover watercraft.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Weapon",
@@ -14325,7 +14367,7 @@ window.INFINITY_DATA = {
       "type": "Drug",
       "name": "Baba",
       "brief": "Long-lasting fever-inducing Ariadnan euphoric used to endure cold exposure.",
-      "mechanic": "For 12 hours gain +1d20 to Resistance and Discipline tests against cold; for 4 hours afterward take double damage from extreme heat/cold. Source also defines addiction/withdrawal.",
+      "mechanic": "Fictional consumable once per long rest: +1d20 Resistance or Discipline against cold for one scene. Next scene D+1 Resistance against temperature hazards.",
       "rarity": "Uncommon",
       "weight": "Light",
       "cost": "4+4§",
@@ -14335,7 +14377,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Ariadna Supplement (Updated)",
       "sourcePage": 63,
-      "sourceRestriction": "2"
+      "sourceRestriction": "2",
+      "v821LegacyReview": {
+        "original": "For 12 hours gain +1d20 to Resistance and Discipline tests against cold; for 4 hours afterward take double damage from extreme heat/cold. Source also defines addiction/withdrawal.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Drug",
@@ -14391,7 +14437,7 @@ window.INFINITY_DATA = {
       "type": "Vehicle",
       "name": "Backwoods ATV",
       "brief": "Ariadnan vehicle reference from the supplement.",
-      "mechanic": "Scale 1; Speed 2; Brawn 10 (+1); Structure 14; Armour 2; up to 2 passengers; rugged all-terrain vehicle.",
+      "mechanic": "Vehicle reference: Backwoods ATV. Use dedicated workshop/host profile when available; otherwise GM records appropriate operating profile before use. Not personal equipment; no personal bonus.",
       "rarity": "Uncommon",
       "weight": "Heavy",
       "cost": "11+3§",
@@ -14401,7 +14447,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Ariadna Supplement (Updated)",
       "sourcePage": 52,
-      "sourceRestriction": "2"
+      "sourceRestriction": "2",
+      "v821LegacyReview": {
+        "original": "Scale 1; Speed 2; Brawn 10 (+1); Structure 14; Armour 2; up to 2 passengers; rugged all-terrain vehicle.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Tool",
@@ -14424,7 +14474,7 @@ window.INFINITY_DATA = {
     },
     {
       "rarity": "",
-      "weight": "",
+      "weight": "Medium",
       "loadoutConditional": false,
       "source": "Infinity RPG — PanOceania Faction Book",
       "sourceFile": "MUH050224 Infinity RPG - PanOceania Faction Book.pdf",
@@ -14432,14 +14482,18 @@ window.INFINITY_DATA = {
       "type": "Armour",
       "name": "Bagh-Mari Armour",
       "brief": "Medium Combat Armour variant configured for Acontecimento Bagh-Mari hunts.",
-      "mechanic": "Source variant of Medium Combat Armour: biome-specific adaptations and Chameleonwear coatings (aquatic, desert or jungle) plus Multispectral Visor 1. Use the base Medium Combat Armour profile; no separate acquisition row is provided.",
+      "mechanic": "Medium Armour 10; select aquatic, desert or jungle biome. D−1 Stealth in chosen biome; integrated Multispectral Visor I.",
       "cost": "Variant — use Medium Combat Armour",
       "category": "Armour",
       "subtype": "Medium Combat Armour Variant",
       "loadoutEligible": true,
       "sourcePage": 68,
       "sourceRestriction": "Source variant; use base item",
-      "armourAutomation": false
+      "armourAutomation": true,
+      "v821LegacyReview": {
+        "original": "Source variant of Medium Combat Armour: biome-specific adaptations and Chameleonwear coatings (aquatic, desert or jungle) plus Multispectral Visor 1. Use the base Medium Combat Armour profile; no separate acquisition row is provided.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Credential",
@@ -14693,7 +14747,7 @@ window.INFINITY_DATA = {
       "type": "Augmentation",
       "name": "Bio-Invulnerability Augmentation",
       "brief": "Gene-spliced immune reinforcement with artificial antibody factories.",
-      "mechanic": "+6 BTS against Biotech attacks; Vigour −1 while installed. Each unpaid month of Maintenance reduces the BTS bonus by 1 until maintenance is paid.",
+      "mechanic": "While maintained, reduce incoming fictional biotech damage by 6 once per encounter; maximum HP −1, manual cap. Each missed monthly maintenance reduces reduction by 1 to minimum 0.",
       "rarity": "",
       "weight": "",
       "cost": "9+2§",
@@ -14703,7 +14757,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 73,
-      "sourceRestriction": "3 (Haqqislam 1)"
+      "sourceRestriction": "3 (Haqqislam 1)",
+      "v821LegacyReview": {
+        "original": "+6 BTS against Biotech attacks; Vigour −1 while installed. Each unpaid month of Maintenance reduces the BTS bonus by 1 until maintenance is paid.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Augmentation",
@@ -14855,7 +14913,7 @@ window.INFINITY_DATA = {
       "type": "Drug",
       "name": "Blu Khat",
       "brief": "Stimulant leaves or pills engineered from khat.",
-      "mechanic": "For 4 hours: no sleep-deprivation Resistance tests, heal 1 Resolve every 10 minutes, +1d20 Observation and Personality tests. Addiction 1 (4 doses), Compulsion 1; source also defines withdrawal.",
+      "mechanic": "Fictional consumable once per long rest: recover 1d6 Mental Stress and +1d20 Observation for one scene. Does not replace sleep.",
       "rarity": "",
       "weight": "",
       "cost": "4+1§",
@@ -14865,7 +14923,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 73,
-      "sourceRestriction": "2 (Illicit 1)"
+      "sourceRestriction": "2 (Illicit 1)",
+      "v821LegacyReview": {
+        "original": "For 4 hours: no sleep-deprivation Resistance tests, heal 1 Resolve every 10 minutes, +1d20 Observation and Personality tests. Addiction 1 (4 doses), Compulsion 1; source also defines withdrawal.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Weapon",
@@ -15007,7 +15069,7 @@ window.INFINITY_DATA = {
       "type": "Armour",
       "subtype": "Concealed Armour",
       "brief": "O-12 concealed armour.",
-      "mechanic": "Head 0/Torso 3/Arm 2/Leg 1/BTS 1; Hidden 2.",
+      "mechanic": "Medium Armour 10; D+2 Observation to discover concealed armour under ordinary clothing.",
       "source": "Infinity RPG — O-12 Sourcebook",
       "sourcePage": 101,
       "sourceRestriction": "2",
@@ -15015,10 +15077,14 @@ window.INFINITY_DATA = {
       "tariff": "T2",
       "maintenance": "",
       "rarity": "",
-      "weight": "",
+      "weight": "Medium",
       "loadoutEligible": true,
       "loadoutConditional": false,
-      "armourAutomation": false
+      "armourAutomation": true,
+      "v821LegacyReview": {
+        "original": "Head 0/Torso 3/Arm 2/Leg 1/BTS 1; Hidden 2.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "name": "Bond Suit (Summer)",
@@ -15026,7 +15092,7 @@ window.INFINITY_DATA = {
       "type": "Armour",
       "subtype": "Concealed Armour",
       "brief": "O-12 concealed armour.",
-      "mechanic": "Head 0/Torso 2/Arm 1/Leg 1/BTS 1; Hidden 2.",
+      "mechanic": "Light Armour 5; D+2 Observation to discover concealed armour under ordinary clothing.",
       "source": "Infinity RPG — O-12 Sourcebook",
       "sourcePage": 101,
       "sourceRestriction": "2",
@@ -15034,10 +15100,14 @@ window.INFINITY_DATA = {
       "tariff": "T2",
       "maintenance": "",
       "rarity": "",
-      "weight": "",
+      "weight": "Light",
       "loadoutEligible": true,
       "loadoutConditional": false,
-      "armourAutomation": false
+      "armourAutomation": true,
+      "v821LegacyReview": {
+        "original": "Head 0/Torso 2/Arm 1/Leg 1/BTS 1; Hidden 2.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Consumable",
@@ -15201,7 +15271,7 @@ window.INFINITY_DATA = {
       "type": "Vehicle",
       "subtype": "Convertiplane",
       "brief": "O-12 convertiplane.",
-      "mechanic": "Scale 3, Speed 4/2, Brawn 18(+1), Armour 4, BTS 4; modular cargo, Ground Suppression and Cover Plating.",
+      "mechanic": "Vehicle reference: Bureau Aegis Rapid Deployment Vehicle. Use dedicated workshop/host profile when available; otherwise GM records appropriate operating profile before use. Not personal equipment; no personal bonus.",
       "source": "Infinity RPG — O-12 Sourcebook",
       "sourcePage": 95,
       "sourceRestriction": "4",
@@ -15211,7 +15281,11 @@ window.INFINITY_DATA = {
       "rarity": "",
       "weight": "",
       "loadoutEligible": false,
-      "loadoutConditional": false
+      "loadoutConditional": false,
+      "v821LegacyReview": {
+        "original": "Scale 3, Speed 4/2, Brawn 18(+1), Armour 4, BTS 4; modular cargo, Ground Suppression and Cover Plating.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "rarity": "",
@@ -15755,7 +15829,7 @@ window.INFINITY_DATA = {
       "type": "Tool",
       "name": "Chongqing Quantronic Security Kit",
       "brief": "A disposable defensive package that floods an intruder with false identities and dead-end file trees after a Breach.",
-      "mechanic": "After the user's first Breach, subsequent hacking attempts are +1 Difficulty until a second Breach or the attacker succeeds at Analysis D2. Three installations; install in five minutes with Hacking D0. Restriction 3 (Yu Jing 2).",
+      "mechanic": "After first successful hostile Hacking attack, subsequent attacks D+1 until a second hit or attacker succeeds on Analysis D2. Hacking D0 to install; three installations.",
       "rarity": "Rare",
       "weight": "Light",
       "cost": "6+3§ for 3 installations; T1",
@@ -15764,7 +15838,11 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
-      "sourcePage": 82
+      "sourcePage": 82,
+      "v821LegacyReview": {
+        "original": "After the user's first Breach, subsequent hacking attempts are +1 Difficulty until a second Breach or the attacker succeeds at Analysis D2. Three installations; install in five minutes with Hacking D0. Restriction 3 (Yu Jing 2).",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Weapon",
@@ -15992,7 +16070,7 @@ window.INFINITY_DATA = {
       "type": "Drug",
       "name": "Cod",
       "brief": "Protein-rich bodybuilding supplement common in Ariadna fitness culture.",
-      "mechanic": "With a month of daily use plus intense exercise, it improves the effective difficulty of increasing Brawn as described by the source; an Effect can cause a harmful reaction and a Wound.",
+      "mechanic": "Fictional training aid: after one month of GM-recorded supervised training, next eligible Brawn advance costs 4 earned Momentum instead of 5. No immediate Rating.",
       "rarity": "Common",
       "weight": "Light",
       "cost": "4+4§ per month",
@@ -16002,7 +16080,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Ariadna Supplement (Updated)",
       "sourcePage": 63,
-      "sourceRestriction": "1"
+      "sourceRestriction": "1",
+      "v821LegacyReview": {
+        "original": "With a month of daily use plus intense exercise, it improves the effective difficulty of increasing Brawn as described by the source; an Effect can cause a harmful reaction and a Wound.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "name": "Collapsible Exoskeleton",
@@ -16010,7 +16092,7 @@ window.INFINITY_DATA = {
       "type": "Armour",
       "subtype": "Emergency Exoskeleton",
       "brief": "O-12 emergency exoskeleton.",
-      "mechanic": "Head 0/Torso 2/Arm 1/Leg 1/BTS 0; Exoskeleton 1. Deployment requires 5 min and Tech D1.",
+      "mechanic": "Light Armour 5 while deployed; +1d20 Athletics to lift heavy loads with powered assistance. Five minutes and Tech D1 to deploy.",
       "source": "Infinity RPG — O-12 Sourcebook",
       "sourcePage": 101,
       "sourceRestriction": "2",
@@ -16018,10 +16100,14 @@ window.INFINITY_DATA = {
       "tariff": "T2",
       "maintenance": "2",
       "rarity": "",
-      "weight": "",
+      "weight": "Light",
       "loadoutEligible": true,
       "loadoutConditional": false,
-      "armourAutomation": false
+      "armourAutomation": true,
+      "v821LegacyReview": {
+        "original": "Head 0/Torso 2/Arm 1/Leg 1/BTS 0; Exoskeleton 1. Deployment requires 5 min and Tech D1.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Mobility Gear",
@@ -16947,7 +17033,7 @@ window.INFINITY_DATA = {
       "type": "Vehicle",
       "subtype": "TAG Rescue Frame",
       "brief": "O-12 tag rescue frame.",
-      "mechanic": "Rescue TAG frame; mechanical stats depend on the particular TAG originally used.",
+      "mechanic": "Vehicle reference: Disaster Recovery Suit. Use dedicated workshop/host profile when available; otherwise GM records appropriate operating profile before use. Not personal equipment; no personal bonus.",
       "source": "Infinity RPG — O-12 Sourcebook",
       "sourcePage": 102,
       "sourceRestriction": "*",
@@ -16957,7 +17043,11 @@ window.INFINITY_DATA = {
       "rarity": "",
       "weight": "",
       "loadoutEligible": false,
-      "loadoutConditional": false
+      "loadoutConditional": false,
+      "v821LegacyReview": {
+        "original": "Rescue TAG frame; mechanical stats depend on the particular TAG originally used.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Augmentation",
@@ -17017,7 +17107,7 @@ window.INFINITY_DATA = {
     },
     {
       "rarity": "",
-      "weight": "",
+      "weight": "Light",
       "loadoutConditional": false,
       "source": "Infinity RPG — PanOceania Faction Book",
       "sourceFile": "MUH050224 Infinity RPG - PanOceania Faction Book.pdf",
@@ -17025,14 +17115,18 @@ window.INFINITY_DATA = {
       "type": "Armour",
       "name": "Doc Armour",
       "brief": "Light Combat Armour variant for Fusilier paramedics and Trauma-Doc first responders.",
-      "mechanic": "Source variant of Light Combat Armour: MediKit in right forearm with an 8-Serum magazine, Bioscanner in left forearm, and backpack of Basic Medical Supplies. Use the base Light Combat Armour profile; no separate acquisition row is provided.",
+      "mechanic": "Light Armour 5; integrated MediKit, Bioscanner and medical supplies. Use existing Medicine and recovery rules; no extra revival.",
       "cost": "Variant — use Light Combat Armour",
       "category": "Armour",
       "subtype": "Light Combat Armour Variant",
       "loadoutEligible": true,
       "sourcePage": 74,
       "sourceRestriction": "Source variant; use base item",
-      "armourAutomation": false
+      "armourAutomation": true,
+      "v821LegacyReview": {
+        "original": "Source variant of Light Combat Armour: MediKit in right forearm with an 8-Serum magazine, Bioscanner in left forearm, and backpack of Basic Medical Supplies. Use the base Light Combat Armour profile; no separate acquisition row is provided.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Clothing",
@@ -17732,7 +17826,7 @@ window.INFINITY_DATA = {
       "type": "Drug",
       "name": "ExcelRate",
       "brief": "Short-duration coordination and awareness stimulant.",
-      "mechanic": "Gain +1d20 on Coordination- and Awareness-based tests for 1d6 rounds; afterward become Dazed for 1d3 rounds. Overlapping doses can cause Staggered; source defines addiction/withdrawal.",
+      "mechanic": "Fictional single-use consumable once per long rest: +1d20 Coordination or Awareness tests for one round; afterward Stunned one round. No stacking.",
       "rarity": "",
       "weight": "",
       "cost": "3+2§",
@@ -17742,7 +17836,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 73,
-      "sourceRestriction": "2 (Illicit 1)"
+      "sourceRestriction": "2 (Illicit 1)",
+      "v821LegacyReview": {
+        "original": "Gain +1d20 on Coordination- and Awareness-based tests for 1d6 rounds; afterward become Dazed for 1d3 rounds. Overlapping doses can cause Staggered; source defines addiction/withdrawal.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "rarity": "",
@@ -18219,7 +18317,7 @@ window.INFINITY_DATA = {
       "type": "Armour",
       "subtype": "Emergency Uniform",
       "brief": "O-12 emergency uniform.",
-      "mechanic": "Head 1/Torso 2/Arm 1/Leg 1/BTS 3; emergency tools and beacon.",
+      "mechanic": "Light Armour 5; integrated emergency tools and beacon use existing rules.",
       "source": "Infinity RPG — O-12 Sourcebook",
       "sourcePage": 101,
       "sourceRestriction": "2",
@@ -18227,10 +18325,14 @@ window.INFINITY_DATA = {
       "tariff": "T2",
       "maintenance": "1",
       "rarity": "",
-      "weight": "",
+      "weight": "Light",
       "loadoutEligible": true,
       "loadoutConditional": false,
-      "armourAutomation": false
+      "armourAutomation": true,
+      "v821LegacyReview": {
+        "original": "Head 1/Torso 2/Arm 1/Leg 1/BTS 3; emergency tools and beacon.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "name": "Flammenspeer",
@@ -18858,7 +18960,7 @@ window.INFINITY_DATA = {
       "type": "Armour",
       "subtype": "Powered Armour",
       "brief": "O-12 powered armour.",
-      "mechanic": "Head 4/Torso 5/Arm 3/Leg 4/BTS 4; Exoskeleton 3, Bioscanner.",
+      "mechanic": "Heavy Armour 15; +2d20 Athletics to lift heavy loads with powered assistance; integrated bioscanner.",
       "source": "Infinity RPG — O-12 Sourcebook",
       "sourcePage": 101,
       "sourceRestriction": "5 (O-12 4)",
@@ -18866,10 +18968,14 @@ window.INFINITY_DATA = {
       "tariff": "T2",
       "maintenance": "2",
       "rarity": "",
-      "weight": "",
+      "weight": "Heavy",
       "loadoutEligible": true,
       "loadoutConditional": false,
-      "armourAutomation": false
+      "armourAutomation": true,
+      "v821LegacyReview": {
+        "original": "Head 4/Torso 5/Arm 3/Leg 4/BTS 4; Exoskeleton 3, Bioscanner.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Tool",
@@ -19090,7 +19196,7 @@ window.INFINITY_DATA = {
       "type": "Augmentation",
       "name": "Gesar Augmentation",
       "brief": "A Silk full-body genetic augmentation reserved for people whose ancestry is linked to the Emperor.",
-      "mechanic": "Requires the Dragon-Blooded trait. Halves the XP cost to increase attributes, up to a maximum rating of 11 per attribute. Restriction 5 (Dragon-Blooded 1).",
+      "mechanic": "Requires Dragon-Blooded. Once per session one main-skill advance costs 4 earned Momentum instead of 5 if its current Rating is below 11. No automatic Rating.",
       "rarity": "Legendary",
       "weight": "Light",
       "cost": "10+1§; T1",
@@ -19099,7 +19205,11 @@ window.INFINITY_DATA = {
       "loadoutEligible": true,
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
-      "sourcePage": 81
+      "sourcePage": 81,
+      "v821LegacyReview": {
+        "original": "Requires the Dragon-Blooded trait. Halves the XP cost to increase attributes, up to a maximum rating of 11 per attribute. Restriction 5 (Dragon-Blooded 1).",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Geist",
@@ -20303,7 +20413,7 @@ window.INFINITY_DATA = {
     },
     {
       "rarity": "",
-      "weight": "",
+      "weight": "Light",
       "loadoutConditional": false,
       "source": "Infinity RPG — PanOceania Faction Book",
       "sourceFile": "MUH050224 Infinity RPG - PanOceania Faction Book.pdf",
@@ -20311,14 +20421,18 @@ window.INFINITY_DATA = {
       "type": "Armour",
       "name": "Hexas Nightwear",
       "brief": "Armoured Clothing variant disguised as ordinary stylish clothing for Hexas Agents.",
-      "mechanic": "Source variant of Armoured Clothing: Hidden Armour 2, Kinematika, Thermo-Optical Camouflage. Use the base Armoured Clothing profile; no separate acquisition row is provided.",
+      "mechanic": "Light Armour 5; D+2 to discover armour; D−1 Stealth against visual surveillance while active.",
       "cost": "Variant — use Armoured Clothing",
       "category": "Armour",
       "subtype": "Armoured Clothing Variant",
       "loadoutEligible": true,
       "sourcePage": 71,
       "sourceRestriction": "Source variant; use base item",
-      "armourAutomation": false
+      "armourAutomation": true,
+      "v821LegacyReview": {
+        "original": "Source variant of Armoured Clothing: Hidden Armour 2, Kinematika, Thermo-Optical Camouflage. Use the base Armoured Clothing profile; no separate acquisition row is provided.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Poison",
@@ -20555,7 +20669,7 @@ window.INFINITY_DATA = {
       "type": "i-Kohl",
       "name": "i-Kohl Athnansaa",
       "brief": "Subtle cosmetic drug designed to cloud recent memory.",
-      "mechanic": "After a successful Stealth or Close Combat D2 application, the target becomes Staggered for 2 rounds and remembering the event becomes harder as described by the source.",
+      "mechanic": "Fictional game effect only: opposed Stealth or CC D2 at GM discretion; target Stunned one round if affected. No memory alteration or automatic success.",
       "rarity": "",
       "weight": "",
       "cost": "6+2§",
@@ -20565,13 +20679,17 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 74,
-      "sourceRestriction": "4 (Haqqislam 3)"
+      "sourceRestriction": "4 (Haqqislam 3)",
+      "v821LegacyReview": {
+        "original": "After a successful Stealth or Close Combat D2 application, the target becomes Staggered for 2 rounds and remembering the event becomes harder as described by the source.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "i-Kohl",
       "name": "i-Kohl Bilqis",
       "brief": "Target-tailored attraction and rapport cosmetic.",
-      "mechanic": "On physical contact, Persuade D1; spend up to 3 Momentum for bonus d20s on relevant attraction/seduction negotiation until sleep. Source raises Difficulty for normally unattracted targets and grants immunity after failure.",
+      "mechanic": "Fictional social utility only: in a mutually willing interaction, once per encounter +1d20 Persuade. No override of consent, automatic attraction, or effect on unwilling targets.",
       "rarity": "",
       "weight": "",
       "cost": "6+1§",
@@ -20581,7 +20699,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 74,
-      "sourceRestriction": "3 (Haqqislam 2)"
+      "sourceRestriction": "3 (Haqqislam 2)",
+      "v821LegacyReview": {
+        "original": "On physical contact, Persuade D1; spend up to 3 Momentum for bonus d20s on relevant attraction/seduction negotiation until sleep. Source raises Difficulty for normally unattracted targets and grants immunity after failure.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "i-Kohl",
@@ -20725,7 +20847,7 @@ window.INFINITY_DATA = {
       "type": "i-Kohl",
       "name": "i-Kohl Ta’riya-t",
       "brief": "Animal-calming i-Kohl formulation.",
-      "mechanic": "Animal Handling D1; spending 1 Momentum on Metanoia can make an animal friendly, suppress a guard alert, or provide bonus Momentum in social interaction with its owner. Intelligent/uplifted creatures are immune.",
+      "mechanic": "Animal Handling D1; on success spend 1 Momentum to calm ordinary animal for one scene. No effect on intelligent/uplifted creatures.",
       "rarity": "",
       "weight": "",
       "cost": "6+1§",
@@ -20735,7 +20857,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 74,
-      "sourceRestriction": "4 (Haqqislam 2)"
+      "sourceRestriction": "4 (Haqqislam 2)",
+      "v821LegacyReview": {
+        "original": "Animal Handling D1; spending 1 Momentum on Metanoia can make an animal friendly, suppress a guard alert, or provide bonus Momentum in social interaction with its owner. Intelligent/uplifted creatures are immune.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Program",
@@ -21667,7 +21793,7 @@ window.INFINITY_DATA = {
     },
     {
       "rarity": "",
-      "weight": "",
+      "weight": "Heavy",
       "loadoutConditional": false,
       "source": "Infinity RPG — PanOceania Faction Book",
       "sourceFile": "MUH050224 Infinity RPG - PanOceania Faction Book.pdf",
@@ -21675,14 +21801,18 @@ window.INFINITY_DATA = {
       "type": "Armour",
       "name": "Knight of Santiago Armour",
       "brief": "Powered Combat Armour variant for zero-g Santiago operations.",
-      "mechanic": "Source variant of Powered Combat Armour: incorporates a vac suit with three additional Oxygen Loads, two Parts of sealant/emergency patches, and a powered multitool. Use the base Powered Combat Armour profile; no separate acquisition row is provided.",
+      "mechanic": "Heavy Armour 15; integrated vac suit, three extra Oxygen Loads, two Parts and Powered Multitool. No extra Armour pool.",
       "cost": "Variant — use Powered Combat Armour",
       "category": "Armour",
       "subtype": "Powered Combat Armour Variant",
       "loadoutEligible": true,
       "sourcePage": 71,
       "sourceRestriction": "Source variant; use base item",
-      "armourAutomation": false
+      "armourAutomation": true,
+      "v821LegacyReview": {
+        "original": "Source variant of Powered Combat Armour: incorporates a vac suit with three additional Oxygen Loads, two Parts of sealant/emergency patches, and a powered multitool. Use the base Powered Combat Armour profile; no separate acquisition row is provided.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Armour",
@@ -23517,7 +23647,7 @@ window.INFINITY_DATA = {
       "type": "Augmentation",
       "name": "Nannie-Pump",
       "brief": "Heart-replacement pump for nanite therapy",
-      "mechanic": "ALEPH pp.68–69: Implanted nannie-synthesising artificial heart; +1 BTS and +1 Resolve; requires medical integration, software updates and Maintenance 1.",
+      "mechanic": "Installed and maintained implant. Once per encounter reduce incoming Firewall by 1; maximum Mental Stress +1 (manual cap, no refill). Does not stack with Nannies.",
       "rarity": "",
       "weight": "",
       "cost": "+§",
@@ -23530,7 +23660,11 @@ window.INFINITY_DATA = {
       "sourceRestriction": "1",
       "sourceProfile": "Aug, Comms; requires maintenance.",
       "legacyMechanic": "When assisting Medicine on Lhosts or synthetic bodies, reduce Difficulty by 1 once per recovery scene.",
-      "additionalSource": "Infinity RPG — Nomads Faction Book"
+      "additionalSource": "Infinity RPG — Nomads Faction Book",
+      "v821LegacyReview": {
+        "original": "ALEPH pp.68–69: Implanted nannie-synthesising artificial heart; +1 BTS and +1 Resolve; requires medical integration, software updates and Maintenance 1.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "name": "Nannies",
@@ -23538,7 +23672,7 @@ window.INFINITY_DATA = {
       "category": "Tool",
       "subtype": "Medical Nanites",
       "brief": "Blood-borne nanite medicine",
-      "mechanic": "ALEPH p.68: Daily blood-borne medical nanites give +1 BTS and +1 Resolve while maintained. Personalised initial analysis paid once per body; effects stop on missed maintenance and resume on payment.",
+      "mechanic": "While maintained, once per encounter reduce incoming Firewall by 1; maximum Mental Stress +1 (manual cap, no refill). Does not stack with Nannie-Pump.",
       "cost": "10+2§",
       "source": "Infinity RPG — ALEPH Faction Book",
       "sourcePage": 73,
@@ -23546,7 +23680,11 @@ window.INFINITY_DATA = {
       "rarity": "",
       "weight": "",
       "loadoutEligible": true,
-      "loadoutConditional": false
+      "loadoutConditional": false,
+      "v821LegacyReview": {
+        "original": "ALEPH p.68: Daily blood-borne medical nanites give +1 BTS and +1 Resolve while maintained. Personalised initial analysis paid once per body; effects stop on missed maintenance and resume on payment.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Defence System",
@@ -24155,7 +24293,7 @@ window.INFINITY_DATA = {
       "type": "Weapon",
       "name": "Numbfish (CC)",
       "brief": "A Sword of Office variant fitted with powerful shock capacitors for disabling suspects.",
-      "mechanic": "Sword of Office variant with Stun. Effects rolled while Parrying can be applied to the next attack to trigger Stun and extend the Staggered condition.",
+      "mechanic": "CC 5 ft, 5d6, two hands; spend 1 Momentum on hit to inflict Stunned one round. Once per round reroll one failed defensive CC die.",
       "rarity": "Variable",
       "weight": "Medium",
       "cost": "Variant",
@@ -24165,7 +24303,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Yu Jing Faction Book",
       "sourcePage": 93,
-      "attackSkill": "CC"
+      "attackSkill": "CC",
+      "v821LegacyReview": {
+        "original": "Sword of Office variant with Stun. Effects rolled while Parrying can be applied to the next attack to trigger Stun and extend the Staggered condition.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Resource",
@@ -24194,7 +24336,7 @@ window.INFINITY_DATA = {
       "type": "Augmentation",
       "name": "Odalisque Augmentation",
       "brief": "Aletheia super-soldier Silk enhancement.",
-      "mechanic": "Superhuman Personality 2; Psywar gains Grievous. Compatible with Silk Full-Body augmentations but incompatible with cybernetics/biografts. Source lists outsider prerequisites.",
+      "mechanic": "Installed full-body adaptation: +2d20 Persuade when relevant; once per encounter +1d6 Mental Stress on successful Psywar. No permanent Personality Rating; incompatible with other full-body cybernetic/biograft augmentations.",
       "rarity": "",
       "weight": "",
       "cost": "10+3§",
@@ -24204,13 +24346,17 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Haqqislam Supplement",
       "sourcePage": 73,
-      "sourceRestriction": "4 (Haqqislam 3)"
+      "sourceRestriction": "4 (Haqqislam 3)",
+      "v821LegacyReview": {
+        "original": "Superhuman Personality 2; Psywar gains Grievous. Compatible with Silk Full-Body augmentations but incompatible with cybernetics/biografts. Source lists outsider prerequisites.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Vehicle",
       "name": "Official Vehicle",
       "brief": "Ariadnan vehicle reference from the supplement.",
-      "mechanic": "Scale 1; Speed 3; Brawn/Strength 13 (+1); Armour 4; BTS 4; high-restriction Rodinan official vehicle.",
+      "mechanic": "Vehicle reference: Official Vehicle. Use dedicated workshop/host profile when available; otherwise GM records appropriate operating profile before use. Not personal equipment; no personal bonus.",
       "rarity": "Legendary",
       "weight": "Heavy",
       "cost": "2+3§",
@@ -24220,7 +24366,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Ariadna Supplement (Updated)",
       "sourcePage": 63,
-      "sourceRestriction": "5"
+      "sourceRestriction": "5",
+      "v821LegacyReview": {
+        "original": "Scale 1; Speed 3; Brawn/Strength 13 (+1); Armour 4; BTS 4; high-restriction Rodinan official vehicle.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Weapon",
@@ -24362,7 +24512,7 @@ window.INFINITY_DATA = {
       "type": "Vehicle",
       "name": "Ore Hauler",
       "brief": "Ariadnan vehicle reference from the supplement.",
-      "mechanic": "Scale 3; Speed 3; Brawn/Strength 16 (+3); Armour 4; BTS 1; heavy industrial transport.",
+      "mechanic": "Vehicle reference: Ore Hauler. Use dedicated workshop/host profile when available; otherwise GM records appropriate operating profile before use. Not personal equipment; no personal bonus.",
       "rarity": "Uncommon",
       "weight": "Heavy",
       "cost": "14+4§",
@@ -24372,7 +24522,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Ariadna Supplement (Updated)",
       "sourcePage": 63,
-      "sourceRestriction": "2"
+      "sourceRestriction": "2",
+      "v821LegacyReview": {
+        "original": "Scale 3; Speed 3; Brawn/Strength 16 (+3); Armour 4; BTS 1; heavy industrial transport.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "name": "Overwatch Remote",
@@ -24637,7 +24791,7 @@ window.INFINITY_DATA = {
       "type": "Camouflage",
       "name": "Photoreactive Coating",
       "brief": "DARPS-developed adaptive coating popular with off-world mercenaries.",
-      "mechanic": "Source camouflage upgrade; bulk purchases are easier than normal. Treat as an equipment modification rather than body armour.",
+      "mechanic": "Equipment modification: D−1 Stealth against visual surveillance when coated item is being concealed. No separate Armour.",
       "rarity": "Common",
       "weight": "Light",
       "cost": "5+4§",
@@ -24647,7 +24801,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Ariadna Supplement (Updated)",
       "sourcePage": 63,
-      "sourceRestriction": "1"
+      "sourceRestriction": "1",
+      "v821LegacyReview": {
+        "original": "Source camouflage upgrade; bulk purchases are easier than normal. Treat as an equipment modification rather than body armour.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Weapon",
@@ -25104,7 +25262,7 @@ window.INFINITY_DATA = {
       "type": "Lhost",
       "name": "Proxy Mk.0-5 i-Lhost",
       "brief": "A proxy body platform for ALEPH or Posthuman characters.",
-      "mechanic": "Narrative body option. Supports multi-body or remote-presence concepts with GM permission.",
+      "mechanic": "Host body reference, not personal equipment. GM records selected body through existing Host / Heritage controls; no inventory bonus.",
       "rarity": "Very Rare",
       "weight": "Heavy",
       "cost": "18000",
@@ -25118,7 +25276,12 @@ window.INFINITY_DATA = {
         "status": "unverified",
         "matchType": "none",
         "note": "No exact item acquisition-table entry verified in the supplied Corebook. Player's Guide PDF not supplied; other sourcebook or custom rules may apply."
-      }
+      },
+      "v821LegacyReview": {
+        "original": "Narrative body option. Supports multi-body or remote-presence concepts with GM permission.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      },
+      "v82RandomEligible": false
     },
     {
       "name": "Proxy Mk.1 i-Lhost",
@@ -29327,7 +29490,7 @@ window.INFINITY_DATA = {
       "type": "Vehicle",
       "name": "Trail Bike",
       "brief": "Ariadnan vehicle reference from the supplement.",
-      "mechanic": "Scale 0; Speed 3; Brawn/Strength 8; Armour 1; light frontier bike.",
+      "mechanic": "Vehicle reference: Trail Bike. Use dedicated workshop/host profile when available; otherwise GM records appropriate operating profile before use. Not personal equipment; no personal bonus.",
       "rarity": "Common",
       "weight": "Heavy",
       "cost": "7+2§",
@@ -29337,7 +29500,11 @@ window.INFINITY_DATA = {
       "loadoutConditional": false,
       "source": "Infinity RPG — Ariadna Supplement (Updated)",
       "sourcePage": 63,
-      "sourceRestriction": "1"
+      "sourceRestriction": "1",
+      "v821LegacyReview": {
+        "original": "Scale 0; Speed 3; Brawn/Strength 8; Armour 1; light frontier bike.",
+        "classification": "Custom House Rule — legacy catalogue adaptation; source provenance unchanged"
+      }
     },
     {
       "type": "Remote",
@@ -32813,7 +32980,6 @@ window.INFINITY_DATA = {
       "Apex Ammunition",
       "AR Eye Implants",
       "Arachne Blackbox",
-      "Ariadnan Utility Vehicle (AUV)",
       "Armour - Armoured Clothing",
       "Armour - Ballistic Vest",
       "Armour - Buffalo Powered",
@@ -32840,7 +33006,6 @@ window.INFINITY_DATA = {
       "Armour - Sports Padding",
       "Armour - Subdermal Graft",
       "Armour - USARF Fighting Uniform",
-      "Arroaz Skimmer",
       "Attribute Augmentation (Silk)",
       "Attribute Augmentation X (Biografted)",
       "Attribute Augmentation X (Cyber)",
@@ -32849,7 +33014,6 @@ window.INFINITY_DATA = {
       "Baba",
       "Baba/Yaga",
       "Backpack",
-      "Backwoods ATV",
       "Baekdusan",
       "Bagh-Mari Armour",
       "Bakunin Social Energy Ledger",
@@ -32878,7 +33042,6 @@ window.INFINITY_DATA = {
       "Casemod",
       "Caskuda Jewellery",
       "Chameleon Suit",
-      "Chisisi Ark X",
       "Chongqing Quantronic Security Kit",
       "Circular Crew Vacc Suit",
       "Citplant",
@@ -32901,7 +33064,6 @@ window.INFINITY_DATA = {
       "Covert Dermal Grafts",
       "Crane Armour",
       "Crashsuit - S&J Zephyr Armour",
-      "CrazyKoala Mine (BS)",
       "Croc Mine",
       "Crowbar",
       "Cube 2.0",
@@ -33028,7 +33190,6 @@ window.INFINITY_DATA = {
       "Knight of Santiago Armour",
       "Krab Gauntlet, VaNk",
       "L-gland",
-      "Laboratory (Corporate Lease)",
       "Lantern",
       "Li-Turing Kit",
       "Light Combat Armour - Bashi Bazouk Armour",
@@ -33080,11 +33241,9 @@ window.INFINITY_DATA = {
       "Null",
       "Nullifier",
       "Odalisque Augmentation",
-      "Official Vehicle",
       "Old Steely",
       "Optical Disruption Device",
       "Orb-Light",
-      "Ore Hauler",
       "Pain Filters",
       "Palad Khik Ammo",
       "Parachute",
@@ -33099,7 +33258,6 @@ window.INFINITY_DATA = {
       "Powered Multitool",
       "Praxis Bodymod Kit",
       "Pressure Suit",
-      "Proxy Mk.0-5 i-Lhost",
       "Psychoanalysis Suite",
       "Rebreather",
       "Recall",
@@ -33152,7 +33310,6 @@ window.INFINITY_DATA = {
       "Stealth Repeater",
       "Strides",
       "Super-Jump",
-      "Surgical Bay",
       "Surgical Waldo I",
       "Surgical Waldo II",
       "Surgical Waldo III",
@@ -33172,7 +33329,6 @@ window.INFINITY_DATA = {
       "Tattletale Grenade",
       "Tattletale Grenade (BS)",
       "TF Coat",
-      "Theraic Pod X",
       "Thermo-Optical Camouflage",
       "Thermo-Tactical Visor (MSV L2)",
       "Thunka Charges",
@@ -33180,7 +33336,6 @@ window.INFINITY_DATA = {
       "Toque-Farra Spines",
       "Torch Light",
       "Tracking Collar",
-      "Trail Bike",
       "Traktor Mul Control Device",
       "Trauma Analysis and Neutralisation Kit (TANK)",
       "Tunguska Data Vault Key",
@@ -46897,7 +47052,7 @@ window.INFINITY_DATA = {
     "sourceInformed": 69,
     "mechanicalStatus": "Custom conversions defined; contextual effects adjudicated by GM; automated feature verification pending",
     "originalApproval": "V82 fixture retained; V82.1 overlay supersedes Hold rows only",
-    "legacyReconciled": 122,
+    "legacyReconciled": 162,
     "legacyScanned": 481,
     "restoredSelectable": 46
   }
