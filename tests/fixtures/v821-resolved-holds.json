@@ -1,0 +1,1281 @@
+{
+  "rows": [
+    {
+      "group": "traits",
+      "name": "Antipode",
+      "effect": "Host / Heritage only. Use existing Antipode modifiers and no-Firewall restrictions. +2d20 Observation by scent; no duplicate host bonuses or extra Armour.",
+      "classification": "Custom House Rule — original supplement unavailable"
+    },
+    {
+      "group": "traits",
+      "name": "Brand Loyalist",
+      "effect": "Record one signature Americolt Eagle, Ojotnik or Teseum Hatchet in a normal weapon slot at creation. D+1 on first attack with an unfamiliar weapon per encounter. No extra slot or repeat grant.",
+      "classification": "Custom House Rule — original supplement unavailable"
+    },
+    {
+      "group": "traits",
+      "name": "Crushing Expectations",
+      "effect": "+1 Discipline Rating through the existing lifepath grant. Maximum HP −1 while retained (manual cap; never subtract repeatedly from current HP).",
+      "classification": "Custom House Rule — source-informed"
+    },
+    {
+      "group": "traits",
+      "name": "Disabled",
+      "effect": "Agree the fictional impairment and accommodations with player and GM. D+1 on movement directly affected by the impairment; D−1 Discipline, minimum D1.",
+      "classification": "Custom House Rule — original supplement unavailable"
+    },
+    {
+      "group": "traits",
+      "name": "Dogface",
+      "effect": "Host / Heritage only. Use existing transformation controls and recovery rules; +2d20 Observation by scent. No additional Trait Rating, Armour or healing.",
+      "classification": "Custom House Rule — original supplement unavailable"
+    },
+    {
+      "group": "traits",
+      "name": "Freeze Response",
+      "effect": "D+1 Persuade or Lifestyle when interaction with Haqqislam faction members triggers established anxiety.",
+      "classification": "Custom House Rule — source-informed"
+    },
+    {
+      "group": "traits",
+      "name": "It Takes One to Know One",
+      "effect": "Choose jail history (leave skill choice blank) or GM-recorded debt and select Thievery for +1 Rating once. No repeated grant.",
+      "classification": "Custom House Rule — original supplement unavailable"
+    },
+    {
+      "group": "traits",
+      "name": "Patriot",
+      "effect": "Once per session D−1 Lifestyle for routine non-monetary assistance from a sympathetic faction contact.",
+      "classification": "Custom House Rule — original supplement unavailable"
+    },
+    {
+      "group": "traits",
+      "name": "Rockstar",
+      "effect": "D−1 Lifestyle in recognized performance or celebrity contexts. Any fictional dependency is agreed with player and GM; no automatic supplies.",
+      "classification": "Custom House Rule — original supplement unavailable"
+    },
+    {
+      "group": "traits",
+      "name": "Sālik!",
+      "effect": "Maximum Mental Stress +1 while retained; manually record adjusted cap. May stack once with Vengeful. No current-track refill.",
+      "classification": "Custom House Rule — source-informed"
+    },
+    {
+      "group": "traits",
+      "name": "True Grit",
+      "effect": "Record +1 Infinity Point manually on first acquisition only; never on load, rest or session start.",
+      "classification": "Custom House Rule — original supplement unavailable"
+    },
+    {
+      "group": "traits",
+      "name": "Vengeful",
+      "effect": "Maximum Mental Stress +1 while retained; manually record adjusted cap. May stack once with Sālik!. No current-track refill.",
+      "classification": "Custom House Rule — source-informed"
+    },
+    {
+      "group": "traits",
+      "name": "Weak Immune System",
+      "effect": "Maximum HP −1 while retained (manual cap); a fictional contagion already causing HP damage deals +1d6. Remove drawback only after GM-approved medical downtime.",
+      "classification": "Custom House Rule — source-informed"
+    },
+    {
+      "group": "traits",
+      "name": "Wolfsbane",
+      "effect": "Once per encounter gain 1 bonus Momentum on successful Command to rally allies against a hostile threat.",
+      "classification": "Custom House Rule — original supplement unavailable"
+    },
+    {
+      "group": "traits",
+      "name": "Wulver",
+      "effect": "Host / Heritage only. Use existing Wulver modifiers and HP adjustment; +2d20 Observation by scent. No duplicate Trait bonuses.",
+      "classification": "Custom House Rule — original supplement unavailable"
+    },
+    {
+      "group": "equipment",
+      "name": "Aditya i-Lhost",
+      "effect": "Host body reference, not portable. Aditya i-Lhost is selected during GM-supervised resurrection or transfer; record body identity and use existing Host / Heritage rules. No separate inventory Rating, Armour or recovery grant.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": false,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "AECM",
+      "effect": "Standard Action: activate on one connected ally/remote within 60 ft. Until your next turn, hostile guided or sensor-assisted attacks against that target are D+2 (maximum D5); no effect on ordinary attacks or stacking with ECM.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Agamemnon",
+      "effect": "Standard Action Hacking D1 on controlled remote within device range. Success: +2d20 to its next Agility-, Brawn- or Coordination-based test this round; afterward lose 1 Structure. Once per remote per round; Tech D2 during downtime repairs normally.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Agora Suite",
+      "effect": "Staffed confidential negotiation facility, not portable. +2d20 Hacking to encrypt meeting data; once per round reduce incoming Firewall damage from intercept attempts by 2. No effect outside suite.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": false,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Alpenstock X",
+      "effect": "Choose Rank I–III on acquisition; use configured climbing/heritage weapon profile.",
+      "classification": "Custom House Rule — source-informed",
+      "config": {
+        "kind": "rank",
+        "options": [
+          {
+            "value": "1",
+            "label": "Rank I",
+            "mechanic": "CC 5 ft, 4d6, two hands. D−1 Acrobatics climbing; once per encounter +1d20 Persuade with recognizing Svalarheiman when displayed. Spend 1 Momentum on hit to inflict Stunned; non-hackable."
+          },
+          {
+            "value": "2",
+            "label": "Rank II",
+            "mechanic": "CC 5 ft, 4d6, two hands. D−1 Acrobatics climbing; once per encounter +2d20 Persuade with recognizing Svalarheiman when displayed. Spend 1 Momentum on hit to inflict Stunned; non-hackable."
+          },
+          {
+            "value": "3",
+            "label": "Rank III",
+            "mechanic": "CC 5 ft, 4d6, two hands. D−1 Acrobatics climbing; once per encounter +3d20 Persuade with recognizing Svalarheiman when displayed. Spend 1 Momentum on hit to inflict Stunned; non-hackable."
+          }
+        ]
+      },
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Americolt Eagle (BS)",
+      "effect": "BS 30 ft, 5d6, two hands, ignore 1 Armour; spend 1 Momentum on hit to inflict Prone. Brawn 12 or less: attack D+1. Non-hackable.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Amygdawire Augmentation",
+      "effect": "Requires neural hacking device. Minor Action toggle; active: +1d20 Infowar Hacking, but Firewall damage actually suffered also deals equal Mental Stress damage.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "AnyRez (D0)",
+      "effect": "Prepaid black-market resurrection service, not portable. At death GM resolves Persuade D0 for coverage. Success arranges replacement during downtime; failure requires GM-recorded defect or debt before replacement. No combat revival or repeated track refill.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": false,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "AnyRez (D1)",
+      "effect": "Prepaid black-market resurrection service, not portable. At death GM resolves Persuade D1 for coverage. Success arranges replacement during downtime; failure requires GM-recorded defect or debt before replacement. No combat revival or repeated track refill.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": false,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "AnyRez (D2)",
+      "effect": "Prepaid black-market resurrection service, not portable. At death GM resolves Persuade D2 for coverage. Success arranges replacement during downtime; failure requires GM-recorded defect or debt before replacement. No combat revival or repeated track refill.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": false,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "AnyRez (D3)",
+      "effect": "Prepaid black-market resurrection service, not portable. At death GM resolves Persuade D3 for coverage. Success arranges replacement during downtime; failure requires GM-recorded defect or debt before replacement. No combat revival or repeated track refill.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": false,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "AnyRez (D4)",
+      "effect": "Prepaid black-market resurrection service, not portable. At death GM resolves Persuade D4 for coverage. Success arranges replacement during downtime; failure requires GM-recorded defect or debt before replacement. No combat revival or repeated track refill.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": false,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Ariadnan HMG (BS)",
+      "effect": "BS long range, 6d6, two hands or mounted; T2 ammunition ignores 2 Armour. Spend 1 Momentum on hit for 2d6 to one additional target within approved area.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Baba/Yaga",
+      "effect": "Fictional downtime consumable: once per long rest, supervised Psychology D2; success recover 1d6 Mental Stress. User cannot act during rest. No combat use.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Bocce Grenade",
+      "effect": "BS 30 ft, 5d6, single-use small area template. D−1 when throwing around suitable cover. Spend 1 Momentum on hit to inflict Stunned or Deafend, not both.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Bodhisattva Lhost",
+      "effect": "Host body reference, not portable. Bodhisattva Lhost is selected during GM-supervised resurrection or transfer; record body identity and use existing Host / Heritage rules. No separate inventory Rating, Armour or recovery grant.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": false,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Chest Mine (BS)",
+      "effect": "BS 30 ft, 5d6, mounted, single-use small area template; ignore 1 Armour. Use only an approved game template.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "CLAW-2 Black Widow",
+      "effect": "Hacking, device range, 3d6 Firewall. On hit spend 3 Momentum instead of damage to reset target Firewall and impose D+2 on connected actions for 2 rounds; each such action costs 1d6 Firewall. Tech or Hacking D2 Standard Action removes effect.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Cobra Baton (CC)",
+      "effect": "CC 5 ft, 4d6, one hand. Spend 1 Momentum on hit to inflict Stunned or Prone, not both.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Crane Armour",
+      "effect": "Heavy Armour 15. Integrated Nanopulser, X-Visor, recorder, beacon and one sensor selected on acquisition use existing gear rules; no duplicate bonuses or extra slots.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "D.E.P. (BS)",
+      "effect": "BS long range, 5d6, two hands, one loaded shot; ignore 2 Armour against vehicles/objects. Reload by Standard Action Tech D1 with spare reload.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Dog-Bowl Jersey X",
+      "effect": "Choose Rank I–III for affiliation benefit; no Armour.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "config": {
+        "kind": "rank",
+        "options": [
+          {
+            "value": "1",
+            "label": "Rank I",
+            "mechanic": "Non-hackable clothing; once per encounter +1d20 Lifestyle for genuine recognized Dog-Bowl affiliation. No pooled Armour."
+          },
+          {
+            "value": "2",
+            "label": "Rank II",
+            "mechanic": "Non-hackable clothing; once per encounter +2d20 Lifestyle for genuine recognized Dog-Bowl affiliation. No pooled Armour."
+          },
+          {
+            "value": "3",
+            "label": "Rank III",
+            "mechanic": "Non-hackable clothing; once per encounter +3d20 Lifestyle for genuine recognized Dog-Bowl affiliation. No pooled Armour."
+          }
+        ]
+      },
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Dueling Bracers (CC)",
+      "effect": "Worn bracers add +1d6 to unarmed CC hits. Once per round spend 1 Momentum to reroll one failed defensive CC die. No pooled Armour.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "E/Mauler Deployable",
+      "effect": "Fictional single-use game deployable. Standard Action deploy; when triggered, eligible electronic target Hacking D2 or 5d6 Firewall damage. No HP damage to ordinary biological targets.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "E/Mauler, Non-Hackable (BS)",
+      "effect": "BS 30 ft, one-use small area template; eligible electronic targets suffer 5d6 Firewall on hit. No HP damage to ordinary biological targets; non-hackable.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Eagle Ammunition",
+      "effect": "Compatible weapon only: ignore 3 Armour on hit; attack readily detectable. No stacking special ammo.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Fanous Remote",
+      "effect": "Remote workshop/reference. Fast scout/repeater; use existing Electric Pulse, Flash Pulse and Sniffer profiles when fitted. GM records remote tracks and controller. No personal bonus.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": false,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Flammenspeer",
+      "effect": "BS long range, 5d6, two hands, medium area template. Spend 1 Momentum on hit to inflict Burned; smoke obscures area 2 rounds. Two loaded shots; Tech D1 Standard Action reload.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Flashsocket",
+      "effect": "Record one supported program and one other sacrificed non-IC program slot. Prepare in one hour, Tech D2. Use prepared program once as Minor Action, +1d20 and +2d6 if damaging. Sacrificed slot unavailable while prepared; reprepare before reuse.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Fulgor Rifle (BS)",
+      "effect": "BS 60 ft, 5d6, two hands. Choose rifle or integrated Light Flamethrower (4d6, small template, existing Burned rule) per attack. Tech D0 to swap/repair secondary attachment with parts.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Fusebox",
+      "effect": "+1d20 Tech to establish, repair or isolate an electrical circuit using this connected tool; no permanent Rating.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Garn Grub",
+      "effect": "Fictional one-use zero-g ration: after exposure ends, remove one Fatigued condition caused specifically by space sickness. No HP recovery.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "GemmaGeist",
+      "effect": "Geist service. Each request takes 1d20 rounds to receive response. Once per encounter +1d20 on relevant Analysis or Lifestyle with assistance. Trace attempts through service D+1 except Bureau Toth.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": false,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Glavar Powder",
+      "effect": "Fictional downtime consumable: supervised Psychology D2; success recover 1d6 Mental Stress. Until next rest unrelated tests D+2. Once per long rest.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "H-12 Ammo",
+      "effect": "Compatible H-12 weapon only: spend 1 Momentum on hit for +1d6; Brawn 12 or less attack D+1. No stacking special ammo.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "H-12 Pistol (BS)",
+      "effect": "BS 60 ft, 5d6, two hands; H-12 Ammo effect applies. Spend 1 Momentum on hit to inflict Prone instead of ammo damage bonus.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Heavy Shotgun (BS)",
+      "effect": "BS 30 ft, 6d6, two hands/mounted. Normal shells small area or AP slugs ignore 3 Armour; choose one mode. Spend 1 Momentum on hit to inflict Prone.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Hopak Ammunition",
+      "effect": "Uragan MRL mode only: 5d6 small area; spend 1 Momentum on hit to inflict Pinned down. Not standalone weapon.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Idaho",
+      "effect": "Installed modification: host one approved AI locally; designate one non-IC program slot unavailable while hosting. Once per encounter +2d20 on device test assisted by active AI. No independent turn or permanent Rating.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Iron Turtle Suit",
+      "effect": "Heavy Armour 15, integrated oxygen. Minor Action activate: +2d6 unarmed damage, D+1 Agility/Awareness/Coordination tests, movement halved. Minor Action deactivate. No extra Armour.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "J-Tabby Socks",
+      "effect": "Footwear, no pooled Armour. +1d20 Acrobatics to maintain grip on compatible surfaces.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Karkata Remote",
+      "effect": "Remote workshop/reference only. Pilot-operated agile remote; use GM-recorded remote profile and approved integrated tools/weapons. No personal bonus.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": false,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Katyusha Ammunition",
+      "effect": "Uragan MRL mode only: medium area template, 4d6 instead of base profile. No standalone attack.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Khat/un Augmentation X",
+      "effect": "Choose 1–3 favored main skill groups and one different penalized group. Once per session favored subskill advance costs 4 earned Momentum instead of 5; penalized group costs 6. Monthly maintenance; inactive if missed. No automatic Rating gain.",
+      "classification": "Custom House Rule — source-informed",
+      "config": {
+        "kind": "custom",
+        "prompt": "Record 1–3 favored main skill groups and one different penalized group."
+      },
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Khonsu",
+      "effect": "Standard Action protect connected system within 60 ft until next turn. Reaction to hostile command imposing Controlled (Hack): spend normal Reaction Momentum and win opposed Hacking to cancel command/condition, not its damage.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Ki-rin Ammo X",
+      "effect": "Choose Rank I–III for tracking duration; compatible weapon only.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "config": {
+        "kind": "rank",
+        "options": [
+          {
+            "value": "1",
+            "label": "Rank I",
+            "mechanic": "Compatible tracking ammunition; hit tags target for 1 month(s) or until Medicine/Tech D2 removes tag. No HP damage; compatible scanner required."
+          },
+          {
+            "value": "2",
+            "label": "Rank II",
+            "mechanic": "Compatible tracking ammunition; hit tags target for 2 month(s) or until Medicine/Tech D2 removes tag. No HP damage; compatible scanner required."
+          },
+          {
+            "value": "3",
+            "label": "Rank III",
+            "mechanic": "Compatible tracking ammunition; hit tags target for 3 month(s) or until Medicine/Tech D2 removes tag. No HP damage; compatible scanner required."
+          }
+        ]
+      },
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Krab Gauntlet, VaNk",
+      "effect": "Integrated Panzerfaust (6d6, two loaded shots, existing Anti-Material rule). +1d20 long-range BS with it. Tech D1 Standard Action reload; Brawn below 12 causes D+1 Agility tests while worn. No pooled Armour.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "L-gland",
+      "effect": "GM-controlled Cube 2.0 anti-compromise safeguard. When compromised, GM may isolate Cube from network/backups; record consequence narratively. No automatic injury, death or combat bonus.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Lizard Suit",
+      "effect": "Light Armour 5. Integrated holdout pistol and knife use existing profiles if recorded; no extra slots/attacks. Incoming Firewall damage +1 while relying on suit filters.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Long Jehans",
+      "effect": "Concealed clothing: D+1 to find small item hidden in lining. No full Armour pool or extra slot.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Loudcast Box X",
+      "effect": "Choose Rank I–III for broadcast duration.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "config": {
+        "kind": "rank",
+        "options": [
+          {
+            "value": "1",
+            "label": "Rank I",
+            "mechanic": "Tech D1 establish public broadcast within 3 km; duration 1d20 rounds. Record/transmit accessible material. No general Hacking bonus."
+          },
+          {
+            "value": "2",
+            "label": "Rank II",
+            "mechanic": "Tech D1 establish public broadcast within 3 km; duration 2d20 rounds. Record/transmit accessible material. No general Hacking bonus."
+          },
+          {
+            "value": "3",
+            "label": "Rank III",
+            "mechanic": "Tech D1 establish public broadcast within 3 km; duration 3d20 rounds. Record/transmit accessible material. No general Hacking bonus."
+          }
+        ]
+      },
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Lunar Dragon Module X",
+      "effect": "Garage only; choose purpose. Passenger capacity 1–40 recorded; medical/workshop +1d20 relevant Medicine/Tech inside; storage no numerical bonus.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "config": {
+        "kind": "custom",
+        "prompt": "Record passenger (capacity 1–40), medical, workshop or storage module and garage assignment."
+      },
+      "loadoutEligible": false,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "MaiSa Armour",
+      "effect": "Light Armour 5; integrated grip pads and jump pack. +1d20 and 1 bonus Momentum on successful Pilot in freefall or Extraplanetary in zero-g if Agility 12+. No duplicate mobility bonus.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Mess",
+      "effect": "Fictional one-use downtime consumable: recover 1d6 Mental Stress; until next long rest +1d20 Observation and D+2 on other Intelligence-based tests. No repeat use.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Mgomo Tube (BS)",
+      "effect": "BS 60 ft, 5d6, two hands, single use; spend 1 Momentum on hit to inflict Restrained or Stunned, not both.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Mílù Hovercycle X",
+      "effect": "Garage vehicle only; choose chassis Rank I–III; use configured profile.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "config": {
+        "kind": "rank",
+        "options": [
+          {
+            "value": "1",
+            "label": "Rank I",
+            "mechanic": "Garage chassis rank 1; amphibious, one rider/passenger, movement 60 ft, Structure 9, Armour 5, Firewall 8. Passengers ignore cruising movement penalty; evasive Pilot D+1."
+          },
+          {
+            "value": "2",
+            "label": "Rank II",
+            "mechanic": "Garage chassis rank 2; amphibious, one rider/passenger, movement 60 ft, Structure 10, Armour 5, Firewall 8. Passengers ignore cruising movement penalty; evasive Pilot D+1."
+          },
+          {
+            "value": "3",
+            "label": "Rank III",
+            "mechanic": "Garage chassis rank 3; amphibious, one rider/passenger, movement 60 ft, Structure 11, Armour 5, Firewall 8. Passengers ignore cruising movement penalty; evasive Pilot D+1."
+          }
+        ]
+      },
+      "loadoutEligible": false,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Mk12 Rifle (BS)",
+      "effect": "BS 60 ft, 5d6, two hands. H-12 Ammo applies; spend 1 Momentum on hit to inflict Prone instead of ammo damage bonus.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Mobility Armour",
+      "effect": "Heavy Armour 15. D+2 Acrobatics unless Agility 13+, Brawn 12+ and three Acrobatics Talents. Tech D1 during rest repairs damaged Armour normally; no automatic recovery.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Molotok (BS)",
+      "effect": "BS 60 ft, 5d6, two hands, ignore 2 Armour. Spend 1 Momentum on hit for 2d6 to one additional target in approved small area.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Mother-Forge",
+      "effect": "Portable fabrication kit. Once per encounter 2 bonus Momentum on successful Medicine or Tech using active tools. Parts required for fabrication; Tech D4 removes security lock. No extra revival or slots.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Multithreaded Consciousness",
+      "effect": "Cube 2.0 posthuman adaptation. After GM-recorded installation/acclimation, D−2 Discipline to resist resurrection dysmorphia; ignore sheut-shredding narrative hazard. No extra action or recovery.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Naught (1 day’s dose)",
+      "effect": "Fictional daily service: once per encounter reduce incoming Firewall damage by 1 (minimum 0). No stacking with monthly subscription.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Naughties (1 month)",
+      "effect": "Fictional monthly service: while active once per encounter reduce incoming Firewall damage by 1. No stacking with daily Naught.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Neurocinetics Augmentation",
+      "effect": "Minor Action toggle. While active once per round reduce Warfare Reaction Momentum cost by 1 (minimum 0); suffer 1d6 HP after using reduction. No extra action or free Talent.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Nomad Spear X (CC)",
+      "effect": "CC 10 ft, 4d6, two hands; thrown BS 30 ft. Choose 0–3 distinct mods: concealed (D+1 detection), guided (D−1 BS marked target), piercing (ignore 2 Armour), tether (Athletics D1 retrieve), toxic (spend 1 Momentum inflict Poisoned).",
+      "classification": "Custom House Rule — source-informed",
+      "config": {
+        "kind": "custom",
+        "prompt": "Record 0–3 distinct mods: concealed, guided, piercing, tether, toxic."
+      },
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Null",
+      "effect": "Standard Action activate: neural-linked targets within 60 ft make Discipline D2 or suffer Blinded for 2 rounds in affected quantronic environment. Allies not exempt.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Ojotnik (BS)",
+      "effect": "BS 60 ft, 6d6, two hands, ignore 2 Armour; non-hackable.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Old Steely",
+      "effect": "Fictional consumable once per long rest: +2d20 Awareness or Willpower tests for one scene; at scene end suffer 2d6 Mental Stress.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Palad Khik Ammo",
+      "effect": "Compatible launcher only: successful BS attack uses small area template and 4d6 instead of base profile. Single use.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Pet X (tiny/small/large)",
+      "effect": "Choose size and role. Once per encounter +1d20 Observation (scout), Survival (tracker) or Animal Handling (companion) when assisting within 30 ft. GM records pet tracks; no independent attack.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "config": {
+        "kind": "custom",
+        "prompt": "Record tiny/small/large and scout/tracker/companion role."
+      },
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Portable Autocannon (BS)",
+      "effect": "BS long range, 6d6, mounted or two hands; ignore 3 Armour against vehicles/objects; non-hackable.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Proxy Mk.1 i-Lhost",
+      "effect": "Host body reference, not portable. Proxy Mk.1 i-Lhost is selected during GM-supervised resurrection or transfer; record body identity and use existing Host / Heritage rules. No separate inventory Rating, Armour or recovery grant.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": false,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Proxy Mk.2 i-Lhost",
+      "effect": "Host body reference, not portable. Proxy Mk.2 i-Lhost is selected during GM-supervised resurrection or transfer; record body identity and use existing Host / Heritage rules. No separate inventory Rating, Armour or recovery grant.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": false,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Proxy Mk.3 i-Lhost",
+      "effect": "Host body reference, not portable. Proxy Mk.3 i-Lhost is selected during GM-supervised resurrection or transfer; record body identity and use existing Host / Heritage rules. No separate inventory Rating, Armour or recovery grant.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": false,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Proxy Mk.4 i-Lhost",
+      "effect": "Host body reference, not portable. Proxy Mk.4 i-Lhost is selected during GM-supervised resurrection or transfer; record body identity and use existing Host / Heritage rules. No separate inventory Rating, Armour or recovery grant.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": false,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Proxy Mk.5 i-Lhost",
+      "effect": "Host body reference, not portable. Proxy Mk.5 i-Lhost is selected during GM-supervised resurrection or transfer; record body identity and use existing Host / Heritage rules. No separate inventory Rating, Armour or recovery grant.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": false,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Rippa Board X",
+      "effect": "Garage only; choose Rank I–III and configured tracks. No personal Armour.",
+      "classification": "Custom House Rule — source-informed",
+      "config": {
+        "kind": "rank",
+        "options": [
+          {
+            "value": "1",
+            "label": "Rank I",
+            "mechanic": "Garage aquatic sled, one rider, movement 45 ft, Structure 6, Firewall 5, Armour 5. +1d20 Acrobatics stunts; +0d20 Pilot obstacles. Agility below 10: D+1 on those tests."
+          },
+          {
+            "value": "2",
+            "label": "Rank II",
+            "mechanic": "Garage aquatic sled, one rider, movement 60 ft, Structure 5, Firewall 5, Armour 5. +2d20 Acrobatics stunts; +1d20 Pilot obstacles. Agility below 11: D+1 on those tests."
+          },
+          {
+            "value": "3",
+            "label": "Rank III",
+            "mechanic": "Garage aquatic sled, one rider, movement 75 ft, Structure 4, Firewall 5, Armour 5. +3d20 Acrobatics stunts; +2d20 Pilot obstacles. Agility below 12: D+1 on those tests."
+          }
+        ]
+      },
+      "loadoutEligible": false,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Rucksack X",
+      "effect": "Choose Rank I–III; no extra slots.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "config": {
+        "kind": "rank",
+        "options": [
+          {
+            "value": "1",
+            "label": "Rank I",
+            "mechanic": "Ordinary gear within normal slots."
+          },
+          {
+            "value": "2",
+            "label": "Rank II",
+            "mechanic": "Ordinary gear within normal slots. Includes locational beacon."
+          },
+          {
+            "value": "3",
+            "label": "Rank III",
+            "mechanic": "Ordinary gear within normal slots. Includes locational beacon. Once per encounter reroll one failed Survival die retrieving packed survival gear."
+          }
+        ]
+      },
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Rui Shi Remote",
+      "effect": "Remote workshop/reference. Structure 12, Firewall 10, Resolve 8, Armour 0; repeater and Spitfire use existing profiles; control required.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": false,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Sgian Dubh (CC)",
+      "effect": "CC 5 ft, 3d6, one hand; D+2 to discover while concealed, non-hackable.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Skaði Lhost",
+      "effect": "Host body reference, not portable. Skaði Lhost is selected during GM-supervised resurrection or transfer; record body identity and use existing Host / Heritage rules. No separate inventory Rating, Armour or recovery grant.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": false,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Skeletal Reinforcement X",
+      "effect": "Choose Rank I–III at surgery; Brawn increase propagates to subskills; highest Brawn augmentation only.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "config": {
+        "kind": "rank",
+        "options": [
+          {
+            "value": "1",
+            "label": "Rank I",
+            "mechanic": "Surgical installation: +1 Brawn and corresponding subskill Ratings, subject to main Rating cap; +1d6 unarmed damage. No pooled Armour; highest Brawn augmentation only."
+          },
+          {
+            "value": "2",
+            "label": "Rank II",
+            "mechanic": "Surgical installation: +2 Brawn and corresponding subskill Ratings, subject to main Rating cap; +2d6 unarmed damage. No pooled Armour; highest Brawn augmentation only."
+          },
+          {
+            "value": "3",
+            "label": "Rank III",
+            "mechanic": "Surgical installation: +3 Brawn and corresponding subskill Ratings, subject to main Rating cap; +3d6 unarmed damage. No pooled Armour; highest Brawn augmentation only."
+          }
+        ]
+      },
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Slag-cannon (BS)",
+      "effect": "BS long range in vacuum, 30 ft in atmosphere; 5d6, two hands, ignore 2 Armour; spend 1 Momentum on hit to inflict Burned. Tech D1 Standard Action reload with resource.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Slammer (Ammo Type) (CC)",
+      "effect": "CC 5 ft, 4d6, one hand, disposable. Choose Normal (no extra effect), AP (ignore 2 Armour), or T2 (+1d6); no area or nonlethal ammo.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Smart Grenade Launcher",
+      "effect": "BS 60 ft, 5d6, small area template; active Comms required. D−1 when guided by allied marker; no dumb mode.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Smart MULTI Pistol",
+      "effect": "BS 30 ft, 4d6, one hand; Normal, AP (ignore 2 Armour), or Nonlethal (Mental Stress instead of HP). +1d20 with active integrated guidance; one mode.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Smart MULTI Sniper Rifle",
+      "effect": "BS long range, 6d6, two hands; Normal, AP (ignore 2 Armour), or Anti-Material (ignore 3 Armour against vehicle/object). D−1 against target marked by allied guidance.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Sparrowfall",
+      "effect": "Standard Action Hacking D2 against connected Geist: isolate until owner succeeds on Hacking D2 or encounter ends. No assistance while isolated; no HP/Firewall damage.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Spektr Armour",
+      "effect": "Light Armour 5. Functioning camouflage D−2 Stealth against visual/thermal surveillance. Tech D1 during rest repairs normally. No free Trait or repeated Armour refill.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Sputnik, Lunokhod",
+      "effect": "Remote workshop/reference. Assault/route-clearance remote with approved Electric Pulse, Heavy Shotgun and Heavy Flamethrower profiles. GM records tracks/controller; no personal bonus.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": false,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Sputnik, Tsyklon",
+      "effect": "Remote workshop/reference. Mobile repeater/precision platform; use approved fitted weapon profile, GM-recorded tracks and remote control. No extra attacks.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": false,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Strides",
+      "effect": "Mobility exoskeleton, no pooled Armour. +1d20 Athletics lifting/moving heavy loads; once per round move extra 15 ft as Minor Action while powered. No permanent Brawn grant.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "SWORD-1 Fritz",
+      "effect": "Hacking, device range, 4d6 Firewall against neural target. Spend 1 Momentum on hit to inflict Stunned or Blinded for one round. No HP damage.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "SWORD-1 Horrorshow X",
+      "effect": "Choose Rank I–III; neural-linked target only.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "config": {
+        "kind": "rank",
+        "options": [
+          {
+            "value": "1",
+            "label": "Rank I",
+            "mechanic": "Hacking neural-linked target: 4d6 Firewall. Spend 2 Momentum instead to deal same Mental Stress damage, not both."
+          },
+          {
+            "value": "2",
+            "label": "Rank II",
+            "mechanic": "Hacking neural-linked target: 5d6 Firewall. Spend 2 Momentum instead to deal same Mental Stress damage, not both."
+          },
+          {
+            "value": "3",
+            "label": "Rank III",
+            "mechanic": "Hacking neural-linked target: 6d6 Firewall. Spend 2 Momentum instead to deal same Mental Stress damage, not both."
+          }
+        ]
+      },
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "T2 Boarding Shotgun (BS)",
+      "effect": "BS 30 ft, 5d6, two hands. Normal shells small area or T2 slugs ignore 2 Armour and +1d6 against one target. Choose one; spend 1 Momentum on hit to inflict Prone.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Tactical Webbing",
+      "effect": "Non-hackable carrying rig: once per encounter draw one stored item as Free Action instead of Minor Action; no extra slots.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Tattletale Grenade",
+      "effect": "BS 30 ft, single-use small template, 3d6 nonlethal Mental Stress on hit. Smoke obscures area one round; local distress alert. No HP damage.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Teseum Claws (CC)",
+      "effect": "CC 5 ft, 3d6, one hand, ignore 2 Armour. Antipode only.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Teseum Hatchet (CC)",
+      "effect": "CC 5 ft or thrown BS 30 ft, 3d6, one hand, ignore 2 Armour; non-hackable.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "TF Coat",
+      "effect": "Light Armour 5; D+1 to discover small concealed item. Once per encounter 1 bonus Momentum on successful Command with recognizing motorcycle unit.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Toque-Farra Spines",
+      "effect": "Fictional single-use consumable. One scene +1d20 Observation by hearing; D+1 other sensory tests. Suffer 2d6 HP when used. No stacking.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Tracking Collar",
+      "effect": "Linked collar/scanner: D−1 Observation to locate registered wearer within 60 ft and sensor coverage; disabled link gives no benefit.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Traktor Mul Control Device",
+      "effect": "Standard Action use Pilot or Hacking to command compatible linked Traktor Mul within device range. No extra action or Rating.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "UPGRADE Fadeware",
+      "effect": "While installed, withdraw/disconnect from quantronic link as Minor Action. D+1 hostile Hacking specifically to maintain link/trap user. No generic Hacking bonus.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "UPGRADE Solifugae",
+      "effect": "Standard Action Hacking D1: extend quantronic Observation range by 30 ft or one network segment until Firewall condition or disconnect; secured nodes still block access.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Uragan MRL (BS)",
+      "effect": "BS 60 ft, mounted, Normal 5d6 or Hopak/Katyusha Ammo profile if loaded. One mode; non-hackable.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "USAriadnan Entrenching Tool, Custom X",
+      "effect": "Choose Rank I–III for digging, improvised CC and Heat Reroll.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "config": {
+        "kind": "rank",
+        "options": [
+          {
+            "value": "1",
+            "label": "Rank I",
+            "mechanic": "D−1 Athletics or Tech for digging/fortification. Improvised CC 5 ft, 3d6, ignore 1 Armour. Once per encounter generate 1 Heat to reroll one failed tool-test die."
+          },
+          {
+            "value": "2",
+            "label": "Rank II",
+            "mechanic": "D−2 Athletics or Tech for digging/fortification. Improvised CC 5 ft, 3d6, ignore 2 Armour. Once per encounter generate 2 Heat to reroll one failed tool-test die."
+          },
+          {
+            "value": "3",
+            "label": "Rank III",
+            "mechanic": "D−3 Athletics or Tech for digging/fortification. Improvised CC 5 ft, 3d6, ignore 3 Armour. Once per encounter generate 3 Heat to reroll one failed tool-test die."
+          }
+        ]
+      },
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Vertexpert Journal",
+      "effect": "Subscription to one academic topic: once per session +1d20 Education or Science on topic if relevant specialist Talent owned. Record topic.",
+      "classification": "Custom House Rule — source-informed",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Vigour Poison Charge X",
+      "effect": "Choose Rank I–III for fictional game hazard; single use.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "config": {
+        "kind": "rank",
+        "options": [
+          {
+            "value": "1",
+            "label": "Rank I",
+            "mechanic": "Fictional single-use game hazard, Standard Action. Eligible targets in approved small area Resistance D1; failure 1d6 HP and Poisoned. No permanent track loss."
+          },
+          {
+            "value": "2",
+            "label": "Rank II",
+            "mechanic": "Fictional single-use game hazard, Standard Action. Eligible targets in approved small area Resistance D2; failure 2d6 HP and Poisoned. No permanent track loss."
+          },
+          {
+            "value": "3",
+            "label": "Rank III",
+            "mechanic": "Fictional single-use game hazard, Standard Action. Eligible targets in approved small area Resistance D3; failure 3d6 HP and Poisoned. No permanent track loss."
+          }
+        ]
+      },
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Vigour Poison Charge X (BS)",
+      "effect": "Choose Rank I–III for fictional game hazard; single use shared with equipment variant.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "config": {
+        "kind": "rank",
+        "options": [
+          {
+            "value": "1",
+            "label": "Rank I",
+            "mechanic": "Fictional single-use game hazard, BS 30 ft to place approved small template. Eligible target Resistance D1; failure 1d6 HP and Poisoned. Same charge as equipment variant."
+          },
+          {
+            "value": "2",
+            "label": "Rank II",
+            "mechanic": "Fictional single-use game hazard, BS 30 ft to place approved small template. Eligible target Resistance D2; failure 2d6 HP and Poisoned. Same charge as equipment variant."
+          },
+          {
+            "value": "3",
+            "label": "Rank III",
+            "mechanic": "Fictional single-use game hazard, BS 30 ft to place approved small template. Eligible target Resistance D3; failure 3d6 HP and Poisoned. Same charge as equipment variant."
+          }
+        ]
+      },
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Vigour Poison X",
+      "effect": "GM-only fictional hazard; choose Rank I–III.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "config": {
+        "kind": "rank",
+        "options": [
+          {
+            "value": "1",
+            "label": "Rank I",
+            "mechanic": "GM-only fictional hazard: Resistance D1; failure 1d6 HP and Poisoned. Existing condition removal; no permanent loss."
+          },
+          {
+            "value": "2",
+            "label": "Rank II",
+            "mechanic": "GM-only fictional hazard: Resistance D2; failure 2d6 HP and Poisoned. Existing condition removal; no permanent loss."
+          },
+          {
+            "value": "3",
+            "label": "Rank III",
+            "mechanic": "GM-only fictional hazard: Resistance D3; failure 3d6 HP and Poisoned. Existing condition removal; no permanent loss."
+          }
+        ]
+      },
+      "loadoutEligible": false,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Yaga",
+      "effect": "Fictional downtime consumable: supervised Psychology D2, success recover 1d6 Mental Stress after long rest. No combat use.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": true,
+      "randomEligible": false
+    },
+    {
+      "group": "equipment",
+      "name": "Yáozao Remote",
+      "effect": "Remote workshop/reference. Structure 12, Firewall 10, Resolve 8, Armour 0; functioning remote assists Tech or Medicine +1d20 once per encounter via operator control.",
+      "classification": "Custom House Rule — original supplement unavailable",
+      "loadoutEligible": false,
+      "randomEligible": false
+    }
+  ],
+  "summary": {
+    "resolved": 128,
+    "sourceUnavailable": 59,
+    "sourceInformed": 69,
+    "mechanicalStatus": "Custom conversions defined; contextual effects adjudicated by GM; automated feature verification pending",
+    "originalApproval": "V82 fixture retained; V82.1 overlay supersedes Hold rows only"
+  }
+}
