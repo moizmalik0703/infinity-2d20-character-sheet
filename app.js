@@ -1884,7 +1884,7 @@ function applyState(rawState) {
     const el = document.querySelector(`select[data-equipment-select="${i}"]`);
     if (el) { ensureSelectValue(el,v); el.dispatchEvent(new Event("change")); }
   });
-  for(const kind of ["weapon","equipment"])document.querySelectorAll(`select[data-${kind}-select]`).forEach((el,index)=>{const saved=state.v82GearConfigurations?.[kind+":"+index];const item=byName(DATA.equipment,el.value);v82RenderGearConfiguration(kind,index,item,saved?.name===item.name?saved.value:"");});
+  for(const kind of ["weapon","equipment"])document.querySelectorAll(`select[data-${kind}-select]`).forEach((el,index)=>{const saved=state.v82GearConfigurations?.[kind+":"+index];const item=byName(DATA.equipment,el.value);v82RenderGearConfiguration(kind,index,item,saved && saved.name===item.name ? saved.value : "");});
   (state.conditions || []).forEach((v, i) => {
     const el = document.querySelector(`select[data-condition-select="${i}"]`);
     if (el) { el.value = v; el.dispatchEvent(new Event("change")); }
