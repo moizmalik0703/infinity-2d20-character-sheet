@@ -157,3 +157,24 @@ test('V82.1 all former holds have a mechanical or explicit reference disposition
     expect(item[group==='equipment'?'mechanic':'effect'],item.name).not.toMatch(/^HOLD/);
   }
 });
+
+
+test('V82.1 legacy catalogue overlay preserves original text and all selectable gear has playable text',async({page})=>{
+  await open(page);
+  const legacy=require('../fixtures/v821-legacy-conversions.json');
+  const d=await page.evaluate(()=>({equipment:DATA.equipment,weapons:DATA.lists.weapons,items:DATA.lists.equipment}));
+  for(const row of legacy.records){
+    const item=d.equipment.find(x=>x.name===row.name);
+    expect(item?.mechanic,row.name).toBe(row.mechanic);
+    expect(item?.v821LegacyReview?.original,row.name).toBe(row.original);
+  }
+  for(const name of [...d.weapons,...d.items]){
+    const item=d.equipment.find(x=>x.name===name);
+    expect(item,name).toBeTruthy();
+    expect(item.loadoutEligible,name).not.toBe(false);
+    expect(item.mechanic,name).not.toMatch(/^HOLD|§|\bX(?:d6|d20)\b/);
+  }
+  for(const name of legacy.restoredSelectable)expect([...d.weapons,...d.items],name).toContain(name);
+  expect(new Set(d.weapons).size).toBe(d.weapons.length);
+  expect(new Set(d.items).size).toBe(d.items.length);
+});
