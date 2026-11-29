@@ -109,3 +109,16 @@ test('V82.1 rejects stale or invalid configuration and does not stack duplicate 
   await page.locator('[data-v82-config="equipment:1"] select').selectOption('');
   expect(Number(await page.locator('[data-rating="Agility"]').innerText())).toBe(baseline);
 });
+
+
+test('V82.1 verified reference-only gear is not offered for new personal loadouts but legacy saves retain it',async({page})=>{
+  await open(page);
+  for(const name of ['Agora Suite','Karkata Remote']){
+    expect(await page.evaluate(name=>DATA.equipment.find(x=>x.name===name).loadoutEligible,name)).toBe(false);
+    expect(await page.locator('select[data-equipment-select="0"] option').evaluateAll((opts,name)=>opts.some(o=>o.value===name),name)).toBe(false);
+    await page.evaluate(name=>{const s=collectState();s.equipment=[name];s.equipmentNotes=['Legacy reference'];applyState(s);},name);
+    await expect(page.locator('[data-equipment-select="0"]')).toHaveValue(name);
+    await expect(page.locator('[data-equipment-note="0"]')).toHaveValue('Legacy reference');
+    await expect(page.locator('[data-equipment-rules="0"]')).toContainText('HOLD');
+  }
+});
