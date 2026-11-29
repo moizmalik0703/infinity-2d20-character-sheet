@@ -1652,11 +1652,15 @@ function v82RenderGearConfiguration(type,index,item,restore) {
   if(config.value.endsWith("|disabled")&&item.name.includes("(Cyber)"))setText(document.querySelector('[data-'+type+'-rules="'+index+'"]'),"Installed "+config.value.split("|")[0]+" augmentation is disabled; no bonus until restored.");
 }
 function v82AugmentationBonus(main) {
-  const selected=[...document.querySelectorAll("select[data-equipment-select]")].some(el=>{
+  let best=0;
+  for(const el of document.querySelectorAll("select[data-equipment-select]")){
     const item=byName(DATA.equipment,el.value);
-    return item.v82Config?.kind==="attribute" && v82GearConfiguration("equipment",el.dataset.equipmentSelect).value===main;
-  });
-  return selected?1:0;
+    const config=v82GearConfiguration("equipment",el.dataset.equipmentSelect);
+    if(config.name!==item.name)continue;
+    if(item.v82Config?.kind==="attribute" && config.value===main)best=Math.max(best,1);
+    if(main==="Brawn" && item.name==="Skeletal Reinforcement X" && ["1","2","3"].includes(config.value))best=Math.max(best,Number(config.value));
+  }
+  return best;
 }
 function buildItemTable(id, rows, type) {
   const table = document.getElementById(id);
@@ -1678,7 +1682,7 @@ function buildItemTable(id, rows, type) {
   table.appendChild(body);
   table.querySelectorAll(`select[data-${type}-select]`).forEach(sel => {
     const slotNames = isWeapon
-      ? DATA.lists.weapons
+      ? DATA.lists.weapons.filter(name=>byName(DATA.equipment,name).loadoutEligible!==false)
       : DATA.lists.equipment.filter(name => {
           const item = byName(DATA.equipment, name);
           return item && item.loadoutEligible !== false;
