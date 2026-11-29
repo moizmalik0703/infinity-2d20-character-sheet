@@ -609,6 +609,206 @@
       "name": "Yě Jī Inspector Armour",
       "original": "Light Combat Armour variant with Climbing Plus, either X-Visor or Multispectral Visor 1, and an imposing coat of office that adds +2§ damage to Psywar techniques against Yu Jing civilians and officers of inferior rank.",
       "mechanic": "Light Armour 5. Integrated climbing pads and one selected X-Visor or Multispectral Visor I; once per encounter +2d6 Mental Stress on successful Psywar against recognizing subordinate or civilian."
+    },
+    {
+      "name": "al-Masjid AR",
+      "original": "Primarily narrative/AR utility; the source describes prayer cues, remote participation and subtle communication rather than a standalone test modifier.",
+      "mechanic": "Narrative AR utility for prayer reminders, remote participation and subtle communication; no numerical bonus."
+    },
+    {
+      "name": "Ariadnan Utility Vehicle (AUV)",
+      "original": "Scale 2; Speed 2; Brawn 14 (+2); Structure 24; Armour 4; Firewall 4; up to 6 passengers.",
+      "mechanic": "Vehicle reference: Ariadnan Utility Vehicle (AUV). Use dedicated workshop/host profile when available; otherwise GM records appropriate operating profile before use. Not personal equipment; no personal bonus."
+    },
+    {
+      "name": "Armour - Buffalo Powered",
+      "original": "Custom Armour: 15. Source qualities: Exoskeleton 3, Heavy Armour, Non-Hackable, Self-Repairing. Source loadout includes Chest Mines ×2, Heavy Pistol, Teseum Chopper and heavy-weapon options.",
+      "mechanic": "Heavy Armour 15. Powered exoskeleton: +2d20 Athletics lifting heavy loads. Non-hackable; Tech D2 during rest to repair. Integrated weapons use existing profiles and normal slots."
+    },
+    {
+      "name": "Armour - Cherkesska",
+      "original": "Custom Armour: 15. Source armour H2/T4/A3/L3; BTS 1; Bandolier; Teseum Knife; Non-Hackable; +1 Difficulty to Tech tests to alter it.",
+      "mechanic": "Heavy Armour 15; integrated bandolier and Teseum Knife use existing rules. Non-hackable; D+1 Tech to alter armour."
+    },
+    {
+      "name": "Armour - Dog-Bowl",
+      "original": "Custom Armour: 5. Source armour H2/T2/A1/L1; BTS 0; Non-Hackable.",
+      "mechanic": "Light Armour 5; non-hackable. No additional Armour pool."
+    },
+    {
+      "name": "Armour - Métros",
+      "original": "Custom Armour: 5. Source armour H0/T2/A1/L1; BTS 0; Hidden Armour 1.",
+      "mechanic": "Light Armour 5; D+1 Observation to detect protection under clothing."
+    },
+    {
+      "name": "Armour - Mormaer",
+      "original": "Custom Armour: 15. Source armour H3/T4/A3/L3; BTS 1; Non-Hackable; source grants +2 Morale in Caledonia.",
+      "mechanic": "Heavy Armour 15, non-hackable. Once per encounter reduce incoming Mental Stress damage by 2 while in Caledonia."
+    },
+    {
+      "name": "Armour - USARF Fighting Uniform",
+      "original": "Custom Armour: 5. Source armour H1/T2/A1/L1; BTS 0; Non-Hackable; enhances Stealth.",
+      "mechanic": "Light Armour 5; non-hackable. D−1 Stealth in matching terrain."
+    },
+    {
+      "name": "Arroaz Skimmer",
+      "original": "Scale 2; Speed 4; Brawn 14 (+3); Structure 18; Armour 3; BTS 1; up to 4 passengers; enclosed hover watercraft.",
+      "mechanic": "Vehicle reference: Arroaz Skimmer. Use dedicated workshop/host profile when available; otherwise GM records appropriate operating profile before use. Not personal equipment; no personal bonus."
+    },
+    {
+      "name": "Baba",
+      "original": "For 12 hours gain +1d20 to Resistance and Discipline tests against cold; for 4 hours afterward take double damage from extreme heat/cold. Source also defines addiction/withdrawal.",
+      "mechanic": "Fictional consumable once per long rest: +1d20 Resistance or Discipline against cold for one scene. Next scene D+1 Resistance against temperature hazards."
+    },
+    {
+      "name": "Backwoods ATV",
+      "original": "Scale 1; Speed 2; Brawn 10 (+1); Structure 14; Armour 2; up to 2 passengers; rugged all-terrain vehicle.",
+      "mechanic": "Vehicle reference: Backwoods ATV. Use dedicated workshop/host profile when available; otherwise GM records appropriate operating profile before use. Not personal equipment; no personal bonus."
+    },
+    {
+      "name": "Bagh-Mari Armour",
+      "original": "Source variant of Medium Combat Armour: biome-specific adaptations and Chameleonwear coatings (aquatic, desert or jungle) plus Multispectral Visor 1. Use the base Medium Combat Armour profile; no separate acquisition row is provided.",
+      "mechanic": "Medium Armour 10; select aquatic, desert or jungle biome. D−1 Stealth in chosen biome; integrated Multispectral Visor I."
+    },
+    {
+      "name": "Bio-Invulnerability Augmentation",
+      "original": "+6 BTS against Biotech attacks; Vigour −1 while installed. Each unpaid month of Maintenance reduces the BTS bonus by 1 until maintenance is paid.",
+      "mechanic": "While maintained, reduce incoming fictional biotech damage by 6 once per encounter; maximum HP −1, manual cap. Each missed monthly maintenance reduces reduction by 1 to minimum 0."
+    },
+    {
+      "name": "Blu Khat",
+      "original": "For 4 hours: no sleep-deprivation Resistance tests, heal 1 Resolve every 10 minutes, +1d20 Observation and Personality tests. Addiction 1 (4 doses), Compulsion 1; source also defines withdrawal.",
+      "mechanic": "Fictional consumable once per long rest: recover 1d6 Mental Stress and +1d20 Observation for one scene. Does not replace sleep."
+    },
+    {
+      "name": "Bond Suit (Heavy)",
+      "original": "Head 0/Torso 3/Arm 2/Leg 1/BTS 1; Hidden 2.",
+      "mechanic": "Medium Armour 10; D+2 Observation to discover concealed armour under ordinary clothing."
+    },
+    {
+      "name": "Bond Suit (Summer)",
+      "original": "Head 0/Torso 2/Arm 1/Leg 1/BTS 1; Hidden 2.",
+      "mechanic": "Light Armour 5; D+2 Observation to discover concealed armour under ordinary clothing."
+    },
+    {
+      "name": "Bureau Aegis Rapid Deployment Vehicle",
+      "original": "Scale 3, Speed 4/2, Brawn 18(+1), Armour 4, BTS 4; modular cargo, Ground Suppression and Cover Plating.",
+      "mechanic": "Vehicle reference: Bureau Aegis Rapid Deployment Vehicle. Use dedicated workshop/host profile when available; otherwise GM records appropriate operating profile before use. Not personal equipment; no personal bonus."
+    },
+    {
+      "name": "Chongqing Quantronic Security Kit",
+      "original": "After the user's first Breach, subsequent hacking attempts are +1 Difficulty until a second Breach or the attacker succeeds at Analysis D2. Three installations; install in five minutes with Hacking D0. Restriction 3 (Yu Jing 2).",
+      "mechanic": "After first successful hostile Hacking attack, subsequent attacks D+1 until a second hit or attacker succeeds on Analysis D2. Hacking D0 to install; three installations."
+    },
+    {
+      "name": "Cod",
+      "original": "With a month of daily use plus intense exercise, it improves the effective difficulty of increasing Brawn as described by the source; an Effect can cause a harmful reaction and a Wound.",
+      "mechanic": "Fictional training aid: after one month of GM-recorded supervised training, next eligible Brawn advance costs 4 earned Momentum instead of 5. No immediate Rating."
+    },
+    {
+      "name": "Collapsible Exoskeleton",
+      "original": "Head 0/Torso 2/Arm 1/Leg 1/BTS 0; Exoskeleton 1. Deployment requires 5 min and Tech D1.",
+      "mechanic": "Light Armour 5 while deployed; +1d20 Athletics to lift heavy loads with powered assistance. Five minutes and Tech D1 to deploy."
+    },
+    {
+      "name": "Disaster Recovery Suit",
+      "original": "Rescue TAG frame; mechanical stats depend on the particular TAG originally used.",
+      "mechanic": "Vehicle reference: Disaster Recovery Suit. Use dedicated workshop/host profile when available; otherwise GM records appropriate operating profile before use. Not personal equipment; no personal bonus."
+    },
+    {
+      "name": "Doc Armour",
+      "original": "Source variant of Light Combat Armour: MediKit in right forearm with an 8-Serum magazine, Bioscanner in left forearm, and backpack of Basic Medical Supplies. Use the base Light Combat Armour profile; no separate acquisition row is provided.",
+      "mechanic": "Light Armour 5; integrated MediKit, Bioscanner and medical supplies. Use existing Medicine and recovery rules; no extra revival."
+    },
+    {
+      "name": "ExcelRate",
+      "original": "Gain +1d20 on Coordination- and Awareness-based tests for 1d6 rounds; afterward become Dazed for 1d3 rounds. Overlapping doses can cause Staggered; source defines addiction/withdrawal.",
+      "mechanic": "Fictional single-use consumable once per long rest: +1d20 Coordination or Awareness tests for one round; afterward Stunned one round. No stacking."
+    },
+    {
+      "name": "First Responder Uniform",
+      "original": "Head 1/Torso 2/Arm 1/Leg 1/BTS 3; emergency tools and beacon.",
+      "mechanic": "Light Armour 5; integrated emergency tools and beacon use existing rules."
+    },
+    {
+      "name": "Gamma Armour",
+      "original": "Head 4/Torso 5/Arm 3/Leg 4/BTS 4; Exoskeleton 3, Bioscanner.",
+      "mechanic": "Heavy Armour 15; +2d20 Athletics to lift heavy loads with powered assistance; integrated bioscanner."
+    },
+    {
+      "name": "Gesar Augmentation",
+      "original": "Requires the Dragon-Blooded trait. Halves the XP cost to increase attributes, up to a maximum rating of 11 per attribute. Restriction 5 (Dragon-Blooded 1).",
+      "mechanic": "Requires Dragon-Blooded. Once per session one main-skill advance costs 4 earned Momentum instead of 5 if its current Rating is below 11. No automatic Rating."
+    },
+    {
+      "name": "Hexas Nightwear",
+      "original": "Source variant of Armoured Clothing: Hidden Armour 2, Kinematika, Thermo-Optical Camouflage. Use the base Armoured Clothing profile; no separate acquisition row is provided.",
+      "mechanic": "Light Armour 5; D+2 to discover armour; D−1 Stealth against visual surveillance while active."
+    },
+    {
+      "name": "i-Kohl Athnansaa",
+      "original": "After a successful Stealth or Close Combat D2 application, the target becomes Staggered for 2 rounds and remembering the event becomes harder as described by the source.",
+      "mechanic": "Fictional game effect only: opposed Stealth or CC D2 at GM discretion; target Stunned one round if affected. No memory alteration or automatic success."
+    },
+    {
+      "name": "i-Kohl Bilqis",
+      "original": "On physical contact, Persuade D1; spend up to 3 Momentum for bonus d20s on relevant attraction/seduction negotiation until sleep. Source raises Difficulty for normally unattracted targets and grants immunity after failure.",
+      "mechanic": "Fictional social utility only: in a mutually willing interaction, once per encounter +1d20 Persuade. No override of consent, automatic attraction, or effect on unwilling targets."
+    },
+    {
+      "name": "i-Kohl Ta’riya-t",
+      "original": "Animal Handling D1; spending 1 Momentum on Metanoia can make an animal friendly, suppress a guard alert, or provide bonus Momentum in social interaction with its owner. Intelligent/uplifted creatures are immune.",
+      "mechanic": "Animal Handling D1; on success spend 1 Momentum to calm ordinary animal for one scene. No effect on intelligent/uplifted creatures."
+    },
+    {
+      "name": "Knight of Santiago Armour",
+      "original": "Source variant of Powered Combat Armour: incorporates a vac suit with three additional Oxygen Loads, two Parts of sealant/emergency patches, and a powered multitool. Use the base Powered Combat Armour profile; no separate acquisition row is provided.",
+      "mechanic": "Heavy Armour 15; integrated vac suit, three extra Oxygen Loads, two Parts and Powered Multitool. No extra Armour pool."
+    },
+    {
+      "name": "Nannie-Pump",
+      "original": "ALEPH pp.68–69: Implanted nannie-synthesising artificial heart; +1 BTS and +1 Resolve; requires medical integration, software updates and Maintenance 1.",
+      "mechanic": "Installed and maintained implant. Once per encounter reduce incoming Firewall by 1; maximum Mental Stress +1 (manual cap, no refill). Does not stack with Nannies."
+    },
+    {
+      "name": "Nannies",
+      "original": "ALEPH p.68: Daily blood-borne medical nanites give +1 BTS and +1 Resolve while maintained. Personalised initial analysis paid once per body; effects stop on missed maintenance and resume on payment.",
+      "mechanic": "While maintained, once per encounter reduce incoming Firewall by 1; maximum Mental Stress +1 (manual cap, no refill). Does not stack with Nannie-Pump."
+    },
+    {
+      "name": "Numbfish (CC)",
+      "original": "Sword of Office variant with Stun. Effects rolled while Parrying can be applied to the next attack to trigger Stun and extend the Staggered condition.",
+      "mechanic": "CC 5 ft, 5d6, two hands; spend 1 Momentum on hit to inflict Stunned one round. Once per round reroll one failed defensive CC die."
+    },
+    {
+      "name": "Odalisque Augmentation",
+      "original": "Superhuman Personality 2; Psywar gains Grievous. Compatible with Silk Full-Body augmentations but incompatible with cybernetics/biografts. Source lists outsider prerequisites.",
+      "mechanic": "Installed full-body adaptation: +2d20 Persuade when relevant; once per encounter +1d6 Mental Stress on successful Psywar. No permanent Personality Rating; incompatible with other full-body cybernetic/biograft augmentations."
+    },
+    {
+      "name": "Official Vehicle",
+      "original": "Scale 1; Speed 3; Brawn/Strength 13 (+1); Armour 4; BTS 4; high-restriction Rodinan official vehicle.",
+      "mechanic": "Vehicle reference: Official Vehicle. Use dedicated workshop/host profile when available; otherwise GM records appropriate operating profile before use. Not personal equipment; no personal bonus."
+    },
+    {
+      "name": "Ore Hauler",
+      "original": "Scale 3; Speed 3; Brawn/Strength 16 (+3); Armour 4; BTS 1; heavy industrial transport.",
+      "mechanic": "Vehicle reference: Ore Hauler. Use dedicated workshop/host profile when available; otherwise GM records appropriate operating profile before use. Not personal equipment; no personal bonus."
+    },
+    {
+      "name": "Photoreactive Coating",
+      "original": "Source camouflage upgrade; bulk purchases are easier than normal. Treat as an equipment modification rather than body armour.",
+      "mechanic": "Equipment modification: D−1 Stealth against visual surveillance when coated item is being concealed. No separate Armour."
+    },
+    {
+      "name": "Proxy Mk.0-5 i-Lhost",
+      "original": "Narrative body option. Supports multi-body or remote-presence concepts with GM permission.",
+      "mechanic": "Host body reference, not personal equipment. GM records selected body through existing Host / Heritage controls; no inventory bonus."
+    },
+    {
+      "name": "Trail Bike",
+      "original": "Scale 0; Speed 3; Brawn/Strength 8; Armour 1; light frontier bike.",
+      "mechanic": "Vehicle reference: Trail Bike. Use dedicated workshop/host profile when available; otherwise GM records appropriate operating profile before use. Not personal equipment; no personal bonus."
     }
   ],
   "restoredSelectable": [
