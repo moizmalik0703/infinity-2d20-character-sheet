@@ -6,6 +6,10 @@ Fireteam Zero investigates unexplained disappearances, anomalous biological even
 
 **Motto:** No allegiance. No recognition. No retreat.
 
+## Approved campaign direction
+
+The Hollow Sphere is a ten-contract investigative campaign based in Novyy Bangkok, Human Edge. Its four pillars are the NA2 environment, unexplained phenomena, an existential conspiracy and unrecognised heroism. See the [GM guide (spoilers)](campaign-guide.md) for the planned progression and BLACK INDEX classifications.
+
 ## Designation and reporting conventions
 
 | Function | Designation |
@@ -25,4 +29,4 @@ Fireteam Zero investigates unexplained disappearances, anomalous biological even
 | Threat classification | BLACK INDEX |
 | Emergency operational directive | PROTOCOL ZERO |
 
-The terminology is the current proposed campaign convention. Specific BLACK INDEX levels, PROTOCOL ZERO triggers, contracts, operator rosters, and the Custodian's true identity are not yet defined. Do not infer that a proposed event has been played.
+The terminology and BLACK INDEX framework are approved campaign direction. Specific contract details, operator rosters and the Custodian's true identity remain open. Do not infer that a planned event has been played.
