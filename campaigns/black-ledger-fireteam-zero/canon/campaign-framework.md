@@ -4,7 +4,7 @@ Campaign II follows Code Infinity — Team Bravo after Operation FALSE DAWN. Tea
 
 Fireteam Zero investigates unexplained disappearances, anomalous biological events, suspected extraterrestrial contamination, unusual technological phenomena, unidentified entities and reports described as supernatural. It does not presume that every anomaly is alien or supernatural. Investigation, evidence and proportionate intervention take precedence over speculation.
 
-**Motto:** We confront what humanity dares not acknowledge.
+**Motto:** No allegiance. No recognition. No retreat.
 
 ## Designation and reporting conventions
 
