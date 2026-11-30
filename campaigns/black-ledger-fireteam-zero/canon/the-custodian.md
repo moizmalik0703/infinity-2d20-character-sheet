@@ -43,4 +43,4 @@ Welcome to Fireteam Zero.
 
 **THE CUSTODIAN**
 
-*We confront what humanity dares not acknowledge.*
+*No allegiance. No recognition. No retreat.*
