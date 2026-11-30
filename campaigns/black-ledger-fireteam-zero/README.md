@@ -10,21 +10,33 @@ Status: Pre-operational / campaign preparation. No played contracts recorded.
 
 ## Campaign hook
 
-The Human Sphere is a civilisation built upon technological wonders, scientific discovery and the promise of a better future. Yet beneath the brilliance of its achievements lies a darker reality.
+Beyond the glittering cities and technological wonders of the Human Sphere lies another world.
 
-People vanish without explanation. Remote settlements fall silent overnight. Machines develop behaviours their creators cannot explain. Survivors speak of encounters with things that should not exist. Governments deny these incidents, corporations conceal them, and intelligence agencies bury the evidence beneath layers of classification.
+A world of abandoned spacecraft, forgotten colonies, illicit laboratories and forgotten wars. A world where mercenaries sell their services to the highest bidder, corporations trade in forbidden knowledge, and governments conceal truths that threaten the foundations of civilisation.
 
-But the truth does not disappear simply because no one is willing to acknowledge it.
+People disappear. Entire settlements fall silent. The dead speak through abandoned communication systems. Scientists uncover things that should have remained buried.
 
-Operating under the clandestine initiative known as BLACK LEDGER, a newly assembled team of non-aligned specialists has been contracted to investigate these anomalies. Guided by an enigmatic handler known only as **the Custodian**, you will venture into the forgotten corners of the Human Sphere, uncover forbidden knowledge and confront threats that defy conventional understanding.
+There are explanations for some of these incidents.
 
-Your past is your own. Your allegiance is negotiable. Your survival is not guaranteed.
+For others, there are only warnings.
 
-There will be no public recognition, no official intervention and no guarantee of extraction. Should you fail, your existence will be denied.
+Operating under the clandestine initiative known as BLACK LEDGER, you are part of Fireteam Zero, a newly assembled unit of non-aligned specialists contracted to investigate the unexplained. Your assignments will take you into the darkest corners of the Human Sphere, beyond the protection of established governments and into places where conventional understanding begins to fail.
 
-You are not soldiers fighting someone else's war. You are not heroes destined to save humanity.
+Your handler, known only as the Custodian, will provide the contracts. What you discover is your responsibility.
 
-You are the ones they call when there is nothing left to explain.
+You may be a soldier without a nation, a mercenary without a cause, a fugitive seeking redemption or simply someone willing to risk everything for the right price.
+
+Whatever brought you here, you will soon discover that some contracts cannot be measured in credits.
+
+Something is happening within the Human Sphere. Something that its greatest powers have failed to recognise, or are unwilling to confront.
+
+And when the truth finally emerges, the fate of humanity may rest in the hands of people to whom humanity owes nothing.
+
+There will be no medals. No monuments. No names recorded in the history books.
+
+If you succeed, billions will continue their lives without ever knowing how close they came to losing everything.
+
+If you fail, there may be nobody left to remember you.
 
 **Welcome to BLACK LEDGER.**
 
@@ -36,6 +48,8 @@ Science-fiction horror, supernatural investigations, alien encounters, espionage
 
 ## Archive
 
+- [Campaign II GM guide — The Hollow Sphere (SPOILERS)](canon/campaign-guide.md)
+
 - [Campaign framework and terminology](canon/campaign-framework.md)
 - [The Custodian and opening transmission](canon/the-custodian.md)
 - [Session archive and XML template](sessions/README.md)
@@ -44,4 +58,4 @@ Science-fiction horror, supernatural investigations, alien encounters, espionage
 
 ## Canon and publication
 
-Played-session records supersede plans wherever they conflict. Unplayed contracts and operator identities are not established canon. This public archive contains player-facing information only; in-universe classification labels are not access controls. The Custodian's identity and undisclosed stakeholder details are deliberately withheld.
+Played-session records supersede plans wherever they conflict. Unplayed contracts and operator identities are not established canon. This public archive includes a clearly marked GM guide containing campaign spoilers. In-universe classification labels are not access controls. The Custodian's true identity remains undecided.
