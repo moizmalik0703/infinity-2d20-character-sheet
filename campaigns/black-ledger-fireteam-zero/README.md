@@ -2,7 +2,7 @@
 
 **Infinity 2D20 — Campaign II**
 
-> We confront what humanity dares not acknowledge.
+> No allegiance. No recognition. No retreat.
 
 Campaign slug: `black-ledger-fireteam-zero`
 
