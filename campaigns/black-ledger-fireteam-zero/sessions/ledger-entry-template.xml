@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dossiers>
+  <dossier id="BL-TEMPLATE" campaignSlug="black-ledger-fireteam-zero">
+    <meta>
+      <title>Ledger Entry — [Contract title]</title>
+      <classification>BLACK LEDGER — RESTRICTED</classification>
+      <distribution>AUTHORISED CONTRACTED ASSETS</distribution>
+      <sessionLabel>[Session number]</sessionLabel>
+      <location>[Location]</location>
+    </meta>
+    <overview>[Replace with played-session overview.]</overview>
+    <quickFacts>
+      <fact label="HANDLER" value="CUSTODIAN/01"/>
+      <fact label="CONTRACT" value="[Contract number]"/>
+      <fact label="STATUS" value="[Verified outcome]"/>
+    </quickFacts>
+    <locationFacts/>
+    <statTiles/>
+    <threatAssessment/>
+    <objectives/>
+    <media/>
+    <log>
+      <!-- Authoring template: remove placeholders and add one entry per complete scene or observation. -->
+      <entry ts="Scene 1 — [Title]">[First paragraph.]
+
+[Second paragraph.]</entry>
+      <entry ts="Personal Observation — [Operator]">[First-person account in paragraphs.]</entry>
+      <entry ts="Contract Closure Report">[Verified outcome, outstanding issues and rewards if applicable.]</entry>
+    </log>
+  </dossier>
+</dossiers>
